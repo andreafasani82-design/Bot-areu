@@ -10,14 +10,15 @@ AREU_PASS = os.environ["AREU_PASS"]
 TG_TOKEN = os.environ["TG_TOKEN"]
 TG_CHAT_ID = os.environ["TG_CHAT_ID"]
 
+BASE_AREU = "https://" + "www.areu.lombardia.it"
 LOGIN_URL = (
-    "https://areu.lombardia.it"
+    BASE_AREU + "/web/home/login"
     "?p_p_id=com_liferay_login_web_portlet_LoginPortlet"
     "&p_p_lifecycle=0"
     "&_com_liferay_login_web_portlet_LoginPortlet_redirect="
     "%2Fit%2Fweb%2Fhome%2Fmass-media-interventi-118"
 )
-INTERVENTI_URL = "https://areu.lombardia.it"
+INTERVENTI_URL = BASE_AREU + "/it/web/home/mass-media-interventi-118"
 SEEN_FILE = "seen.json"
 ESCLUDI = ["MEDICO ACUTO"]
 
@@ -32,14 +33,13 @@ def save_seen(seen):
         json.dump(seen, f, indent=2, ensure_ascii=False)
 
 def send_telegram(text):
-    url = f"https://telegram.org{TG_TOKEN}/sendMessage"
+    url = "https://" + "api.telegram.org/bot" + TG_TOKEN + "/sendMessage"
     r = requests.post(url, json={"chat_id": TG_CHAT_ID, "text": text, "parse_mode": "HTML"})
     if not r.ok:
         print("Errore Telegram:", r.text)
 
 def get_colore(html):
     h = html.lower()
-    # Controlla nomi file, classi, alt, title e codici esadecimali del rosso/giallo/verde AREU
     if any(k in h for k in ["rosso", "red", "_r.", "-r.", "codice_r", "codicer", "d32f2f", "e53935", "ff0000", "c62828", "dc3545"]):
         return "ROSSO"
     if any(k in h for k in ["giallo", "yellow", "_g.", "-g.", "codice_g", "codiceg", "fbc02d", "fdd835", "ffc107", "ffeb3b"]):
@@ -74,7 +74,7 @@ def main():
         user_input.fill(AREU_USER)
         pass_input.fill(AREU_PASS)
 
-        # Clicca sul pulsante blu "Accedi" della prima foto
+        # Clicca sul pulsante blu "Accedi"
         accedi_btn = page.locator('button:has-text("Accedi"):visible').first
         if accedi_btn.count() > 0:
             accedi_btn.click()
@@ -89,7 +89,6 @@ def main():
             page.goto(INTERVENTI_URL, wait_until="networkidle")
             page.wait_for_timeout(3000)
 
-        # Se compare ancora il menu "Area Stampa" in alto, proviamo ad aprirlo se non siamo già dentro
         area_stampa = page.locator("a:has-text('Area Stampa'):visible").first
         if area_stampa.count() > 0 and "solo eventi pubblici" in page.inner_text("body").lower():
             area_stampa.click()
@@ -100,17 +99,15 @@ def main():
                 page.wait_for_load_state("networkidle")
                 page.wait_for_timeout(3000)
 
-        # 3. Clicca su "Milano" nel menu laterale sinistro (seconda foto)
+        # 3. Clicca su "Milano" nel menu laterale sinistro
         target_frame = None
         for frame in page.frames:
             try:
-                # Cerca prima un link <a> esatto "Milano" (quello nella colonna sinistra Lista AAT)
                 milano_link = frame.locator("a").filter(has_text=re.compile(r"^\s*Milano\s*$", re.I)).first
                 if milano_link.count() > 0:
                     milano_link.click(force=True)
                     target_frame = frame
                     break
-                # Fallback su qualsiasi elemento cliccabile "Milano"
                 el = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).first
                 if el.count() > 0:
                     el.click(force=True)
@@ -125,7 +122,7 @@ def main():
 
         page.wait_for_timeout(4000)
 
-        # 4. Legge le righe della tabella (terza foto)
+        # 4. Legge le righe della tabella
         rows = target_frame.locator("tr").all()
         eventi = []
         evento_corrente = None
@@ -136,7 +133,6 @@ def main():
             if not text:
                 continue
 
-            # Riga principale evento: es. "11:51 MILANO (MI) - IMPIANTO LAVORATIVO - viale duilio 5 ... Soreu: METRO"
             if "SOREU:" in text.upper() or "(MI)" in text.upper():
                 if evento_corrente:
                     eventi.append(evento_corrente)
@@ -160,7 +156,6 @@ def main():
             eventi.append(evento_corrente)
 
         print(f"Trovati {len(eventi)} eventi su Milano")
-        # Stampa di controllo sul primo evento per verificare che riconosca i colori
         if eventi and eventi[0]["colore"] is None:
             print("ATTENZIONE - HTML colore non riconosciuto nel primo evento:", eventi[0]["html_debug"])
 
@@ -176,7 +171,6 @@ def main():
             if not is_rosso and not is_giallo:
                 continue
 
-            # Usa le prime due righe (ora, comune, motivo, indirizzo) come ID univoco dell'evento
             id_base = "\n".join(ev["summary"].splitlines()[:2])
             event_id = hashlib.md5(id_base.encode("utf-8")).hexdigest()
             record = seen.get(event_id, {"stato": None, "esito_hash": ""})
@@ -202,7 +196,7 @@ def main():
                     seen[event_id] = {"stato": "ROSSO", "esito_hash": esito_hash}
 
                 elif esito_hash and esito_hash != record.get("esito_hash"):
-                    msg = f"🏥 <b>AGGIORNAMENTO ROSSO</b> | AREU MILANO\n\n{ev['summary']}\n\n<b>Mezzi / Esito:</b>\n{esito_testo}"
+                    msg = f"🏥 <b>AGGIORNAMENTO ROSSO</b> | AREU MILANO\n\n{ev['summary']}\n\n<b>Esito mezzi:</b>\n{esito_testo}"
                     alerts.append(msg)
                     seen[event_id]["esito_hash"] = esito_hash
 
