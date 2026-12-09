@@ -50,21 +50,33 @@ def main():
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        context = browser.new_context()
+        context = browser.new_context(viewport={"width": 1280, "height": 900})
         page = context.new_page()
 
-        # 1. Login
-        page.goto(LOGIN_URL, wait_until="networkidle")
-        page.fill('input[id*="login"]', AREU_USER)
-        page.fill('input[type="password"]', AREU_PASS)
-        page.click('button[type="submit"]')
-        page.wait_for_load_state("networkidle")
+        # 1. Apre pagina login e chiude eventuali cookie banner
+        page.goto(LOGIN_URL, wait_until="domcontentloaded")
+        page.wait_for_timeout(3000)
+        for btn_text in ["Accetta", "Accetto", "Chiudi", "OK"]:
+            btn = page.locator(f"button:has-text('{btn_text}'):visible").first
+            if btn.count() > 0:
+                btn.click()
+                page.wait_for_timeout(1000)
 
-        # 2. Seleziona Milano
-        page.get_by_text("Milano", exact=True).click()
+        # 2. Compila solo i campi visibili di utente e password
+        user_input = page.locator('input[type="text"]:visible, input[type="email"]:visible').first
+        pass_input = page.locator('input[type="password"]:visible').first
+
+        user_input.fill(AREU_USER)
+        pass_input.fill(AREU_PASS)
+        pass_input.press("Enter")
+        page.wait_for_timeout(5000)
+
+        # 3. Seleziona Milano
+        milano_link = page.locator("text=Milano").first
+        milano_link.click()
         page.wait_for_timeout(4000)
 
-        # 3. Legge eventi e sottorighe mezzi
+        # 4. Legge eventi e sottorighe mezzi
         rows = page.locator("tr").all()
         eventi = []
         evento_corrente = None
@@ -96,7 +108,7 @@ def main():
         if evento_corrente:
             eventi.append(evento_corrente)
 
-        # 4. Gestione notifiche: partenza rossa, giallo->rosso, chiusura/esito
+        # 5. Gestione notifiche: partenza rossa, giallo->rosso, chiusura/esito
         for ev in eventi:
             if any(word in ev["text_upper"] for word in ESCLUDI):
                 continue
