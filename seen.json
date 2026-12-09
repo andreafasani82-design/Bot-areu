@@ -1,1 +1,962 @@
-{}
+{
+  "d3bb23fc0d8895e2fa83941539900792": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "44b5b554848fda010e7bb5bbdb74e67b": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "c60a44afc0508a99884f5bd09d6e1ae4": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "f481c9341fa485d11982b2c65c106749": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "22c9b03aa5979096e230c1892d2dbea6": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "7114bbd4dacc94f9de0f165fae6a1315": {
+    "stato": "GIALLO",
+    "esito_hash": "862f334829eb43b8bc00f231613a2de0"
+  },
+  "6bf78745c6b562ab7e25a5853e1f5247": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "b5b2b50037f5e6d7b2683a6f7deb7a57": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "7d5fa269cebb99e53a308df9b632502c": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "c39b50a885ca05c24f7ada70195fc869": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "43d258fb74963edaf1e8c66777d48786": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "5ae82bb2b67cbea1bf7466634f2503fc": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "817a682283b74ec2175998b7b81581a2": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "1afa0161d8976c6085c7190d31e39a97": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "5c4dabb94b7fb00273d7faae8867ca24": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "2e52edce00a46240d5885ad91b11a31c": {
+    "stato": "GIALLO",
+    "esito_hash": "478dc6376e89830c8ff55feb3cfc57ba"
+  },
+  "d6c0fb3f5e1655e6e24cdc8d9c8062ab": {
+    "stato": "GIALLO",
+    "esito_hash": "e1b3de17bc1b8c7af04cae5510a78f6b"
+  },
+  "6dc6634cb34472488a20400b5bf7d863": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "9f21688f6958f0853356c2daef6b9a9d": {
+    "stato": "GIALLO",
+    "esito_hash": "d51f6eb8f1cbbd8b84079c321e3a997f"
+  },
+  "737e1813c49d29269c9eb05429fb1747": {
+    "stato": "GIALLO",
+    "esito_hash": "d6c7e93c7c6b4c610ea94cd26722388d"
+  },
+  "4380db5d1a31a63dbd20f53bc26a845d": {
+    "stato": "GIALLO",
+    "esito_hash": "c21d89c02c4104d84ca39b5b4e9c0b00"
+  },
+  "dde758f8a8357488c8f4da9cc0df6845": {
+    "stato": "GIALLO",
+    "esito_hash": "d62629a3f3e313fa49b5fd29fdf711a3"
+  },
+  "d07b82aff3ccb7dcca2e3cec845e8a97": {
+    "stato": "GIALLO",
+    "esito_hash": "3080daae49f15b307d2a5766ed5ac73e"
+  },
+  "9a9e9becd1a1da63760c0a07bdecf762": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "c46a5845e95f286b32017a36943f62f3": {
+    "stato": "GIALLO",
+    "esito_hash": "5d46a51e93f2ac8d7a317914ae35c480"
+  },
+  "98e1ffe33cf965edd171df42d1fc93d6": {
+    "stato": "GIALLO",
+    "esito_hash": "f24dda8ce451e3a8118616d1e6aa388c"
+  },
+  "4ee92e5bacb5357ed10edafca366e8a8": {
+    "stato": "GIALLO",
+    "esito_hash": "1a42e820f0b35b38d1e3104050e01566"
+  },
+  "a8a6efff9cebde0ddec609e0b1bf6be4": {
+    "stato": "GIALLO",
+    "esito_hash": "9fc63815d2cca33bd74f6c1eb69fbf4b"
+  },
+  "a901bcc4d800a5afe224c8283486a8be": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "72e0e542204e4389a20abdd1d3a28443": {
+    "stato": "GIALLO",
+    "esito_hash": "70a2015788ccc6d03e514ef6661a1662"
+  },
+  "0035ee133ea91c53486b392f1c9c6117": {
+    "stato": "GIALLO",
+    "esito_hash": "0f516fca6cfd7915992304bc72dc54a9"
+  },
+  "2a007b5019bad8646347cbe2f7b1d0b3": {
+    "stato": "GIALLO",
+    "esito_hash": "5e4e873e9179a9396405617a08fd9dfb"
+  },
+  "afbf85118aa0778e253253dda1ec86a6": {
+    "stato": "ROSSO",
+    "esito_hash": "1d3423536b1065782b8ea2f69e7456d5"
+  },
+  "7763aacabbb0732d7e81b40de1f4ebc4": {
+    "stato": "ROSSO",
+    "esito_hash": "ef92c3a7a3e8c2175dca75205c4fec10"
+  },
+  "dfe8377dd3ddb97c27a514f39b616fd9": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "d791ab5a95494db7bb40fc241c9057e7": {
+    "stato": "GIALLO",
+    "esito_hash": "74a21c65cec6573b665a806ee1bb1c38"
+  },
+  "2e0251c86d639c8801c77a3718ecab9a": {
+    "stato": "GIALLO",
+    "esito_hash": "ee9c57cb1f8ffd12b8afdc6ad3437fcf"
+  },
+  "728d1c080cc4d983d7dd8ed728df6e77": {
+    "stato": "GIALLO",
+    "esito_hash": "8b7c8efe5f215070168db1e7cb80af3e"
+  },
+  "099effbff898031114d78de30d5a371f": {
+    "stato": "GIALLO",
+    "esito_hash": "b71aca26115d307f333eda7b8932c06b"
+  },
+  "6aa862a5f06591289abb67ab2c9846d9": {
+    "stato": "GIALLO",
+    "esito_hash": "8fa297a96d57893ed921ed01729e189c"
+  },
+  "917c3ef49deeab3bf5351980944799a3": {
+    "stato": "ROSSO",
+    "esito_hash": "23ea99f134f2d924af99ae3855fcbb63"
+  },
+  "0c15f5e66d2f1ca54b15c3ebd856a669": {
+    "stato": "GIALLO",
+    "esito_hash": "1bc1fece6b0f6e229fefb4272527f0b5"
+  },
+  "3970b18e02126c67b6b209e2863da688": {
+    "stato": "GIALLO",
+    "esito_hash": "8e2d6ddc0532821124829a9fa8636f3f"
+  },
+  "4ecf3802efda18c5fa89cd34bc736228": {
+    "stato": "GIALLO",
+    "esito_hash": "e7560f4852beb0dad465c275a97d7dac"
+  },
+  "64b45e9e09c920161598cf63fdf47856": {
+    "stato": "GIALLO",
+    "esito_hash": "41c46de22251bdc849121b2301db79c6"
+  },
+  "6ec515da69c1269ae30c2ff1e0ef7448": {
+    "stato": "GIALLO",
+    "esito_hash": "f3c7f5f5c8e0c901a2aa76a950b5dee7"
+  },
+  "7f67e65abac9ad110dc76c4472b4a0e8": {
+    "stato": "GIALLO",
+    "esito_hash": "4e7d3138d465ec3d68d0bf10b86b38cb"
+  },
+  "33f61245b46f81d0ac8cc1babc42d32a": {
+    "stato": "GIALLO",
+    "esito_hash": "43514816f512072a14e893ad7fac3972"
+  },
+  "39261d69948b372eb1c2283a126a22ed": {
+    "stato": "GIALLO",
+    "esito_hash": "29a757b860f05535b2e7166848e18298"
+  },
+  "f0ff58d54887d01b8f100daaa5d52e1d": {
+    "stato": "ROSSO",
+    "esito_hash": "e082eb5415f5b5947e566f7a8752148b"
+  },
+  "afb64a015d4bb61990aee665683f01c4": {
+    "stato": "GIALLO",
+    "esito_hash": "842b1552084cabebb707397cda358629"
+  },
+  "92b05ec4bd0b399c5d48ee317426edad": {
+    "stato": "GIALLO",
+    "esito_hash": "80ae476475578a2947f5f025b3de7a06"
+  },
+  "61275e3406ef6afa6f09cb6a1a7884ff": {
+    "stato": "GIALLO",
+    "esito_hash": "defd8da8c370517ffcb619e80ccb1648"
+  },
+  "b946b3b23aba37f27304e5a6c68ea919": {
+    "stato": "ROSSO",
+    "esito_hash": "345c2d88e9ae41a50c0f694c609649cf"
+  },
+  "222059fefee70f6ae2b51ccc61ecefb6": {
+    "stato": "GIALLO",
+    "esito_hash": "35f1fc4eaafccf88a7bf1d8cfaa89a4e"
+  },
+  "a4edc07cd4951bb36bec570450e023e7": {
+    "stato": "GIALLO",
+    "esito_hash": "b53c217fed08bbed0f67ca30ca5fb925"
+  },
+  "3562386a7fb9fe2edce1af10908b52ec": {
+    "stato": "GIALLO",
+    "esito_hash": "c11c9eeb4a8685f77c650e47b4b9b292"
+  },
+  "7f9c1bada1975c5e43f91a4fa8705ae9": {
+    "stato": "GIALLO",
+    "esito_hash": "77dedac4e1fcfdcbc42c6420c2ce3fad"
+  },
+  "55378091c92424397225eeb6396cfe34": {
+    "stato": "GIALLO",
+    "esito_hash": "8b802a171e2112493c0375f7ba999f69"
+  },
+  "15b8c083d030fcf31ccbcd0b3d58c887": {
+    "stato": "GIALLO",
+    "esito_hash": "6e20f6c2624ff30b652300df3b46248e"
+  },
+  "7c99c6df62ea035f00d8f400b0659bf1": {
+    "stato": "GIALLO",
+    "esito_hash": "f492866857e9f439d1e3b1062c9e690c"
+  },
+  "5344f20ce0bc9b501f5bb20292e24900": {
+    "stato": "GIALLO",
+    "esito_hash": "fb709cac31fac65338efd3671c502879"
+  },
+  "845666c6b6a7fec4b61827e1b78d948d": {
+    "stato": "GIALLO",
+    "esito_hash": "7242c3e71e746134f5c79a2aa8efa894"
+  },
+  "dc85ed959f5fb9c1483fe4988548afc4": {
+    "stato": "GIALLO",
+    "esito_hash": "54221a8e525cf92bbef69cc4f65e3e6b"
+  },
+  "80eb0b7dad365bee80e6d30534e6f066": {
+    "stato": "GIALLO",
+    "esito_hash": "d62836854e6c5a70e90d41d2f431882e"
+  },
+  "9da9ef69c066b596ef49cfec3e461184": {
+    "stato": "GIALLO",
+    "esito_hash": "b9ac2f15010901e7f265e8fe268e5d2b"
+  },
+  "d4caa1e1762cdb71a4932cec34558763": {
+    "stato": "GIALLO",
+    "esito_hash": "7501ca4acc7bd449ee58efb621f664b0"
+  },
+  "fa41a3890d275e14162935ca9ecd3387": {
+    "stato": "GIALLO",
+    "esito_hash": "4b47ac669657cb0a4937d2bfc8cc3953"
+  },
+  "9c5ffb983ad84f30e49c4cf30f8202e6": {
+    "stato": "GIALLO",
+    "esito_hash": "a7ce050a0d08ddf7c37123b234f761f8"
+  },
+  "bc7ab2672356f6e6be3f9f6e30362bcd": {
+    "stato": "GIALLO",
+    "esito_hash": "db43b284bfc7c18d8a98b4d12fe32b4e"
+  },
+  "b2e331990ea17c1fe7defa80d8620051": {
+    "stato": "GIALLO",
+    "esito_hash": "00abf299c18d4632b99da36b55d2ea8a"
+  },
+  "bb32531e5081e1a67a77f17c72727b33": {
+    "stato": "GIALLO",
+    "esito_hash": "2bed6be4a3d13379b07d6d36105a442d"
+  },
+  "c5454846bd92176fd52ac04ac5f22352": {
+    "stato": "GIALLO",
+    "esito_hash": "c101836712b95f0588c515196c97d3ee"
+  },
+  "2579776358d880b2693ee6fdfc5afbe7": {
+    "stato": "GIALLO",
+    "esito_hash": "78bcad88c338bf58112a6ac11363a73c"
+  },
+  "2bd630e3bbeff13562ae480013a37907": {
+    "stato": "GIALLO",
+    "esito_hash": "e2b85123485a23bbdfe367de2465f081"
+  },
+  "076db5b1ecce9de1d2aec7bd9d1248a5": {
+    "stato": "GIALLO",
+    "esito_hash": "fe9456d047aa35d8a3e91474d9bf47c8"
+  },
+  "f633af07298c3fa96e8e1b00d8c94665": {
+    "stato": "GIALLO",
+    "esito_hash": "913a5dce4a11d7272e9d72a2d4b9c1b8"
+  },
+  "63253d75d55afe66ef0618eb35d8aa9a": {
+    "stato": "GIALLO",
+    "esito_hash": "4b011f085aad6c304733be89a21a4d79"
+  },
+  "4387884a79fb25c8e36dd48a7a49950c": {
+    "stato": "GIALLO",
+    "esito_hash": "ee3c1f74973e636cd58021b4c941a1ad"
+  },
+  "f2d6b5799149855388c29062316e0784": {
+    "stato": "GIALLO",
+    "esito_hash": "5ed5a5fe651dd5774275a6fddab61088"
+  },
+  "03bf11df863df281d8e0857ac908f577": {
+    "stato": "GIALLO",
+    "esito_hash": "e9e708f67162e90a86eae167a452f777"
+  },
+  "c594578d20b9c5ccd168cb945e7f48d6": {
+    "stato": "GIALLO",
+    "esito_hash": "b13d23ddd2e2c15b76120b818c60363c"
+  },
+  "80f0e6c78b9c0b317412c1c19b3be68b": {
+    "stato": "GIALLO",
+    "esito_hash": "4e8f40df2dbab710f1933eaaf1c53d33"
+  },
+  "289a8f4520d0f11cb52439e2dbbafd35": {
+    "stato": "GIALLO",
+    "esito_hash": "bb3d91129ecb5c9badb06fc08230090d"
+  },
+  "4c59c049d28c766232f6a6744a036bbf": {
+    "stato": "GIALLO",
+    "esito_hash": "94d61be154487350c072f8023b5d8ce6"
+  },
+  "66705aa171b22e4764b34480ca1fd483": {
+    "stato": "GIALLO",
+    "esito_hash": "e4a71a6f341a3bdc7817a990e33b09dd"
+  },
+  "139ee6a6eb37857e5d825482459a7d8e": {
+    "stato": "GIALLO",
+    "esito_hash": "6e488cfdf87fa1a8acc2fb594855c5e1"
+  },
+  "85b4553933232e9ab4bf236d206634c1": {
+    "stato": "GIALLO",
+    "esito_hash": "bdc6339d794885f1a919d84d001d72d9"
+  },
+  "f4e81095b500249246704f86a58c139e": {
+    "stato": "GIALLO",
+    "esito_hash": "fb709cac31fac65338efd3671c502879"
+  },
+  "f1af63ba7e9cfee28ee2f2dd3f4ac058": {
+    "stato": "GIALLO",
+    "esito_hash": "42fe1c8affddc2c12ff9289da5058d8b"
+  },
+  "23bda348290470c95de6f6bf691e2f51": {
+    "stato": "GIALLO",
+    "esito_hash": "8e2d6ddc0532821124829a9fa8636f3f"
+  },
+  "cc6907ae545b51a663efbf7e0cba1e18": {
+    "stato": "GIALLO",
+    "esito_hash": "faf8c9a5c33e1021a55af0af174fa982"
+  },
+  "469e70ea43ed362729875b898bfae6c4": {
+    "stato": "GIALLO",
+    "esito_hash": "46670d08032b6d3c8fbb5a4c62731a36"
+  },
+  "45bb1dbf0bc2ba1a2afe356bb0338ea1": {
+    "stato": "GIALLO",
+    "esito_hash": "f1ba012f63e2b228cec6b71c6a07cd8e"
+  },
+  "b261f929a72333960b8e6b96de693223": {
+    "stato": "GIALLO",
+    "esito_hash": "ef624d28446f9ccf49c48105c47f6874"
+  },
+  "96459918afd389ca30facd93eda7c66a": {
+    "stato": "GIALLO",
+    "esito_hash": "122eeef787cc3b114211cfb7ce844393"
+  },
+  "a3cc9f0821a82d44a64ed47fa6486c35": {
+    "stato": "GIALLO",
+    "esito_hash": "e0187129cd7b7eb7ead30b1623b748d5"
+  },
+  "6ec8029c966c40704f15c2eddd6130e0": {
+    "stato": "GIALLO",
+    "esito_hash": "6bd2ffa45305f2943588f75c80403d31"
+  },
+  "f328bdc7c437b5f8c4487c15979121b8": {
+    "stato": "GIALLO",
+    "esito_hash": "8bf6333a089e3f4254b17ff1cf93290a"
+  },
+  "f56c73449ed2e9773f8f539dd9ee6bc8": {
+    "stato": "GIALLO",
+    "esito_hash": "751ec5c3be3b5d343ca4613337199bf2"
+  },
+  "92af708cded809752045922ee35049c6": {
+    "stato": "GIALLO",
+    "esito_hash": "6a9612cb88f692bb33b9b48c3cddb5bb"
+  },
+  "9e7530d1656bdf34adb9e9f7e92874be": {
+    "stato": "GIALLO",
+    "esito_hash": "811f6062ac6164f7708d15d1b9ab3333"
+  },
+  "56478150714e2d16ce18205adaecaf53": {
+    "stato": "GIALLO",
+    "esito_hash": "c3add63b4c320a1d63a3508f675e3288"
+  },
+  "0ee7005316c01f53d8ddcfaba940e1fd": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "d63756d6df4319e3fc27e238a6a4faa8": {
+    "stato": "GIALLO",
+    "esito_hash": "86d3f3b97e0be26bead84adf49d679eb"
+  },
+  "2b1c50df58695f9110b50eb710367eec": {
+    "stato": "GIALLO",
+    "esito_hash": "6cc6936f9c830eeea0c5545a17c456c2"
+  },
+  "0de45ea511f5d0b08b83f6b92f5a00ad": {
+    "stato": "GIALLO",
+    "esito_hash": "40f4e78acf9ef4966989023954ff16ba"
+  },
+  "ae93d093d2028d7db45cb4c44f193244": {
+    "stato": "GIALLO",
+    "esito_hash": "056a8708efd83d587528340ad986de92"
+  },
+  "92684234dbec95d1a90239909a0c46b6": {
+    "stato": "GIALLO",
+    "esito_hash": "5528a1dc5f3ac955ab6171be4079769a"
+  },
+  "78b10bda91aeab4083b7ad5f2bc84793": {
+    "stato": "GIALLO",
+    "esito_hash": "3895c7f550f0115157779139eeb7438f"
+  },
+  "ff8ddfcc3b570142bf71f99d33c84187": {
+    "stato": "GIALLO",
+    "esito_hash": "6ff19219b93d128d7055ebd5e95123ec"
+  },
+  "0d80aed0cc78718780b442f3f40622df": {
+    "stato": "GIALLO",
+    "esito_hash": "0a3c17e5c26b82b3301961ec5ff7b822"
+  },
+  "0aab114584eda73fb0256bdff14084de": {
+    "stato": "GIALLO",
+    "esito_hash": "0bee7848976142ce9f3321bd270638b2"
+  },
+  "515aace727808484e35a897419ece8e3": {
+    "stato": "GIALLO",
+    "esito_hash": "0b5aaf48450b69832277e07db786930d"
+  },
+  "6abdea3228f26240a4d8a88ee0e536b7": {
+    "stato": "GIALLO",
+    "esito_hash": "429d869c3b1a1819fde2c7a7faef789c"
+  },
+  "224b84991e495c56ee97dac4130ddf32": {
+    "stato": "GIALLO",
+    "esito_hash": "0527b6139e7abe419720920f0f6d5e7f"
+  },
+  "336b4767386e9955b42a16828d87c7fa": {
+    "stato": "ROSSO",
+    "esito_hash": "e2d9bc5b336d7b501de3f8975eef1088"
+  },
+  "e25c130ad3f72a926eb712732854ce34": {
+    "stato": "GIALLO",
+    "esito_hash": "58fa4bb4688c04454bde4bb1083791e7"
+  },
+  "337a95b1109b91405d2fcfc640e5cc6c": {
+    "stato": "GIALLO",
+    "esito_hash": "1e9d4181456896356726bac5fe2348f4"
+  },
+  "a86586306efd6b9767300a5788e14537": {
+    "stato": "GIALLO",
+    "esito_hash": "220ef78c596705d833062d92e59ea2bb"
+  },
+  "9cf7c6aff21dc45e0c69db1b078c8796": {
+    "stato": "GIALLO",
+    "esito_hash": "b36e0a0a923d95cf4fe77953ad11b6b2"
+  },
+  "6d6a5faeb9ae5d045e7d21000ec76d67": {
+    "stato": "GIALLO",
+    "esito_hash": "c230e0b162b34950b71395335104fea4"
+  },
+  "b1024385c09a4f4f1d0ee4c44ec56eda": {
+    "stato": "GIALLO",
+    "esito_hash": "36210afe552573c25330a522d0763137"
+  },
+  "e6422ee0381e3730e6ba25b9b956a290": {
+    "stato": "GIALLO",
+    "esito_hash": "f04b39aadb550d2afb581fda6dceb441"
+  },
+  "4bb36034979e7a97f0d9cdb55a439551": {
+    "stato": "GIALLO",
+    "esito_hash": "0d9c7e63cdd07359c65de3e6b1ae089f"
+  },
+  "f799dbbc5c93ce817bcbe81d369a42ea": {
+    "stato": "GIALLO",
+    "esito_hash": "9afe857469d101344061b8fa8dbafddd"
+  },
+  "1e4c534f3e349d26875a465a60e709a8": {
+    "stato": "GIALLO",
+    "esito_hash": "b82cfd4cc6f9357d7cbf5f2ef059d58e"
+  },
+  "27b7213ee7129e8b88051954dfcb2914": {
+    "stato": "GIALLO",
+    "esito_hash": "8b632cb997397592d76a7d909eaa0dcb"
+  },
+  "5de41c2f81cdef59cd000d473b507752": {
+    "stato": "GIALLO",
+    "esito_hash": "a00fbfe9d7632758f010f2bf3b1de878"
+  },
+  "595b8aa4b841324d701f0936d40c1190": {
+    "stato": "GIALLO",
+    "esito_hash": "ca9267e72422a4cef570af811cb62673"
+  },
+  "faa67de3839bca252ef1c58256af61c6": {
+    "stato": "GIALLO",
+    "esito_hash": "015513c7a0dcf52dd13127e2cb91d00c"
+  },
+  "5e1a98611f0acbf7ba894a5eba5e2c16": {
+    "stato": "GIALLO",
+    "esito_hash": "40c0dfb3f653a1156128c0a5f5d7cb2d"
+  },
+  "b2aeccd6d60b6b2969e0c19395b961ed": {
+    "stato": "GIALLO",
+    "esito_hash": "9d4a3714a36d45b59579274d8a7117d6"
+  },
+  "fc4117bf12092460c777540238ba8752": {
+    "stato": "GIALLO",
+    "esito_hash": "013c67cee0263d4dd6d69c3f09d214a5"
+  },
+  "3e803db6862882e16520dcc9d5ffb5c1": {
+    "stato": "GIALLO",
+    "esito_hash": "5e0b287c5d40ddb27673fcbd976791e1"
+  },
+  "b194c13e0a418ed9b3ef350c9ff229f3": {
+    "stato": "GIALLO",
+    "esito_hash": "08fd5d0191cd2a8936d35dafcf6be51e"
+  },
+  "7eb8b0faa71aa10c4b24ac10853883e6": {
+    "stato": "GIALLO",
+    "esito_hash": "bdccd97db13637a70c5aeb41e22bba43"
+  },
+  "978620da9210ae47c4d3131003e26045": {
+    "stato": "GIALLO",
+    "esito_hash": "beaab7e66a71cb4842de8b9d6d409787"
+  },
+  "edc5dbbce87fd9c290b232d727cc1514": {
+    "stato": "GIALLO",
+    "esito_hash": "39ceec3fd4aec537cfebd34875101fec"
+  },
+  "7b5c8a347b1991154d7760d582e406e9": {
+    "stato": "GIALLO",
+    "esito_hash": "acec669c96634fb1df4771d523195bd4"
+  },
+  "2bfa9904252ee9ceadb349cb470b881d": {
+    "stato": "GIALLO",
+    "esito_hash": "9c663be260c3cf1b925024e3513afd6f"
+  },
+  "ecbcf1421d46b8f89f124a07601c645b": {
+    "stato": "GIALLO",
+    "esito_hash": "cf00fbed5d1f103a8bb86090e1265288"
+  },
+  "cd21cb214fb2b6bccc9b7e7bc3432a1f": {
+    "stato": "GIALLO",
+    "esito_hash": "3bd5cc4aa881e7521d31cb329493d375"
+  },
+  "23e27af7a561f548432c5442a3b347ac": {
+    "stato": "GIALLO",
+    "esito_hash": "c83d78829fc4aef5619b66e626e75c55"
+  },
+  "726fd57afd30903bfb3ebb8cd7f850d9": {
+    "stato": "GIALLO",
+    "esito_hash": "c810e0bc423a456f7a5b2267ffe1e0f0"
+  },
+  "3704e5172befef49c06917b79725e949": {
+    "stato": "GIALLO",
+    "esito_hash": "58fb6fb2969befe168ca4eab8f3601f7"
+  },
+  "f5f796eeea55a8b2ae17804e85672fe7": {
+    "stato": "GIALLO",
+    "esito_hash": "fb2a2413113406f3224b669da98670e6"
+  },
+  "410af3c4e008010fb4f3c395ffb319d9": {
+    "stato": "GIALLO",
+    "esito_hash": "67c3e22192ed9aabdd4b8009992625df"
+  },
+  "ce874fe837f09f34db72d05c45fa7f64": {
+    "stato": "GIALLO",
+    "esito_hash": "0264ab354b540e22283f0189b6b5c2cb"
+  },
+  "42c7daaf496a198ce97c602412ffc0c0": {
+    "stato": "GIALLO",
+    "esito_hash": "89c1e378e8ba449d03dec4facd3d77f0"
+  },
+  "d082a0343bd0c2de65e9354e0b73b4f5": {
+    "stato": "GIALLO",
+    "esito_hash": "ca1782caeb90e1b7be9bed6e8834ba23"
+  },
+  "7ad80ea7745c412edb5c15375754ab35": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "75e60b2e02442cb5e31b302cf4d13caa": {
+    "stato": "GIALLO",
+    "esito_hash": "bd835485209430d15e64a7c5668b98fa"
+  },
+  "ebe63c551d33c96d0074c7b70e486dc7": {
+    "stato": "GIALLO",
+    "esito_hash": "edf00ad25ce7b47b32e4b822aebaba4b"
+  },
+  "92008942576cb0b23329a20caa40f3a6": {
+    "stato": "GIALLO",
+    "esito_hash": "efe3855b758c9a426611076cd55a845e"
+  },
+  "8d7838fa819134558b1962b2340615b7": {
+    "stato": "GIALLO",
+    "esito_hash": "bc7167b374db039e04b29b1169312490"
+  },
+  "01f93fcdce6a11b4137e30f8c9e15ca6": {
+    "stato": "GIALLO",
+    "esito_hash": "26fe4ce25e4c9f9adc667b196978faf6"
+  },
+  "a45087ccdebcf9d48a341f652efde23b": {
+    "stato": "GIALLO",
+    "esito_hash": "57f534f7d75cdd0ab8d3d6a1839b8b38"
+  },
+  "ea43b8db0272a9a9474a5c326c4c9da4": {
+    "stato": "GIALLO",
+    "esito_hash": "387bb8f5a7b4ffdbded24887058dd0bc"
+  },
+  "26adaf78e8822117205d5eeb351d2436": {
+    "stato": "GIALLO",
+    "esito_hash": "fba04981b7bbeae995fbf0a43a774873"
+  },
+  "3bde87ed52bfef0f7511abc927b9a0a4": {
+    "stato": "GIALLO",
+    "esito_hash": "4c583ce07b90a6b7c3855e23954c238f"
+  },
+  "4c4f07153d86d2fb53f15f8932405b4e": {
+    "stato": "GIALLO",
+    "esito_hash": "b560c422506df0dcb03ecc0db20bd715"
+  },
+  "b15c6b1f14eaa320e111c259d244b706": {
+    "stato": "GIALLO",
+    "esito_hash": "1ca808aa0e9453de2915b297eeaf8fef"
+  },
+  "cfe7c176d491b8918bcc26c5afb22f81": {
+    "stato": "GIALLO",
+    "esito_hash": "f91230aff56b0ad1856813fea34f74e1"
+  },
+  "78e31ca4981a94fb04c9d788d148e681": {
+    "stato": "GIALLO",
+    "esito_hash": "4eaf7a17fa6a88c94433ac4f4348cc12"
+  },
+  "e4c66d1b74932bd0c404f879e6115faf": {
+    "stato": "GIALLO",
+    "esito_hash": "6abe29bbb21c10ed4574eeacb0622cfd"
+  },
+  "bc4c43352be9aad830ebd8cc649ed369": {
+    "stato": "GIALLO",
+    "esito_hash": "b899b379b13c9df575cc325c53389b68"
+  },
+  "0cf45e46c02e40d8c39094c30e99fbea": {
+    "stato": "GIALLO",
+    "esito_hash": "048057e4f983e94f4841b6cc4f377dad"
+  },
+  "eae2d539bbe24735607e5a93cca0bb15": {
+    "stato": "GIALLO",
+    "esito_hash": "c2c1faf136e0439b6d5832f3d4eed5c7"
+  },
+  "6fa54767ff27bbf56c0dde9daf94e22b": {
+    "stato": "GIALLO",
+    "esito_hash": "6bfbaf9d4ee91f56f60c60a87756d432"
+  },
+  "a7149ed969f74396604f041e5670a630": {
+    "stato": "GIALLO",
+    "esito_hash": "602b416c19281d79be919bc33e92763c"
+  },
+  "f0628c9808da207a50100f8858f031e2": {
+    "stato": "GIALLO",
+    "esito_hash": "17a4ddc8dced3d8e222ddf06bf6c235d"
+  },
+  "76838c5836b2fb08063035be2a702943": {
+    "stato": "GIALLO",
+    "esito_hash": "60768e8e416b8dac05f24b1a25ba56fa"
+  },
+  "14845ead57a6a86718a4f891697cea11": {
+    "stato": "ROSSO",
+    "esito_hash": "0917af245cb66da7bd691ea5afedfeca"
+  },
+  "5c429b291013276ffb20696e3e79a332": {
+    "stato": "GIALLO",
+    "esito_hash": "7f9521fbfc5596dcc29147bd61a7d6e8"
+  },
+  "87e0d85ad0e8b5b88213d19bfabcafc8": {
+    "stato": "GIALLO",
+    "esito_hash": "faaae664ce68f85a250fcb90ff4cae04"
+  },
+  "1016e5b2324d7ca8bac59889f8e68260": {
+    "stato": "GIALLO",
+    "esito_hash": "ea85f60b1769db04d7e8f7bee92bfac0"
+  },
+  "b9857a598e268ae0e89d401788dc862b": {
+    "stato": "GIALLO",
+    "esito_hash": "024b4038e2e601cafd146b15fa999a77"
+  },
+  "ffe9b224d662a7c5ed4e6423f3e4898e": {
+    "stato": "GIALLO",
+    "esito_hash": "ec76fe1e4c22dd34a1596719a636a5c6"
+  },
+  "1dae8fe4c3536144f155eefae781736a": {
+    "stato": "GIALLO",
+    "esito_hash": "eacc854c79387e3fab96eaf085ac7a5a"
+  },
+  "a4f9f750d62f708333b6b6da5547c98e": {
+    "stato": "GIALLO",
+    "esito_hash": "c1e9d2b2690d1d36c977e7d8b01d64a4"
+  },
+  "b13c46aeb45b46f1f6de0a14529d977a": {
+    "stato": "GIALLO",
+    "esito_hash": "e596eb5dd10f638b7f6c9f502435eb03"
+  },
+  "156b597d80796d79bd493f210a29c455": {
+    "stato": "ROSSO",
+    "esito_hash": "77240f40403b40acad15b1eeb79ff7d8"
+  },
+  "03b8307ba971d0a650289c74c3ed1a0b": {
+    "stato": "GIALLO",
+    "esito_hash": "f0900cc5c624df9bda0b7b9dd24efbb4"
+  },
+  "d7795e2d7161d1d3618b476c60011c66": {
+    "stato": "GIALLO",
+    "esito_hash": "a3175cef96b8fab607aeeca358d34c8f"
+  },
+  "4e60c87522a6bb103945926f14acd5d7": {
+    "stato": "GIALLO",
+    "esito_hash": "398681ea47087e5dc5d7bf591bc223d4"
+  },
+  "9360058e33a53a6b22ada6425e53bd88": {
+    "stato": "GIALLO",
+    "esito_hash": "557ccbe46d4c366042d2d37464664e2d"
+  },
+  "acd9cd4a59b330138f895a5c901ae726": {
+    "stato": "GIALLO",
+    "esito_hash": "1c6e46302eb47a6e0fb5baee80d42c41"
+  },
+  "7f13d4cffe3d5023ed1e677d81c18c3c": {
+    "stato": "GIALLO",
+    "esito_hash": "9038aa0215a05fc8e6e9a94cca6bc5d4"
+  },
+  "ee35fc710385a5dd51b4e8203e3ddcc2": {
+    "stato": "GIALLO",
+    "esito_hash": "3e2b64024733bfe268b3ada355bbb7af"
+  },
+  "36f73d269f7c82a896a70e5404d956e3": {
+    "stato": "ROSSO",
+    "esito_hash": "5157054a033999f93ce3ff13a762d250"
+  },
+  "aac9dde3421de55997574d5738e88298": {
+    "stato": "GIALLO",
+    "esito_hash": "b482583c8ce0a465cdf49bd012f59822"
+  },
+  "cae5dad9e4a003bf4ea5582b82cd5c36": {
+    "stato": "GIALLO",
+    "esito_hash": "49f578c96a2851ee2387d577811075ae"
+  },
+  "f2d33794146d416310cb2ae6cf5a5bde": {
+    "stato": "GIALLO",
+    "esito_hash": "27aa58dff933214972ffc8d7a20709d4"
+  },
+  "fe4b191ce8ba321962e583932bcf73ea": {
+    "stato": "GIALLO",
+    "esito_hash": "d16e96d9037b141000c2054d645d0b71"
+  },
+  "823051e66fecbbd8f89441787e6fbfcc": {
+    "stato": "GIALLO",
+    "esito_hash": "2ae59d79a4523b443cc01dfd52d5913e"
+  },
+  "38662896fd2f590258f66b0c21482233": {
+    "stato": "ROSSO",
+    "esito_hash": "0bcabcab7bcad81c2fe663e8bdd85aed"
+  },
+  "93bb94a35ee92de5f3d72a77d73a7ee1": {
+    "stato": "GIALLO",
+    "esito_hash": "58e8ec17d61c4ee040855071f7d12c4a"
+  },
+  "4c96e24b96d6658248b14aa68819806a": {
+    "stato": "GIALLO",
+    "esito_hash": "e1588581cf0610a02769d44c309d8930"
+  },
+  "3a975b5c0baf65f699afdd85bc2d34c2": {
+    "stato": "GIALLO",
+    "esito_hash": "c04cca5e98948017bddcc0f02f476053"
+  },
+  "2693ae1da33388f59495f8c9e86efec9": {
+    "stato": "GIALLO",
+    "esito_hash": "1820e215a05bad5616d4b6a60f4963d8"
+  },
+  "93fecd57286b5c5b30e9cba94e7875d8": {
+    "stato": "GIALLO",
+    "esito_hash": "7e0b6b47dc7a67b96941753023e3d738"
+  },
+  "d488e4ebe8dd84f428a1ff910b0d847d": {
+    "stato": "GIALLO",
+    "esito_hash": "f4bc93512802a04e959a4099b69de1bd"
+  },
+  "bbcd69a5234fccc5efdb542100d49907": {
+    "stato": "GIALLO",
+    "esito_hash": "eacc854c79387e3fab96eaf085ac7a5a"
+  },
+  "8eb98fcb9cb63c9871905af33ef3cb92": {
+    "stato": "GIALLO",
+    "esito_hash": "a33f912ed931acca0c6a1b9bb854b87a"
+  },
+  "2b43806cee3271e0be7909dca4a309a4": {
+    "stato": "GIALLO",
+    "esito_hash": "ee907919e11235ad63f21133d688256c"
+  },
+  "2589d346e19eb7d2768b3775f3e5da9b": {
+    "stato": "GIALLO",
+    "esito_hash": "45a75067a296c79eb3b8bda191e8b3db"
+  },
+  "6839bce4966f175d092306ee5d84aafc": {
+    "stato": "GIALLO",
+    "esito_hash": "162120077761e1e811fad8dd52aa8b0e"
+  },
+  "f3d07030829950b7fddcad5049c26d4e": {
+    "stato": "GIALLO",
+    "esito_hash": "a229274e2fbe3c5e69929d8959ea629b"
+  },
+  "9882dd00da0faa64fdb4e8a5deff9264": {
+    "stato": "GIALLO",
+    "esito_hash": "081baa7ac60637b0e239f3ed6fbdaedf"
+  },
+  "916c1dd4d61bc206987e5bd21da9a821": {
+    "stato": "GIALLO",
+    "esito_hash": "6d3ac66cfa9fd1c38f6dca925f6592e2"
+  },
+  "9113a0e5c8da3272ffd57e75fe29cf90": {
+    "stato": "GIALLO",
+    "esito_hash": "f03c6707b25f6b85a2b0328f9c11a14b"
+  },
+  "c11c67703c816c23f32e6a8590ccb434": {
+    "stato": "GIALLO",
+    "esito_hash": "38e095ec820a95f637e96133e1368023"
+  },
+  "2ce76155639f53e99b5c4153fd650f22": {
+    "stato": "GIALLO",
+    "esito_hash": "fd6971551a1b4467c52f0622f3975b6f"
+  },
+  "2d0617486686f618b27ed3d75c1f0521": {
+    "stato": "ROSSO",
+    "esito_hash": "160db63e669c3dd6867b25d35d96a755"
+  },
+  "9bdc1f95b273fa7cde18ba4d5d2c17c3": {
+    "stato": "GIALLO",
+    "esito_hash": "82508cace08d11321157606fce701b71"
+  },
+  "a55b95b9b001bb3a28eb400fd32c453b": {
+    "stato": "GIALLO",
+    "esito_hash": "ebcef0663abbb62591436d3ff73a41b1"
+  },
+  "b532d942f900fa2773517d09970fee76": {
+    "stato": "ROSSO",
+    "esito_hash": "8fa721118aa005e9acf5d80e09c2761a"
+  },
+  "9b65df317963934f7993a844f249d024": {
+    "stato": "GIALLO",
+    "esito_hash": "a7b9c9c4a63e63656bf8f8d4f3d8d82a"
+  },
+  "daf322a3247c71a8018c58b7b67d4c92": {
+    "stato": "GIALLO",
+    "esito_hash": "9d382f7e530b22e92a747f8301f4a669"
+  },
+  "ecb896e34770aa33cd60941cd44ef67f": {
+    "stato": "ROSSO",
+    "esito_hash": ""
+  },
+  "dc21d61250f48eaa95e2ef7ebf11d77b": {
+    "stato": "GIALLO",
+    "esito_hash": "3e216cd4e358796f9df39ca0f529179d"
+  },
+  "93ab865779fd84190b3aeea4ce4da448": {
+    "stato": "GIALLO",
+    "esito_hash": "5d7f010b6f3d94732348876e0a2f9f10"
+  },
+  "ad46b9c2f16aa626eb5473932d3ae680": {
+    "stato": "GIALLO",
+    "esito_hash": "0e034a92f73fe2597ea6ecf09e6ca387"
+  },
+  "ba73314dca95c54b936c3b68d2e542e4": {
+    "stato": "GIALLO",
+    "esito_hash": "e71a6b061b20faeab6e2f0fcbdc794ae"
+  },
+  "2925469a2c39fbde154198eb54638483": {
+    "stato": "GIALLO",
+    "esito_hash": "9dc69cccfc2497c08f5922c95f28b996"
+  },
+  "39d974fb767c6d1032584e7bf71c61b5": {
+    "stato": "GIALLO",
+    "esito_hash": "00438eda1427924b928d0aca7681fc99"
+  },
+  "e877dd88e6965b9f99e2f58282c57f38": {
+    "stato": "GIALLO",
+    "esito_hash": "b872553cc1d343714cd453b309a8e8ba"
+  },
+  "409f45d08b782e3f4c4b0d85016fc6fb": {
+    "stato": "GIALLO",
+    "esito_hash": "fca9314babb173bca3eb37d8afbec1fc"
+  },
+  "657c1d9a49ed2e747f5aaa199eafb0e5": {
+    "stato": "GIALLO",
+    "esito_hash": "d11145c795625d8ebc0f2d291e61e46c"
+  },
+  "d07bc3ca4c44c08d0b367825768d6c79": {
+    "stato": "GIALLO",
+    "esito_hash": "2f0fe7da1d1799c955adfba995e7c631"
+  },
+  "36585e8400db28742c081e3aa95d06db": {
+    "stato": "GIALLO",
+    "esito_hash": "63c8488b2e2dac9bfb50dcea7d2d479b"
+  },
+  "058dbe6968b95b9e4669e9966802fe2b": {
+    "stato": "GIALLO",
+    "esito_hash": "2cd8143ca8e1bf0d6719754d51b6e226"
+  },
+  "f714d5e7389abae65bd603f132518458": {
+    "stato": "GIALLO",
+    "esito_hash": "135cdfd5a9b39949da49856920c5f52a"
+  },
+  "a799829c953f6f32b9bd82bcd86a32de": {
+    "stato": "GIALLO",
+    "esito_hash": "10cb7a35731864c1282412861965bc1c"
+  },
+  "6b585248d4f106576a2a92a82697b29d": {
+    "stato": "ROSSO",
+    "esito_hash": "175aac13cd78be45ad801748a771486a"
+  },
+  "2a5c487e21345ebb8638305572df94e6": {
+    "stato": "GIALLO",
+    "esito_hash": "ad00814263487b6cd23d27de1e8ea4fe"
+  },
+  "5eaa1b32585ded25c53b87318f64c00f": {
+    "stato": "GIALLO",
+    "esito_hash": "968406e96295a49e5890967031ed2615"
+  },
+  "cb3c82af0bd964218be5b4445ea92d02": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "84784f16c20e8356a33d28d93cf73dac": {
+    "stato": "GIALLO",
+    "esito_hash": "cd5682ef53218ff8202d84927f8cf1a8"
+  }
+}
