@@ -1,14 +1,9 @@
 import os
 import re
-import json
-import hashlib
-import requests
 from playwright.sync_api import sync_playwright
 
 AREU_USER = os.environ["AREU_USER"]
 AREU_PASS = os.environ["AREU_PASS"]
-TG_TOKEN = os.environ["TG_TOKEN"]
-TG_CHAT_ID = os.environ["TG_CHAT_ID"]
 
 BASE_AREU = "https://" + "www.areu.lombardia.it"
 LOGIN_URL = (
@@ -26,7 +21,6 @@ def main():
         context = browser.new_context(viewport={"width": 1366, "height": 900})
         page = context.new_page()
 
-        # 1. Login
         page.goto(LOGIN_URL, wait_until="domcontentloaded")
         page.wait_for_timeout(3000)
 
@@ -52,25 +46,22 @@ def main():
             page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
             page.wait_for_timeout(5000)
 
-        # 2. Trova tutti gli elementi visibili con testo "Milano" nel body
-        els = page.locator("body").get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
-        print(f"Trovati {len(els)} elementi 'Milano' nel body")
-        for i, el in enumerate(els):
-            outer = el.evaluate("e => e.outerHTML")
-            parent_outer = el.evaluate("e => e.parentElement ? e.parentElement.outerHTML : ''")
-            print(f"--- Elemento {i} ---")
-            print("OUTER:", outer[:250])
-            print("PARENT:", parent_outer[:300])
-            try:
-                el.click(force=True)
-                page.wait_for_timeout(4000)
-                testo_dopo = [r.strip() for r in page.inner_text("body").splitlines() if r.strip()]
-                # Stampa le righe dopo "Varese" (che è l'ultima voce del menu sinistro)
-                if "Varese" in testo_dopo:
-                    idx_v = testo_dopo.index("Varese")
-                    print("Contenuto dopo Varese:", testo_dopo[idx_v+1:idx_v+25])
-            except Exception as e:
-                print("Errore clic:", e)
+        print("NUMERO FRAMES:", len(page.frames))
+        for idx, f in enumerate(page.frames):
+            print(f"FRAME {idx} URL:", f.url)
+            els = f.get_by_text(re.compile(r"Milano", re.I)).all()
+            print(f"FRAME {idx} match 'Milano':", len(els))
+            for i, el in enumerate(els):
+                try:
+                    print(f"  [{i}] TAG/HTML:", el.evaluate("e => e.outerHTML")[:250])
+                    el.click(force=True, timeout=2000)
+                    page.wait_for_timeout(3000)
+                    righe = [r.strip() for r in f.inner_text("body").splitlines() if r.strip()]
+                    if "Varese" in righe:
+                        v_i = righe.index("Varese")
+                        print(f"  [{i}] DOPO VARESE:", righe[v_i+1:v_i+20])
+                except Exception as ex:
+                    print(f"  [{i}] ERR:", ex)
 
         browser.close()
 
