@@ -61,8 +61,9 @@ def main():
         page = context.new_page()
 
         # 1. Login
-        page.goto(LOGIN_URL, wait_until="networkidle")
-        
+        page.goto(LOGIN_URL, wait_until="domcontentloaded")
+        page.wait_for_timeout(3000)
+
         for btn_text in ["Chiudi il banner informativo", "Accetta", "Accetto", "Chiudi"]:
             btn = page.locator(f"button:has-text('{btn_text}'):visible, a:has-text('{btn_text}'):visible").first
             if btn.count() > 0:
@@ -74,53 +75,64 @@ def main():
         user_input.fill(AREU_USER)
         pass_input.fill(AREU_PASS)
 
-        # Clicca sul pulsante blu "Accedi"
         accedi_btn = page.locator('button:has-text("Accedi"):visible').first
         if accedi_btn.count() > 0:
             accedi_btn.click()
         else:
             pass_input.press("Enter")
 
-        page.wait_for_load_state("networkidle")
-        page.wait_for_timeout(3000)
+        page.wait_for_timeout(5000)
 
-        # 2. Verifica di essere nella pagina Area Stampa -> Interventi 118
+        # 2. Vai alla pagina Area Stampa -> Interventi 118 se non ci siamo già
         if "mass-media-interventi-118" not in page.url:
-            page.goto(INTERVENTI_URL, wait_until="networkidle")
-            page.wait_for_timeout(3000)
+            page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
+            page.wait_for_timeout(5000)
 
-        area_stampa = page.locator("a:has-text('Area Stampa'):visible").first
-        if area_stampa.count() > 0 and "solo eventi pubblici" in page.inner_text("body").lower():
-            area_stampa.click()
-            page.wait_for_timeout(1500)
-            sub_link = page.locator("a:has-text('Interventi'):visible, a:has-text('118'):visible").first
-            if sub_link.count() > 0:
-                sub_link.click()
-                page.wait_for_load_state("networkidle")
-                page.wait_for_timeout(3000)
+        # Se compare la pagina pubblica invece di quella stampa, entra in Area Stampa
+        if "solo eventi pubblici" in page.inner_text("body").lower():
+            area_stampa = page.locator("a:has-text('Area Stampa'):visible").first
+            if area_stampa.count() > 0:
+                area_stampa.click()
+                page.wait_for_timeout(1500)
+                sub_link = page.locator("a:has-text('Interventi'):visible, a:has-text('118'):visible").first
+                if sub_link.count() > 0:
+                    sub_link.click()
+                    page.wait_for_timeout(4000)
 
-        # 3. Clicca su "Milano" nel menu laterale sinistro
+        # 3. Cerca e clicca "Milano" in qualsiasi frame o elemento (menu laterale, tabella o select)
         target_frame = None
-        for frame in page.frames:
-            try:
-                milano_link = frame.locator("a").filter(has_text=re.compile(r"^\s*Milano\s*$", re.I)).first
-                if milano_link.count() > 0:
-                    milano_link.click(force=True)
-                    target_frame = frame
-                    break
-                el = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).first
-                if el.count() > 0:
-                    el.click(force=True)
-                    target_frame = frame
-                    break
-            except Exception:
-                continue
+        for _ in range(5):  # Riprova fino a 5 volte (10 sec) mentre carica la tabella
+            for frame in page.frames:
+                try:
+                    # Caso A: menu a tendina <select>
+                    selects = frame.locator("select").all()
+                    for sel in selects:
+                        if "milano" in sel.inner_text().lower():
+                            sel.select_option(label=re.compile(r"Milano", re.I))
+                            target_frame = frame
+                            break
+                    if target_frame:
+                        break
+
+                    # Caso B: qualsiasi elemento con testo esatto "Milano" (menu laterale o cella)
+                    el = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).first
+                    if el.count() > 0:
+                        el.click(force=True)
+                        target_frame = frame
+                        break
+                except Exception:
+                    continue
+            if target_frame:
+                break
+            page.wait_for_timeout(2000)
 
         if target_frame is None:
             print("URL attuale:", page.url)
+            print("Frames presenti:", [f.url for f in page.frames])
+            print("Testo pagina:", page.inner_text("body")[:800])
             raise RuntimeError("Link 'Milano' non trovato nella pagina")
 
-        page.wait_for_timeout(4000)
+        page.wait_for_timeout(5000)
 
         # 4. Legge le righe della tabella
         rows = target_frame.locator("tr").all()
@@ -196,7 +208,7 @@ def main():
                     seen[event_id] = {"stato": "ROSSO", "esito_hash": esito_hash}
 
                 elif esito_hash and esito_hash != record.get("esito_hash"):
-                    msg = f"🏥 <b>AGGIORNAMENTO ROSSO</b> | AREU MILANO\n\n{ev['summary']}\n\n<b>Esito mezzi:</b>\n{esito_testo}"
+                    msg = f"🏥 <b>AGGIORNAMENTO ROSSO</b> | AREU MILANO\n\n{ev['summary']}\n\n<b>Mezzi / Esito:</b>\n{esito_testo}"
                     alerts.append(msg)
                     seen[event_id]["esito_hash"] = esito_hash
 
