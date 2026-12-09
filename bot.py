@@ -71,21 +71,14 @@ def main():
         pass_input.press("Enter")
         page.wait_for_timeout(5000)
 
-        # Se non ha reindirizzato in automatico alla pagina interventi, ci va esplicitamente
         if "mass-media-interventi-118" not in page.url:
             page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
             page.wait_for_timeout(4000)
 
-        print("URL attuale dopo login:", page.url)
-
-        # 2. Cerca Milano (case-insensitive)
-        milano_el = page.locator("a, button, li, span, td").filter(has_text=re.compile(r"milano", re.I)).locator(":visible").first
-        if milano_el.count() == 0:
-            print("Testo visibile pagina:", page.locator("body").inner_text()[:1000])
-            raise RuntimeError("Voce Milano non trovata nella pagina")
-
+        # 2. Clicca sulla voce esatta "Milano" (qualsiasi tag HTML visibile)
+        milano_el = page.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).locator("visible=true").first
         milano_el.click()
-        page.wait_for_timeout(4000)
+        page.wait_for_timeout(5000)
 
         # 3. Legge eventi e sottorighe mezzi
         rows = page.locator("tr").all()
@@ -118,6 +111,8 @@ def main():
 
         if evento_corrente:
             eventi.append(evento_corrente)
+
+        print(f"Trovati {len(eventi)} eventi su Milano")
 
         # 4. Gestione notifiche: partenza rossa, giallo->rosso, chiusura/esito
         for ev in eventi:
