@@ -99,25 +99,26 @@ def main():
                     sub_link.click()
                     page.wait_for_timeout(4000)
 
-        # 3. Cerca e clicca "Milano" in qualsiasi frame o elemento (menu laterale, tabella o select)
+        # 3. Cerca e clicca TUTTI i "Milano" (menu laterale e/o select)
         target_frame = None
-        for _ in range(5):  # Riprova fino a 5 volte (10 sec) mentre carica la tabella
+        for _ in range(5):
             for frame in page.frames:
                 try:
-                    # Caso A: menu a tendina <select>
-                    selects = frame.locator("select").all()
-                    for sel in selects:
+                    # Se c'è un menu a tendina <select>
+                    for sel in frame.locator("select").all():
                         if "milano" in sel.inner_text().lower():
                             sel.select_option(label=re.compile(r"Milano", re.I))
                             target_frame = frame
-                            break
-                    if target_frame:
-                        break
 
-                    # Caso B: qualsiasi elemento con testo esatto "Milano" (menu laterale o cella)
-                    el = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).first
-                    if el.count() > 0:
-                        el.click(force=True)
+                    # Clicca tutti gli elementi con testo esatto "Milano" (così clicca anche il menu laterale Lista AAT)
+                    els = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
+                    if len(els) > 0:
+                        for el in els:
+                            try:
+                                el.click(force=True, timeout=1500)
+                                page.wait_for_timeout(1000)
+                            except Exception:
+                                pass
                         target_frame = frame
                         break
                 except Exception:
@@ -127,14 +128,11 @@ def main():
             page.wait_for_timeout(2000)
 
         if target_frame is None:
-            print("URL attuale:", page.url)
-            print("Frames presenti:", [f.url for f in page.frames])
-            print("Testo pagina:", page.inner_text("body")[:800])
-            raise RuntimeError("Link 'Milano' non trovato nella pagina")
+            raise RuntimeError("Elemento 'Milano' non trovato nella pagina")
 
         page.wait_for_timeout(5000)
 
-        # 4. Legge le righe della tabella
+        # 4. Legge le righe (prima cerca <tr>, poi fallback su blocchi <div>/<li> se non è una tabella classica)
         rows = target_frame.locator("tr").all()
         eventi = []
         evento_corrente = None
@@ -153,7 +151,7 @@ def main():
                     "summary": "\n".join(lines),
                     "text_upper": text.upper(),
                     "colore": get_colore(html),
-                    "html_debug": html[:300],
+                    "html_debug": html[:350],
                     "mezzi": []
                 }
             elif evento_corrente:
@@ -168,7 +166,12 @@ def main():
             eventi.append(evento_corrente)
 
         print(f"Trovati {len(eventi)} eventi su Milano")
-        if eventi and eventi[0]["colore"] is None:
+        if len(eventi) == 0:
+            # Diagnostica immediata per vedere cosa c'è nel frame dopo il clic su Milano
+            body_txt = target_frame.inner_text("body")
+            righe_non_vuote = [r.strip() for r in body_txt.splitlines() if r.strip()]
+            print("Prime 25 righe visibili nel frame:", righe_non_vuote[:25])
+        elif eventi[0]["colore"] is None:
             print("ATTENZIONE - HTML colore non riconosciuto nel primo evento:", eventi[0]["html_debug"])
 
         # 5. Filtra e prepara i messaggi Telegram
