@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import hashlib
 import requests
@@ -16,6 +17,7 @@ LOGIN_URL = (
     "&_com_liferay_login_web_portlet_LoginPortlet_redirect="
     "%2Fit%2Fweb%2Fhome%2Fmass-media-interventi-118"
 )
+INTERVENTI_URL = "https://" + "www.areu.lombardia.it" + "/it/web/home/mass-media-interventi-118"
 SEEN_FILE = "seen.json"
 
 ESCLUDI = ["MEDICO ACUTO"]
@@ -53,7 +55,7 @@ def main():
         context = browser.new_context(viewport={"width": 1280, "height": 900})
         page = context.new_page()
 
-        # 1. Apre pagina login e chiude eventuali cookie banner
+        # 1. Login
         page.goto(LOGIN_URL, wait_until="domcontentloaded")
         page.wait_for_timeout(3000)
         for btn_text in ["Accetta", "Accetto", "Chiudi", "OK"]:
@@ -62,21 +64,30 @@ def main():
                 btn.click()
                 page.wait_for_timeout(1000)
 
-        # 2. Compila solo i campi visibili di utente e password
         user_input = page.locator('input[type="text"]:visible, input[type="email"]:visible').first
         pass_input = page.locator('input[type="password"]:visible').first
-
         user_input.fill(AREU_USER)
         pass_input.fill(AREU_PASS)
         pass_input.press("Enter")
         page.wait_for_timeout(5000)
 
-        # 3. Seleziona Milano
-        milano_link = page.locator("text=Milano").first
-        milano_link.click()
+        # Se non ha reindirizzato in automatico alla pagina interventi, ci va esplicitamente
+        if "mass-media-interventi-118" not in page.url:
+            page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
+            page.wait_for_timeout(4000)
+
+        print("URL attuale dopo login:", page.url)
+
+        # 2. Cerca Milano (case-insensitive)
+        milano_el = page.locator("a, button, li, span, td").filter(has_text=re.compile(r"milano", re.I)).locator(":visible").first
+        if milano_el.count() == 0:
+            print("Testo visibile pagina:", page.locator("body").inner_text()[:1000])
+            raise RuntimeError("Voce Milano non trovata nella pagina")
+
+        milano_el.click()
         page.wait_for_timeout(4000)
 
-        # 4. Legge eventi e sottorighe mezzi
+        # 3. Legge eventi e sottorighe mezzi
         rows = page.locator("tr").all()
         eventi = []
         evento_corrente = None
@@ -108,7 +119,7 @@ def main():
         if evento_corrente:
             eventi.append(evento_corrente)
 
-        # 5. Gestione notifiche: partenza rossa, giallo->rosso, chiusura/esito
+        # 4. Gestione notifiche: partenza rossa, giallo->rosso, chiusura/esito
         for ev in eventi:
             if any(word in ev["text_upper"] for word in ESCLUDI):
                 continue
