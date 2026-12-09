@@ -9,7 +9,13 @@ AREU_PASS = os.environ["AREU_PASS"]
 TG_TOKEN = os.environ["TG_TOKEN"]
 TG_CHAT_ID = os.environ["TG_CHAT_ID"]
 
-LOGIN_URL = "https://areu.lombardia.it"
+LOGIN_URL = (
+    "https://" + "www.areu.lombardia.it" + "/web/home/login"
+    "?p_p_id=com_liferay_login_web_portlet_LoginPortlet"
+    "&p_p_lifecycle=0"
+    "&_com_liferay_login_web_portlet_LoginPortlet_redirect="
+    "%2Fit%2Fweb%2Fhome%2Fmass-media-interventi-118"
+)
 SEEN_FILE = "seen.json"
 
 ESCLUDI = ["MEDICO ACUTO"]
@@ -25,7 +31,7 @@ def save_seen(seen):
         json.dump(seen, f)
 
 def send_telegram(text):
-    url = f"https://telegram.org{TG_TOKEN}/sendMessage"
+    url = "https://" + "api.telegram.org" + "/bot" + TG_TOKEN + "/sendMessage"
     requests.post(url, json={"chat_id": TG_CHAT_ID, "text": text, "parse_mode": "HTML"})
 
 def get_colore(html):
