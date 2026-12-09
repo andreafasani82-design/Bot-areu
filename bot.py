@@ -19,45 +19,11 @@ LOGIN_URL = (
     "%2Fit%2Fweb%2Fhome%2Fmass-media-interventi-118"
 )
 INTERVENTI_URL = BASE_AREU + "/it/web/home/mass-media-interventi-118"
-SEEN_FILE = "seen.json"
-ESCLUDI = ["MEDICO ACUTO"]
-
-def load_seen():
-    if os.path.exists(SEEN_FILE):
-        with open(SEEN_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {}
-
-def save_seen(seen):
-    with open(SEEN_FILE, "w", encoding="utf-8") as f:
-        json.dump(seen, f, indent=2, ensure_ascii=False)
-
-def send_telegram(text):
-    url = "https://" + "api.telegram.org/bot" + TG_TOKEN + "/sendMessage"
-    r = requests.post(url, json={"chat_id": TG_CHAT_ID, "text": text, "parse_mode": "HTML"})
-    if not r.ok:
-        print("Errore Telegram:", r.text)
-
-def get_colore(html):
-    h = html.lower()
-    if any(k in h for k in ["rosso", "red", "_r.", "-r.", "codice_r", "codicer", "d32f2f", "e53935", "ff0000", "c62828", "dc3545"]):
-        return "ROSSO"
-    if any(k in h for k in ["giallo", "yellow", "_g.", "-g.", "codice_g", "codiceg", "fbc02d", "fdd835", "ffc107", "ffeb3b"]):
-        return "GIALLO"
-    if any(k in h for k in ["verde", "green", "_v.", "-v.", "codice_v", "codicev", "388e3c", "43a047", "28a745", "4caf50"]):
-        return "VERDE"
-    return None
 
 def main():
-    seen = load_seen()
-    alerts = []
-
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            viewport={"width": 1366, "height": 900},
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-        )
+        context = browser.new_context(viewport={"width": 1366, "height": 900})
         page = context.new_page()
 
         # 1. Login
@@ -68,11 +34,10 @@ def main():
             btn = page.locator(f"button:has-text('{btn_text}'):visible, a:has-text('{btn_text}'):visible").first
             if btn.count() > 0:
                 btn.click()
-                page.wait_for_timeout(800)
+                page.wait_for_timeout(500)
 
-        user_input = page.locator('input[type="text"]:visible, input[type="email"]:visible').first
+        page.locator('input[type="text"]:visible, input[type="email"]:visible').first.fill(AREU_USER)
         pass_input = page.locator('input[type="password"]:visible').first
-        user_input.fill(AREU_USER)
         pass_input.fill(AREU_PASS)
 
         accedi_btn = page.locator('button:has-text("Accedi"):visible').first
@@ -83,133 +48,31 @@ def main():
 
         page.wait_for_timeout(5000)
 
-        # 2. Vai alla pagina Interventi 118 se non ci siamo già
         if "mass-media-interventi-118" not in page.url:
             page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
             page.wait_for_timeout(5000)
 
-        # Chiude eventuale banner cookie rimasto
-        for btn_text in ["Chiudi il banner informativo", "Accetta", "Accetto", "Chiudi"]:
-            btn = page.locator(f"button:has-text('{btn_text}'):visible, a:has-text('{btn_text}'):visible").first
-            if btn.count() > 0:
-                try:
-                    btn.click(timeout=1000)
-                except Exception:
-                    pass
-
-        # 3. Clic fisico tramite coordinate su "Milano" (Lista AAT)
-        target_frame = page.main_frame
-        aperto = False
-
-        for frame in page.frames:
-            els = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
-            for el in els:
-                try:
-                    el.scroll_into_view_if_needed(timeout=2000)
-                    box = el.bounding_box()
-                    if box and box["width"] > 0 and box["height"] > 0:
-                        # Simula clic umano al centro esatto della scritta Milano
-                        page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
-                        page.wait_for_timeout(4000)
-                        if "SOREU:" in frame.inner_text("body").upper():
-                            target_frame = frame
-                            aperto = True
-                            break
-                except Exception:
-                    continue
-            if aperto:
-                break
-
-        if not aperto:
-            # Diagnostica HTML attorno a "Milano" per vedere che elemento è
-            html_body = page.content()
-            idx = html_body.lower().find("milano")
-            print("HTML attorno a Milano:", html_body[max(0, idx-250):idx+350])
-
-        # 4. Legge le righe della tabella
-        rows = target_frame.locator("tr").all()
-        eventi = []
-        evento_corrente = None
-
-        for row in rows:
-            text = row.inner_text().strip()
-            html = row.inner_html()
-            if not text:
-                continue
-
-            if "SOREU:" in text.upper() or "(MI)" in text.upper():
-                if evento_corrente:
-                    eventi.append(evento_corrente)
-                lines = [l.strip() for l in text.splitlines() if l.strip()]
-                evento_corrente = {
-                    "summary": "\n".join(lines),
-                    "text_upper": text.upper(),
-                    "colore": get_colore(html),
-                    "html_debug": html[:400],
-                    "mezzi": []
-                }
-            elif evento_corrente:
-                col_mezzo = get_colore(html)
-                pulito = " ".join(text.split())
-                evento_corrente["mezzi"].append({
-                    "testo": pulito,
-                    "colore": col_mezzo or ""
-                })
-
-        if evento_corrente:
-            eventi.append(evento_corrente)
-
-        print(f"Trovati {len(eventi)} eventi su Milano")
-        if eventi and eventi[0]["colore"] is None:
-            print("ATTENZIONE - HTML colore non riconosciuto nel primo evento:", eventi[0]["html_debug"])
-
-        # 5. Filtra e prepara i messaggi Telegram
-        for ev in eventi:
-            if any(word in ev["text_upper"] for word in ESCLUDI):
-                continue
-
-            ha_mezzo_rosso = any(m["colore"] == "ROSSO" for m in ev["mezzi"])
-            is_rosso = (ev["colore"] == "ROSSO") or ha_mezzo_rosso
-            is_giallo = (ev["colore"] == "GIALLO")
-
-            if not is_rosso and not is_giallo:
-                continue
-
-            id_base = "\n".join(ev["summary"].splitlines()[:2])
-            event_id = hashlib.md5(id_base.encode("utf-8")).hexdigest()
-            record = seen.get(event_id, {"stato": None, "esito_hash": ""})
-
-            esiti = [
-                f"• [{m['colore'] or '?'}] {m['testo']}"
-                for m in ev["mezzi"]
-                if any(k in m["testo"].upper() for k in ["OSPEDALE", "DECEDUT", "RIFIUT", "NON TRASP", "POSTO", "INVIAT"])
-            ]
-            esito_testo = "\n".join(esiti)
-            esito_hash = hashlib.md5(esito_testo.encode("utf-8")).hexdigest() if esiti else ""
-
-            if is_giallo and not is_rosso and record["stato"] is None:
-                seen[event_id] = {"stato": "GIALLO", "esito_hash": esito_hash}
-
-            elif is_rosso:
-                if record["stato"] != "ROSSO":
-                    titolo = "⚠️ <b>GIALLO ➔ ROSSO</b>" if record["stato"] == "GIALLO" else "🚨 <b>CODICE ROSSO</b>"
-                    msg = f"{titolo} | AREU MILANO\n\n{ev['summary']}"
-                    if esito_testo:
-                        msg += f"\n\n🚑 <b>Mezzi / Esito:</b>\n{esito_testo}"
-                    alerts.append(msg)
-                    seen[event_id] = {"stato": "ROSSO", "esito_hash": esito_hash}
-
-                elif esito_hash and esito_hash != record.get("esito_hash"):
-                    msg = f"🏥 <b>AGGIORNAMENTO ROSSO</b> | AREU MILANO\n\n{ev['summary']}\n\n<b>Mezzi / Esito:</b>\n{esito_testo}"
-                    alerts.append(msg)
-                    seen[event_id]["esito_hash"] = esito_hash
+        # 2. Trova tutti gli elementi visibili con testo "Milano" nel body
+        els = page.locator("body").get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
+        print(f"Trovati {len(els)} elementi 'Milano' nel body")
+        for i, el in enumerate(els):
+            outer = el.evaluate("e => e.outerHTML")
+            parent_outer = el.evaluate("e => e.parentElement ? e.parentElement.outerHTML : ''")
+            print(f"--- Elemento {i} ---")
+            print("OUTER:", outer[:250])
+            print("PARENT:", parent_outer[:300])
+            try:
+                el.click(force=True)
+                page.wait_for_timeout(4000)
+                testo_dopo = [r.strip() for r in page.inner_text("body").splitlines() if r.strip()]
+                # Stampa le righe dopo "Varese" (che è l'ultima voce del menu sinistro)
+                if "Varese" in testo_dopo:
+                    idx_v = testo_dopo.index("Varese")
+                    print("Contenuto dopo Varese:", testo_dopo[idx_v+1:idx_v+25])
+            except Exception as e:
+                print("Errore clic:", e)
 
         browser.close()
-
-    for alert in reversed(alerts):
-        send_telegram(alert)
-
-    save_seen(seen)
 
 if __name__ == "__main__":
     main()
