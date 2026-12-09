@@ -83,56 +83,50 @@ def main():
 
         page.wait_for_timeout(5000)
 
-        # 2. Vai alla pagina Area Stampa -> Interventi 118 se non ci siamo già
+        # 2. Vai alla pagina Interventi 118 se non ci siamo già
         if "mass-media-interventi-118" not in page.url:
             page.goto(INTERVENTI_URL, wait_until="domcontentloaded")
             page.wait_for_timeout(5000)
 
-        # Se compare la pagina pubblica invece di quella stampa, entra in Area Stampa
-        if "solo eventi pubblici" in page.inner_text("body").lower():
-            area_stampa = page.locator("a:has-text('Area Stampa'):visible").first
-            if area_stampa.count() > 0:
-                area_stampa.click()
-                page.wait_for_timeout(1500)
-                sub_link = page.locator("a:has-text('Interventi'):visible, a:has-text('118'):visible").first
-                if sub_link.count() > 0:
-                    sub_link.click()
-                    page.wait_for_timeout(4000)
-
-        # 3. Cerca e clicca TUTTI i "Milano" (menu laterale e/o select)
-        target_frame = None
-        for _ in range(5):
-            for frame in page.frames:
+        # Chiude eventuale banner cookie rimasto
+        for btn_text in ["Chiudi il banner informativo", "Accetta", "Accetto", "Chiudi"]:
+            btn = page.locator(f"button:has-text('{btn_text}'):visible, a:has-text('{btn_text}'):visible").first
+            if btn.count() > 0:
                 try:
-                    # Se c'è un menu a tendina <select>
-                    for sel in frame.locator("select").all():
-                        if "milano" in sel.inner_text().lower():
-                            sel.select_option(label=re.compile(r"Milano", re.I))
-                            target_frame = frame
+                    btn.click(timeout=1000)
+                except Exception:
+                    pass
 
-                    # Clicca tutti gli elementi con testo esatto "Milano" (così clicca anche il menu laterale Lista AAT)
-                    els = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
-                    if len(els) > 0:
-                        for el in els:
-                            try:
-                                el.click(force=True, timeout=1500)
-                                page.wait_for_timeout(1000)
-                            except Exception:
-                                pass
-                        target_frame = frame
-                        break
+        # 3. Clic fisico tramite coordinate su "Milano" (Lista AAT)
+        target_frame = page.main_frame
+        aperto = False
+
+        for frame in page.frames:
+            els = frame.get_by_text(re.compile(r"^\s*Milano\s*$", re.I)).all()
+            for el in els:
+                try:
+                    el.scroll_into_view_if_needed(timeout=2000)
+                    box = el.bounding_box()
+                    if box and box["width"] > 0 and box["height"] > 0:
+                        # Simula clic umano al centro esatto della scritta Milano
+                        page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+                        page.wait_for_timeout(4000)
+                        if "SOREU:" in frame.inner_text("body").upper():
+                            target_frame = frame
+                            aperto = True
+                            break
                 except Exception:
                     continue
-            if target_frame:
+            if aperto:
                 break
-            page.wait_for_timeout(2000)
 
-        if target_frame is None:
-            raise RuntimeError("Elemento 'Milano' non trovato nella pagina")
+        if not aperto:
+            # Diagnostica HTML attorno a "Milano" per vedere che elemento è
+            html_body = page.content()
+            idx = html_body.lower().find("milano")
+            print("HTML attorno a Milano:", html_body[max(0, idx-250):idx+350])
 
-        page.wait_for_timeout(5000)
-
-        # 4. Legge le righe (prima cerca <tr>, poi fallback su blocchi <div>/<li> se non è una tabella classica)
+        # 4. Legge le righe della tabella
         rows = target_frame.locator("tr").all()
         eventi = []
         evento_corrente = None
@@ -151,7 +145,7 @@ def main():
                     "summary": "\n".join(lines),
                     "text_upper": text.upper(),
                     "colore": get_colore(html),
-                    "html_debug": html[:350],
+                    "html_debug": html[:400],
                     "mezzi": []
                 }
             elif evento_corrente:
@@ -166,12 +160,7 @@ def main():
             eventi.append(evento_corrente)
 
         print(f"Trovati {len(eventi)} eventi su Milano")
-        if len(eventi) == 0:
-            # Diagnostica immediata per vedere cosa c'è nel frame dopo il clic su Milano
-            body_txt = target_frame.inner_text("body")
-            righe_non_vuote = [r.strip() for r in body_txt.splitlines() if r.strip()]
-            print("Prime 25 righe visibili nel frame:", righe_non_vuote[:25])
-        elif eventi[0]["colore"] is None:
+        if eventi and eventi[0]["colore"] is None:
             print("ATTENZIONE - HTML colore non riconosciuto nel primo evento:", eventi[0]["html_debug"])
 
         # 5. Filtra e prepara i messaggi Telegram
