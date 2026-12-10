@@ -100,7 +100,16 @@ def main():
         # Ricontrolla #allarmi dopo il clic su Milano
         if allarmi.count() > 0 and allarmi.inner_text().strip():
             print("MESSAGGIO AREU DOPO CLIC MILANO:", allarmi.inner_text().strip())
+ # DIAGNOSTICA AREU
+        body_text = page.locator("body").inner_text()
 
+        print("DEBUG URL:", page.url)
+        print("DEBUG TITOLO:", page.title())
+        print("DEBUG LINK AAT:", page.locator("#lista-aat a").count())
+        print("DEBUG TABELLE:", page.locator("table:visible").count())
+        print("DEBUG RIGHE:", page.locator("tr").count())
+        print("DEBUG SOREU:", "SOREU:" in body_text.upper())
+        print("DEBUG (MI):", "(MI)" in body_text.upper())
         # 5. Legge le righe della tabella
         rows = page.locator("tr").all()
         eventi = []
