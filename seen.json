@@ -2410,5 +2410,13 @@
   "265419387": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265419398": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265419394": {
+    "stato": "GIALLO",
+    "esito_hash": ""
   }
 }
