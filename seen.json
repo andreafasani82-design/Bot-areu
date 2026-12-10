@@ -2394,5 +2394,13 @@
   "265419318": {
     "stato": "GIALLO",
     "esito_hash": ""
+  },
+  "265419353": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265419348": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
 }
