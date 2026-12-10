@@ -142,7 +142,9 @@ def get_esiti(ev):
         valore = str(ev.get(campo) or "").strip()
 
         if valore:
-            risultati.append(f"• {campo.replace('_', ' ').title()}: {valore}")
+            risultati.append(
+                f"• {campo.replace('_', ' ').title()}: {valore}"
+            )
 
     return "\n".join(risultati)
 
@@ -211,7 +213,10 @@ def leggi_interventi(page):
     except json.JSONDecodeError:
         raise RuntimeError("La risposta AREU non è JSON valido.")
 
-    if not isinstance(dati, dict) or not isinstance(dati.get("entry"), list):
+    if (
+        not isinstance(dati, dict)
+        or not isinstance(dati.get("entry"), list)
+    ):
         raise RuntimeError(
             "Risposta API inattesa: manca l'elenco entry."
         )
@@ -335,6 +340,21 @@ def main():
 
                 event_id = get_event_id(ev)
 
+                # Diagnostica temporanea per Gorgonzola
+                comune = str(ev.get("sc_ds_comune") or "")
+
+                if "GORGONZOLA" in comune.upper():
+                    print(
+                        "DEBUG GORGONZOLA:",
+                        "ID AREU =", ev.get("sc_id_soccorso"),
+                        "| ID BOT =", event_id,
+                        "| CODICE INIZIALE =", codice_iniziale,
+                        "| CODICE SUCCESSIVO =", codice_successivo,
+                        "| EVENTO =", pulisci_html(
+                            ev.get("evento", "")
+                        )
+                    )
+
                 record = seen.get(
                     event_id,
                     {"stato": None, "esito_hash": ""}
@@ -342,13 +362,12 @@ def main():
 
                 stato_precedente = record.get("stato")
 
-                # Il codice successivo R identifica il rosso.
+                # 5. Identificazione del codice rosso
                 is_rosso = (
                     codice_successivo == "R"
                     or codice_iniziale == "R"
                 )
 
-                # Caso G -> R già presente nello stesso record.
                 passaggio_giallo_rosso = (
                     codice_iniziale == "G"
                     and codice_successivo == "R"
@@ -379,7 +398,7 @@ def main():
                         + str(ev.get("sc_ds_motivo") or "")
                     )
 
-                # 5. Memorizza i gialli senza inviare notifiche
+                # 6. Memorizza i gialli senza inviare notifiche
                 if not is_rosso:
                     if is_giallo and stato_precedente is None:
                         seen[event_id] = {
@@ -388,7 +407,7 @@ def main():
                         }
                     continue
 
-                # 6. Notifica il rosso o il passaggio G -> R
+                # 7. Una sola notifica per missione rossa
                 if stato_precedente != "ROSSO":
                     if (
                         passaggio_giallo_rosso
@@ -409,36 +428,20 @@ def main():
                             f"{esito_testo}"
                         )
 
-                    messaggio = aggiungi_posizione(messaggio, ev)
-
-                    alerts.append(messaggio)
-
-                    seen[event_id] = {
-                        "stato": "ROSSO",
-                        "esito_hash": esito_hash
-                    }
-
-                # 7. Aggiornamenti dell'esito per i rossi già notificati
-                elif (
-                    esito_hash
-                    and esito_hash != record.get("esito_hash")
-                ):
-                    messaggio = (
-                        "🏥 <b>AGGIORNAMENTO ROSSO</b> "
-                        "| AREU MILANO\n\n"
-                        f"{summary}\n\n"
-                        "<b>Esito:</b>\n"
-                        f"{esito_testo}"
+                    messaggio = aggiungi_posizione(
+                        messaggio,
+                        ev
                     )
 
-                    messaggio = aggiungi_posizione(messaggio, ev)
-
                     alerts.append(messaggio)
 
                     seen[event_id] = {
                         "stato": "ROSSO",
                         "esito_hash": esito_hash
                     }
+
+                # Nessun messaggio per aggiornamenti di esito,
+                # destinazione o chiusura della missione.
 
             save_seen(seen)
 
