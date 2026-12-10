@@ -1758,5 +1758,53 @@
   "a83be383e2cb27b9db422fe3dbb6b2f9": {
     "stato": "GIALLO",
     "esito_hash": "19a7977a7904efeeb136b17a75812515"
+  },
+  "cdf0570c762ddfbf8a83e6c2f632eb62": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "94c4837bd8dd03cfed384a50caa0e7c0": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "88c63ae4b21aa6173e781e792c4d690a": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "423d3765dc375b82b8e648e5aea0e0d7": {
+    "stato": "GIALLO",
+    "esito_hash": "c7c57ef58c902be9dfedd94980bdab97"
+  },
+  "260f65c4f4d3f2cf627f83a2b4fd544e": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "3a63c4fb5bbf4f5a6cd2cca16fe9d93b": {
+    "stato": "GIALLO",
+    "esito_hash": "5ed034bb155273ffcc411ae4dee980ac"
+  },
+  "2de02714b71d0c4c08c7148146d0c14f": {
+    "stato": "GIALLO",
+    "esito_hash": ""
+  },
+  "33ca85f8ad36d9e82563820ee9bcc8f9": {
+    "stato": "ROSSO",
+    "esito_hash": "7c519cbeb5bff98fc8db4b85d3e017ae"
+  },
+  "a852f3f76b49b15e35cd8b9217716bb0": {
+    "stato": "GIALLO",
+    "esito_hash": "480cdb21eaa32b79e24ab6ee48db6280"
+  },
+  "dfe3d249ba9a76cfc3c1b350344197a6": {
+    "stato": "GIALLO",
+    "esito_hash": "b4fc83d3be8252884d819234e8ce06ea"
+  },
+  "4d2fe1755359fed1a7e14a897246d0c5": {
+    "stato": "GIALLO",
+    "esito_hash": "085a48b430753f2b76feb42e4199a5a1"
+  },
+  "3d4aa773eb8b5bd7ef712c48c42dc808": {
+    "stato": "GIALLO",
+    "esito_hash": "35abe06c56a51a65ef120a071b30eda5"
   }
 }
