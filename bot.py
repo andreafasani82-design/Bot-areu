@@ -84,6 +84,32 @@ def pulisci_html(value):
     return html.unescape(value).strip()
 
 
+def get_maps_link(ev):
+    point = str(ev.get("point") or "").strip()
+
+    coordinate = re.fullmatch(
+        r"\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)\s*",
+        point
+    )
+
+    if not coordinate:
+        return ""
+
+    latitudine = float(coordinate.group(1))
+    longitudine = float(coordinate.group(2))
+
+    if not (-90 <= latitudine <= 90):
+        return ""
+
+    if not (-180 <= longitudine <= 180):
+        return ""
+
+    return (
+        "https://www.google.com/maps?q="
+        f"{latitudine},{longitudine}"
+    )
+
+
 def codice_valido(value):
     value = str(value or "").strip().upper()
     return value if value in ("R", "G", "V") else ""
@@ -119,6 +145,23 @@ def get_esiti(ev):
             risultati.append(f"• {campo.replace('_', ' ').title()}: {valore}")
 
     return "\n".join(risultati)
+
+
+def aggiungi_posizione(messaggio, ev):
+    maps_link = get_maps_link(ev)
+
+    if maps_link:
+        messaggio += (
+            "\n\n📍 <b>POSIZIONE INTERVENTO</b>\n"
+            f'<a href="{maps_link}">Apri su Google Maps</a>'
+        )
+    else:
+        print(
+            "Coordinate GPS non disponibili per intervento:",
+            get_event_id(ev)
+        )
+
+    return messaggio
 
 
 def leggi_interventi(page):
@@ -366,6 +409,8 @@ def main():
                             f"{esito_testo}"
                         )
 
+                    messaggio = aggiungi_posizione(messaggio, ev)
+
                     alerts.append(messaggio)
 
                     seen[event_id] = {
@@ -385,6 +430,8 @@ def main():
                         "<b>Esito:</b>\n"
                         f"{esito_testo}"
                     )
+
+                    messaggio = aggiungi_posizione(messaggio, ev)
 
                     alerts.append(messaggio)
 
