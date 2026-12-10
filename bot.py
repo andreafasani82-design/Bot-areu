@@ -339,20 +339,30 @@ def main():
                     codice_successivo = codice_iniziale
 
                 event_id = get_event_id(ev)
+                testo_aggressione = " ".join([
+                    str(ev.get("evento") or ""),
+                    str(ev.get("sc_ds_det_mot") or ""),
+                    str(ev.get("sc_ds_motivo") or "")
+                ])
 
-                # Diagnostica temporanea per Gorgonzola
-                comune = str(ev.get("sc_ds_comune") or "")
+                destinazione = str(ev.get("luogo_destinazione") or "")
 
-                if "GORGONZOLA" in comune.upper():
+                codice_ammesso = (
+                    codice_iniziale in ("G", "R")
+                    or codice_successivo in ("G", "R")
+                )
+
+                if (
+                    "AGGRESSIONE" in testo_aggressione.upper()
+                    and "MANGIAGALLI" in destinazione.upper()
+                    and codice_ammesso
+                ):
                     print(
-                        "DEBUG GORGONZOLA:",
+                        "DEBUG ALERT MANGIAGALLI:",
                         "ID AREU =", ev.get("sc_id_soccorso"),
-                        "| ID BOT =", event_id,
+                        "| DESTINAZIONE =", destinazione,
                         "| CODICE INIZIALE =", codice_iniziale,
-                        "| CODICE SUCCESSIVO =", codice_successivo,
-                        "| EVENTO =", pulisci_html(
-                            ev.get("evento", "")
-                        )
+                        "| CODICE SUCCESSIVO =", codice_successivo
                     )
 
                 record = seen.get(
