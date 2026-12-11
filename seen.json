@@ -2505,7 +2505,8 @@
   },
   "267343994": {
     "stato": "ROSSO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "deceduto_notificato": true
   },
   "267343999": {
     "stato": "GIALLO",
@@ -2588,6 +2589,10 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   },
   "265419757": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265419769": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
