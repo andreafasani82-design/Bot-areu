@@ -227,6 +227,7 @@ def leggi_interventi(page):
 def main():
     seen = load_seen()
     alerts = []
+    alerts_deceduto = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -339,6 +340,7 @@ def main():
                     codice_successivo = codice_iniziale
 
                 event_id = get_event_id(ev)
+
                 testo_aggressione = " ".join([
                     str(ev.get("evento") or ""),
                     str(ev.get("sc_ds_det_mot") or ""),
@@ -408,16 +410,49 @@ def main():
                         + str(ev.get("sc_ds_motivo") or "")
                     )
 
-                # 6. Memorizza i gialli senza inviare notifiche
+                # 6. Alert DECEDUTO indipendente dal codice colore
+                testo_deceduto = " ".join([
+                    str(ev.get("evento") or ""),
+                    str(ev.get("sc_ds_det_mot") or ""),
+                    str(ev.get("sc_ds_motivo") or ""),
+                    str(ev.get("esito_missione") or "")
+                ])
+
+                if re.search(
+                    r"\bDECEDUTO\b",
+                    testo_deceduto,
+                    flags=re.IGNORECASE
+                ):
+                    if not record.get("deceduto_notificato", False):
+                        messaggio_deceduto = (
+                            "🚨 <b>DECEDUTO | AREU MILANO</b>\n\n"
+                            f"{summary}"
+                        )
+
+                        if esito_testo:
+                            messaggio_deceduto += (
+                                "\n\n🚑 <b>Esito:</b>\n"
+                                f"{esito_testo}"
+                            )
+
+                        messaggio_deceduto = aggiungi_posizione(
+                            messaggio_deceduto,
+                            ev
+                        )
+
+                        alerts_deceduto.append(messaggio_deceduto)
+                        record["deceduto_notificato"] = True
+                        seen[event_id] = record
+
+                # 7. Memorizza i gialli senza inviare notifiche
                 if not is_rosso:
                     if is_giallo and stato_precedente is None:
-                        seen[event_id] = {
-                            "stato": "GIALLO",
-                            "esito_hash": esito_hash
-                        }
+                        record["stato"] = "GIALLO"
+                        record["esito_hash"] = esito_hash
+                        seen[event_id] = record
                     continue
 
-                # 7. Una sola notifica per missione rossa
+                # 8. Una sola notifica per missione rossa
                 if stato_precedente != "ROSSO":
                     if (
                         passaggio_giallo_rosso
@@ -445,10 +480,9 @@ def main():
 
                     alerts.append(messaggio)
 
-                    seen[event_id] = {
-                        "stato": "ROSSO",
-                        "esito_hash": esito_hash
-                    }
+                    record["stato"] = "ROSSO"
+                    record["esito_hash"] = esito_hash
+                    seen[event_id] = record
 
                 # Nessun messaggio per aggiornamenti di esito,
                 # destinazione o chiusura della missione.
@@ -458,9 +492,13 @@ def main():
         finally:
             browser.close()
 
+    for alert in reversed(alerts_deceduto):
+        send_telegram(alert)
+
     for alert in reversed(alerts):
         send_telegram(alert)
 
+    print("Alert DECEDUTO da inviare:", len(alerts_deceduto))
     print("Notifiche da inviare:", len(alerts))
     print("Controllo completato.")
 
