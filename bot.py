@@ -228,6 +228,7 @@ def main():
     seen = load_seen()
     alerts = []
     alerts_deceduto = []
+    alerts_mangiagalli = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -347,24 +348,44 @@ def main():
                     str(ev.get("sc_ds_motivo") or "")
                 ])
 
-                destinazione = str(ev.get("luogo_destinazione") or "")
-
-                codice_ammesso = (
-                    codice_iniziale in ("G", "R")
-                    or codice_successivo in ("G", "R")
+                destinazione = str(
+                    ev.get("luogo_destinazione") or ""
                 )
 
+                # Riconoscimento sesso femminile nel testo evento.
+                # Formato previsto: F seguito dall'età, es. F 37.
+                testo_evento_pulito = pulisci_html(
+                    testo_aggressione
+                )
+
+                sesso_femminile = bool(
+                    re.search(
+                        r"\bF\s*\d{1,3}\b",
+                        testo_evento_pulito,
+                        flags=re.IGNORECASE
+                    )
+                )
+
+                # Il nuovo alert riguarda esclusivamente il giallo.
+                codice_giallo = (
+                    codice_iniziale == "G"
+                    or codice_successivo == "G"
+                )
+
+                # Diagnostica del riconoscimento Mangiagalli F.
                 if (
                     "AGGRESSIONE" in testo_aggressione.upper()
                     and "MANGIAGALLI" in destinazione.upper()
-                    and codice_ammesso
+                    and codice_giallo
+                    and sesso_femminile
                 ):
                     print(
-                        "DEBUG ALERT MANGIAGALLI:",
+                        "DEBUG ALERT MANGIAGALLI F:",
                         "ID AREU =", ev.get("sc_id_soccorso"),
                         "| DESTINAZIONE =", destinazione,
                         "| CODICE INIZIALE =", codice_iniziale,
-                        "| CODICE SUCCESSIVO =", codice_successivo
+                        "| CODICE SUCCESSIVO =", codice_successivo,
+                        "| SESSO FEMMINILE =", sesso_femminile
                     )
 
                 record = seen.get(
@@ -374,7 +395,36 @@ def main():
 
                 stato_precedente = record.get("stato")
 
-                # 5. Identificazione del codice rosso
+                # 5. Alert autonomo:
+                # aggressione femminile, codice giallo, Mangiagalli.
+                if (
+                    "AGGRESSIONE" in testo_aggressione.upper()
+                    and "MANGIAGALLI" in destinazione.upper()
+                    and codice_giallo
+                    and sesso_femminile
+                    and not record.get(
+                        "mangiagalli_f_notificato",
+                        False
+                    )
+                ):
+                    messaggio_mangiagalli = (
+                        "⚠️ <b>AGGRESSIONE FEMMINILE | MANGIAGALLI</b>\n\n"
+                        f"{pulisci_html(ev.get('evento') or '')}"
+                    )
+
+                    messaggio_mangiagalli = aggiungi_posizione(
+                        messaggio_mangiagalli,
+                        ev
+                    )
+
+                    alerts_mangiagalli.append(
+                        messaggio_mangiagalli
+                    )
+
+                    record["mangiagalli_f_notificato"] = True
+                    seen[event_id] = record
+
+                # 6. Identificazione del codice rosso
                 is_rosso = (
                     codice_successivo == "R"
                     or codice_iniziale == "R"
@@ -410,7 +460,7 @@ def main():
                         + str(ev.get("sc_ds_motivo") or "")
                     )
 
-                # 6. Alert DECEDUTO indipendente dal codice colore
+                # 7. Alert DECEDUTO indipendente dal codice colore
                 testo_deceduto = " ".join([
                     str(ev.get("evento") or ""),
                     str(ev.get("sc_ds_det_mot") or ""),
@@ -423,7 +473,10 @@ def main():
                     testo_deceduto,
                     flags=re.IGNORECASE
                 ):
-                    if not record.get("deceduto_notificato", False):
+                    if not record.get(
+                        "deceduto_notificato",
+                        False
+                    ):
                         messaggio_deceduto = (
                             "🚨 <b>DECEDUTO | AREU MILANO</b>\n\n"
                             f"{summary}"
@@ -440,11 +493,14 @@ def main():
                             ev
                         )
 
-                        alerts_deceduto.append(messaggio_deceduto)
+                        alerts_deceduto.append(
+                            messaggio_deceduto
+                        )
+
                         record["deceduto_notificato"] = True
                         seen[event_id] = record
 
-                # 7. Memorizza i gialli senza inviare notifiche
+                # 8. Memorizza i gialli senza inviare notifiche
                 if not is_rosso:
                     if is_giallo and stato_precedente is None:
                         record["stato"] = "GIALLO"
@@ -452,7 +508,7 @@ def main():
                         seen[event_id] = record
                     continue
 
-                # 8. Una sola notifica per missione rossa
+                # 9. Una sola notifica per missione rossa
                 if stato_precedente != "ROSSO":
                     if (
                         passaggio_giallo_rosso
@@ -492,14 +548,31 @@ def main():
         finally:
             browser.close()
 
+    # Invio degli alert
+    for alert in reversed(alerts_mangiagalli):
+        send_telegram(alert)
+
     for alert in reversed(alerts_deceduto):
         send_telegram(alert)
 
     for alert in reversed(alerts):
         send_telegram(alert)
 
-    print("Alert DECEDUTO da inviare:", len(alerts_deceduto))
-    print("Notifiche da inviare:", len(alerts))
+    print(
+        "Alert Mangiagalli F da inviare:",
+        len(alerts_mangiagalli)
+    )
+
+    print(
+        "Alert DECEDUTO da inviare:",
+        len(alerts_deceduto)
+    )
+
+    print(
+        "Notifiche da inviare:",
+        len(alerts)
+    )
+
     print("Controllo completato.")
 
 
