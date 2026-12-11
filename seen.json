@@ -2895,5 +2895,17 @@
   "265420331": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265420355": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265420357": {
+    "stato": "ROSSO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265420343": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
 }
