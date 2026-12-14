@@ -4792,5 +4792,17 @@
   "265424388": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "267347844": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265424393": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265424397": {
+    "stato": "ROSSO",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5"
   }
 }
