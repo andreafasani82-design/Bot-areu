@@ -4988,5 +4988,13 @@
   "267348025": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265424694": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265424698": {
+    "stato": "GIALLO",
+    "esito_hash": ""
   }
 }
