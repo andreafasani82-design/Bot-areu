@@ -321,27 +321,6 @@ def main():
                 len(eventi)
             )
 
-            # DIAGNOSTICA TEMPORANEA
-            # Stampa i dati grezzi degli interventi
-            # relativi ad arma bianca / Trivulziana.
-            for ev_debug in eventi:
-                testo_debug = " ".join(
-                    str(valore or "")
-                    for valore in ev_debug.values()
-                ).upper()
-
-                if (
-                    "ARMA BIANCA" in testo_debug
-                    or "TRIVULZIANA" in testo_debug
-                ):
-                    print("\n===== DEBUG AREU INTERVENTO =====")
-                    print(json.dumps(
-                        ev_debug,
-                        ensure_ascii=False,
-                        indent=2
-                    ))
-                    print("===== FINE DEBUG AREU =====\n")
-
             for ev in eventi:
                 motivo = str(
                     ev.get("sc_ds_motivo") or ""
@@ -373,6 +352,8 @@ def main():
                     ev.get("luogo_destinazione") or ""
                 )
 
+                # Riconoscimento sesso femminile nel testo evento.
+                # Formato previsto: F seguito dall'età, es. F 37.
                 testo_evento_pulito = pulisci_html(
                     testo_aggressione
                 )
@@ -385,11 +366,13 @@ def main():
                     )
                 )
 
+                # Il nuovo alert riguarda esclusivamente il giallo.
                 codice_giallo = (
                     codice_iniziale == "G"
                     or codice_successivo == "G"
                 )
 
+                # Diagnostica del riconoscimento Mangiagalli F.
                 if (
                     "AGGRESSIONE" in testo_aggressione.upper()
                     and "MANGIAGALLI" in destinazione.upper()
@@ -412,7 +395,8 @@ def main():
 
                 stato_precedente = record.get("stato")
 
-                # 5. Alert autonomo Mangiagalli
+                # 5. Alert autonomo:
+                # aggressione femminile, codice giallo, Mangiagalli.
                 if (
                     "AGGRESSIONE" in testo_aggressione.upper()
                     and "MANGIAGALLI" in destinazione.upper()
@@ -476,7 +460,7 @@ def main():
                         + str(ev.get("sc_ds_motivo") or "")
                     )
 
-                # 7. Alert DECEDUTO
+                # 7. Alert DECEDUTO indipendente dal codice colore
                 testo_deceduto = " ".join([
                     str(ev.get("evento") or ""),
                     str(ev.get("sc_ds_det_mot") or ""),
@@ -562,7 +546,37 @@ def main():
             save_seen(seen)
 
         finally:
-            browser.close()
+            # 10. LOGOUT ESPLICITO DA AREU
+            try:
+                if not page.is_closed():
+                    print("Esecuzione logout AREU...")
+
+                    page.goto(
+                        BASE_AREU + "/c/portal/logout",
+                        wait_until="domcontentloaded",
+                        timeout=15000
+                    )
+
+                    page.wait_for_timeout(1000)
+
+                    print("Richiesta logout AREU completata.")
+
+            except Exception as e:
+                print("ATTENZIONE: logout AREU non confermato:", e)
+
+            finally:
+                # Chiusura del contesto e del browser
+                try:
+                    context.close()
+                    print("Contesto Playwright chiuso.")
+                except Exception as e:
+                    print("Errore chiusura contesto:", e)
+
+                try:
+                    browser.close()
+                    print("Browser Chromium chiuso.")
+                except Exception as e:
+                    print("Errore chiusura browser:", e)
 
     # Invio degli alert
     for alert in reversed(alerts_mangiagalli):
