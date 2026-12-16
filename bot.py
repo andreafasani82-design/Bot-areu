@@ -226,6 +226,7 @@ def leggi_interventi(page):
 
 def main():
     seen = load_seen()
+
     alerts = []
     alerts_deceduto = []
     alerts_mangiagalli = []
@@ -333,12 +334,16 @@ def main():
                     ev.get("mi_id_codice_e")
                 )
 
-                codice_successivo = codice_valido(
+                # Codice finale effettivamente restituito dall'API.
+                # Non sostituirlo con quello iniziale: serve per
+                # distinguere il rosso iniziale dal rosso finale.
+                codice_finale = codice_valido(
                     ev.get("mi_id_codice_t")
                 )
 
-                if not codice_successivo:
-                    codice_successivo = codice_iniziale
+                codice_successivo = (
+                    codice_finale or codice_iniziale
+                )
 
                 event_id = get_event_id(ev)
 
@@ -353,7 +358,6 @@ def main():
                 )
 
                 # Riconoscimento sesso femminile nel testo evento.
-                # Formato previsto: F seguito dall'età, es. F 37.
                 testo_evento_pulito = pulisci_html(
                     testo_aggressione
                 )
@@ -366,27 +370,10 @@ def main():
                     )
                 )
 
-                # Il nuovo alert riguarda esclusivamente il giallo.
                 codice_giallo = (
                     codice_iniziale == "G"
                     or codice_successivo == "G"
                 )
-
-                # Diagnostica del riconoscimento Mangiagalli F.
-                if (
-                    "AGGRESSIONE" in testo_aggressione.upper()
-                    and "MANGIAGALLI" in destinazione.upper()
-                    and codice_giallo
-                    and sesso_femminile
-                ):
-                    print(
-                        "DEBUG ALERT MANGIAGALLI F:",
-                        "ID AREU =", ev.get("sc_id_soccorso"),
-                        "| DESTINAZIONE =", destinazione,
-                        "| CODICE INIZIALE =", codice_iniziale,
-                        "| CODICE SUCCESSIVO =", codice_successivo,
-                        "| SESSO FEMMINILE =", sesso_femminile
-                    )
 
                 record = seen.get(
                     event_id,
@@ -395,8 +382,7 @@ def main():
 
                 stato_precedente = record.get("stato")
 
-                # 5. Alert autonomo:
-                # aggressione femminile, codice giallo, Mangiagalli.
+                # 5. Alert aggressione femminile Mangiagalli
                 if (
                     "AGGRESSIONE" in testo_aggressione.upper()
                     and "MANGIAGALLI" in destinazione.upper()
@@ -424,10 +410,10 @@ def main():
                     record["mangiagalli_f_notificato"] = True
                     seen[event_id] = record
 
-                # 6. Identificazione del codice rosso
+                # 6. Identificazione dei codici
                 is_rosso = (
-                    codice_successivo == "R"
-                    or codice_iniziale == "R"
+                    codice_iniziale == "R"
+                    or codice_successivo == "R"
                 )
 
                 passaggio_giallo_rosso = (
@@ -508,8 +494,63 @@ def main():
                         seen[event_id] = record
                     continue
 
-                # 9. Una sola notifica per missione rossa
-                if stato_precedente != "ROSSO":
+                # 9. Verifica conclusione effettiva in codice rosso
+                esito_missione = str(
+                    ev.get("esito_missione") or ""
+                ).strip().upper()
+
+                missione_conclusa = (
+                    bool(esito_missione)
+                    and esito_missione != "MISSIONE IN CORSO"
+                )
+
+                rosso_finale = (
+                    codice_finale == "R"
+                    and missione_conclusa
+                )
+
+                # 10. Seconda notifica: almeno un mezzo concluso in rosso.
+                # Flag separato per impedire qualsiasi doppione.
+                # Funziona anche con i vecchi record già presenti
+                # in seen.json.
+                if (
+                    rosso_finale
+                    and not record.get(
+                        "rosso_finale_notificato",
+                        False
+                    )
+                ):
+                    messaggio_finale = (
+                        "🚨 <b>CODICE ROSSO CONFERMATO ALLA FINE</b>"
+                        " | AREU MILANO\n\n"
+                        f"{summary}"
+                    )
+
+                    if esito_testo:
+                        messaggio_finale += (
+                            "\n\n🚑 <b>Esito:</b>\n"
+                            f"{esito_testo}"
+                        )
+
+                    messaggio_finale = aggiungi_posizione(
+                        messaggio_finale,
+                        ev
+                    )
+
+                    alerts.append(messaggio_finale)
+
+                    record["rosso_finale_notificato"] = True
+                    seen[event_id] = record
+
+                # 11. Prima notifica: partenza rossa o passaggio
+                # da giallo a rosso. Una sola volta per intervento.
+                # I vecchi record ROSSO vengono considerati già notificati.
+                iniziale_gia_notificato = record.get(
+                    "rosso_iniziale_notificato",
+                    stato_precedente == "ROSSO"
+                )
+
+                if not iniziale_gia_notificato:
                     if (
                         passaggio_giallo_rosso
                         or stato_precedente == "GIALLO"
@@ -536,49 +577,38 @@ def main():
 
                     alerts.append(messaggio)
 
+                    record["rosso_iniziale_notificato"] = True
                     record["stato"] = "ROSSO"
                     record["esito_hash"] = esito_hash
                     seen[event_id] = record
 
-                # Nessun messaggio per aggiornamenti di esito,
-                # destinazione o chiusura della missione.
+                # Mantiene aggiornato il record senza sovrascrivere
+                # i flag delle altre notifiche.
+                record["stato"] = "ROSSO"
+                record["esito_hash"] = esito_hash
+                seen[event_id] = record
 
             save_seen(seen)
 
         finally:
-            # 10. LOGOUT ESPLICITO DA AREU
+            # LOGOUT AREU AUTOMATICO
             try:
-                if not page.is_closed():
-                    print("Esecuzione logout AREU...")
-
-                    page.goto(
-                        BASE_AREU + "/c/portal/logout",
-                        wait_until="domcontentloaded",
-                        timeout=15000
-                    )
-
-                    page.wait_for_timeout(1000)
-
-                    print("Richiesta logout AREU completata.")
-
+                page.goto(
+                    BASE_AREU + "/c/portal/logout",
+                    wait_until="domcontentloaded",
+                    timeout=15000
+                )
+                page.wait_for_timeout(1000)
+                print("Logout AREU completato.")
             except Exception as e:
-                print("ATTENZIONE: logout AREU non confermato:", e)
+                print("Avviso durante logout AREU:", e)
 
-            finally:
-                # Chiusura del contesto e del browser
-                try:
-                    context.close()
-                    print("Contesto Playwright chiuso.")
-                except Exception as e:
-                    print("Errore chiusura contesto:", e)
-
-                try:
-                    browser.close()
-                    print("Browser Chromium chiuso.")
-                except Exception as e:
-                    print("Errore chiusura browser:", e)
+            browser.close()
 
     # Invio degli alert
+    # L'ordine inverso mantiene prima la notifica iniziale
+    # e poi quella di conferma finale quando sono generate
+    # nello stesso controllo.
     for alert in reversed(alerts_mangiagalli):
         send_telegram(alert)
 
@@ -608,3 +638,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
