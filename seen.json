@@ -6934,7 +6934,7 @@
   },
   "265428728": {
     "stato": "ROSSO",
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "6194bc7d42dfe3837131bc2f153d208d",
     "rosso_iniziale_notificato": true
   },
   "265428726": {
@@ -7072,6 +7072,10 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   },
   "265428949": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265428967": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
