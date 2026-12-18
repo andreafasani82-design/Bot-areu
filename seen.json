@@ -7340,5 +7340,17 @@
     "stato": "ROSSO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "rosso_iniziale_notificato": true
+  },
+  "265429686": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265429680": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265429673": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
 }
