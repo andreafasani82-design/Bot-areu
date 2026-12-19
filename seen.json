@@ -8117,7 +8117,7 @@
   },
   "265431423": {
     "stato": "ROSSO",
-    "esito_hash": "cc07dd2451bbedb2207466c056fefd01",
+    "esito_hash": "3a9166ddf9d5db512ab98026b80def01",
     "rosso_iniziale_notificato": true
   },
   "265431456": {
@@ -8258,7 +8258,7 @@
   },
   "265431679": {
     "stato": "ROSSO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "rosso_iniziale_notificato": true
   },
   "265431690": {
@@ -8266,6 +8266,10 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   },
   "267353433": {
+    "stato": "GIALLO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+  },
+  "265431702": {
     "stato": "GIALLO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d"
   }
