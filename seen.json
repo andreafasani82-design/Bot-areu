@@ -8114,5 +8114,10 @@
   "265431407": {
     "stato": "GIALLO",
     "esito_hash": ""
+  },
+  "265431423": {
+    "stato": "ROSSO",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "rosso_iniziale_notificato": true
   }
 }
