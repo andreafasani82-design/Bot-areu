@@ -8800,7 +8800,7 @@
   },
   "265432331": {
     "stato": "ROSSO",
-    "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
+    "esito_hash": "d9fe0ead33b220b327c7ffba1a59f16f",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G",
@@ -8867,7 +8867,7 @@
   },
   "265432369": {
     "stato": "GIALLO",
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "684ce092cdb9339ced00a89f0986fd40",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V",
       "AUTOMEDICA|MI_002": "G",
@@ -8921,7 +8921,7 @@
   },
   "265432451": {
     "stato": "GIALLO",
-    "esito_hash": "c4751942814cd162ba6c6875c746bcad",
+    "esito_hash": "fecc9ebb55e5642e0d9b6c5a3852d8f0",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_155.C": "V",
       "AMBULANZA|SOCRHO_065.C": "V",
@@ -9052,6 +9052,13 @@
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_115.C": "G",
       "AMBULANZA|CODICE|PEMMIP_115.C": "G"
+    }
+  },
+  "265432600": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CODICE|AVICOL_038.C": "G"
     }
   }
 }
