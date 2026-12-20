@@ -9460,7 +9460,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VEB_MI_048.C": "G"
+      "AMBULANZA|VEB_MI_048.C": "V"
     }
   },
   "265433407": {
@@ -9468,6 +9468,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AMSASS_310": "V"
+    }
+  },
+  "265433416": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "V"
     }
   }
 }
