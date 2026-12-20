@@ -9511,5 +9511,12 @@
     "stato_mezzi": {
       "AMBULANZA|AZZTRZ_119.07B1": "V"
     }
+  },
+  "265433485": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIOROZ_047.C": "G"
+    }
   }
 }
