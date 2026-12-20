@@ -120,15 +120,11 @@ def get_event_id(ev):
     if identificativo:
         return identificativo
 
-    # Il testo "evento" può cambiare tra le righe dei diversi mezzi.
-    # Non lo usiamo nel ripiego: altrimenti le righe dello stesso
-    # soccorso potrebbero finire in gruppi separati.
     base = "|".join([
         str(ev.get("soccorso_data", "")),
         str(ev.get("soccorso_ora", "")),
         str(ev.get("sc_ds_comune", "")),
-        str(ev.get("sc_ds_motivo", "")),
-        str(ev.get("sc_ds_det_mot", ""))
+        str(ev.get("evento", ""))
     ])
 
     return hashlib.md5(base.encode("utf-8")).hexdigest()
@@ -139,10 +135,10 @@ def get_event_id(ev):
 # ============================================================
 
 def costruisci_mezzi_per_evento(eventi):
-    """Raggruppa i mezzi senza scartare veicoli privi di codice mezzo."""
+    """Raggruppa i veicoli per intervento, eliminando le righe duplicate."""
     mezzi_per_evento = {}
 
-    for indice, ev in enumerate(eventi):
+    for ev in eventi:
         event_id = get_event_id(ev)
 
         tipo = str(ev.get("mi_ds_tp_mezzo") or "").strip().upper()
@@ -152,14 +148,15 @@ def costruisci_mezzi_per_evento(eventi):
         if not tipo:
             tipo = "ALTRO MEZZO"
 
-        # Se il codice del veicolo esiste, è la chiave più affidabile.
-        # Se manca, NON usiamo il solo ente: lo stesso ente può avere
-        # più ambulanze nello stesso intervento. In quel caso teniamo
-        # ogni riga API separata, per non perdere un mezzo.
-        if codice_mezzo:
-            chiave = (tipo, "CODICE", codice_mezzo.upper())
-        else:
-            chiave = (tipo, "RIGA_SENZA_CODICE", str(indice))
+        # Il codice mezzo identifica il singolo veicolo.
+        # L'ente viene usato come ripiego se manca il codice.
+        identificativo = (
+            codice_mezzo
+            or ente
+            or "IDENTIFICATIVO NON DISPONIBILE"
+        )
+
+        chiave = (tipo, identificativo.upper())
 
         mezzi_per_evento.setdefault(event_id, {})[chiave] = {
             "tipo": tipo,
@@ -168,55 +165,6 @@ def costruisci_mezzi_per_evento(eventi):
         }
 
     return mezzi_per_evento
-
-
-def diagnostica_mezzi(eventi, mezzi_per_evento):
-    """Stampa dati tecnici essenziali per controllare i mezzi dei casi critici."""
-    gia_stampati = set()
-
-    for ev in eventi:
-        testo = " ".join([
-            str(ev.get("evento") or ""),
-            str(ev.get("sc_ds_det_mot") or ""),
-            str(ev.get("sc_ds_motivo") or ""),
-            str(ev.get("esito_missione") or "")
-        ])
-        comune = str(ev.get("sc_ds_comune") or "").strip().upper()
-        critico = (
-            comune == "PIOLTELLO"
-            or re.search(r"\bDECEDUTO\b", testo, flags=re.IGNORECASE)
-        )
-
-        if not critico:
-            continue
-
-        event_id = get_event_id(ev)
-        if event_id in gia_stampati:
-            continue
-        gia_stampati.add(event_id)
-
-        righe_evento = [r for r in eventi if get_event_id(r) == event_id]
-        print("=== DIAGNOSTICA MEZZI INTERVENTO ===")
-        print("ID SOCCORSO:", event_id)
-        print("COMUNE:", comune)
-        print("RIGHE API PER QUESTO SOCCORSO:", len(righe_evento))
-
-        for riga in righe_evento:
-            print("RIGA MEZZO:", {
-                "tipo": riga.get("mi_ds_tp_mezzo"),
-                "codice": riga.get("mi_cd_mezzo"),
-                "ente": riga.get("mi_ac_ente"),
-                "codice_iniziale": riga.get("mi_id_codice_e"),
-                "codice_aggiornato": riga.get("mi_id_codice_t"),
-                "esito": riga.get("esito_missione"),
-                "id_soccorso": riga.get("sc_id_soccorso")
-            })
-
-        print("MEZZI RAGGRUPPATI:", json.dumps(
-            list(mezzi_per_evento.get(event_id, {}).values()),
-            ensure_ascii=False
-        ))
-        print("=== FINE DIAGNOSTICA ===")
 
 
 # ============================================================
@@ -465,11 +413,7 @@ def main():
             # Elenco completo dei mezzi per ogni soccorso.
             mezzi_per_evento = costruisci_mezzi_per_evento(eventi)
 
-            # Diagnostica temporanea: aiuta a capire se AREU restituisce
-            # una sola riga/mezzo oppure se le righe vengono separate.
-            diagnostica_mezzi(eventi, mezzi_per_evento)
-
-            for indice_ev, ev in enumerate(eventi):
+            for ev in eventi:
                 motivo = str(
                     ev.get("sc_ds_motivo") or ""
                 ).upper()
@@ -665,16 +609,9 @@ def main():
                     or "IDENTIFICATIVO NON DISPONIBILE"
                 )
 
-                if codice_mezzo:
-                    chiave_mezzo = (
-                        tipo_mezzo + "|CODICE|" + codice_mezzo
-                    ).upper()
-                else:
-                    # Senza codice veicolo, non accorpare mezzi diversi
-                    # solo perché appartengono allo stesso ente.
-                    chiave_mezzo = (
-                        tipo_mezzo + "|RIGA|" + str(indice_ev)
-                    ).upper()
+                chiave_mezzo = (
+                    tipo_mezzo + "|" + identificativo_mezzo
+                ).upper()
 
                 # mi_id_codice_t è il codice aggiornato del mezzo.
                 # Se manca, viene utilizzato quello iniziale.
