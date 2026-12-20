@@ -8800,7 +8800,7 @@
   },
   "265432331": {
     "stato": "ROSSO",
-    "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
+    "esito_hash": "d9fe0ead33b220b327c7ffba1a59f16f",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G",
