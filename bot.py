@@ -1,3 +1,4 @@
+
 import os
 import json
 import re
@@ -234,7 +235,55 @@ def get_esiti(ev):
     return "\n".join(risultati)
 
 
+# ============================================================
+# ESTRAZIONE ENTI ALLERTATI
+# ============================================================
+
+def estrai_enti_allertati(ev):
+    """Estrae gli enti allertati dal testo dell'evento AREU."""
+    testo = pulisci_html(ev.get("evento") or "")
+
+    match = re.search(
+        r"\bEnti\s+allertati\s*:\s*(.*?)(?=\bSoreu\s*:|$)",
+        testo,
+        flags=re.IGNORECASE | re.DOTALL
+    )
+
+    if not match:
+        return []
+
+    blocco = re.sub(r"\s+", " ", match.group(1)).strip(" \t\r\n.;")
+
+    if not blocco:
+        return []
+
+    enti = []
+    visti = set()
+
+    for voce in re.split(r"[,;]", blocco):
+        ente = voce.strip(" \t\r\n.;")
+        chiave = ente.casefold()
+
+        if ente and chiave not in visti:
+            enti.append(ente)
+            visti.add(chiave)
+
+    return enti
+
+
+# ============================================================
+# INSERIMENTO ENTI E POSIZIONE NEL MESSAGGIO TELEGRAM
+# ============================================================
+
 def aggiungi_posizione(messaggio, ev):
+    enti = estrai_enti_allertati(ev)
+
+    if enti:
+        messaggio += "\n\n🚓 <b>ENTI ALLERTATI</b>"
+
+        for ente in enti:
+            messaggio += f"\n• {html.escape(ente)}"
+
     maps_link = get_maps_link(ev)
 
     if maps_link:
@@ -788,3 +837,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
