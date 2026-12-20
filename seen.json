@@ -8485,249 +8485,491 @@
   },
   "265432147": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "333570bf9b05ba6642c11ee7507a8c1e",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_235": "G"
+    }
   },
   "265432143": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "760e7e3efd6974472fb960b5b39a486b",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPES_127.C": "V"
+    }
   },
   "265432145": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "G"
+    }
   },
   "265432136": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "8826fde532dd6fb5d1d76c46e4e828fb",
+    "stato_mezzi": {
+      "AMBULANZA|SSM_MI_099.C": "V"
+    }
   },
   "265432165": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_025.C": "G"
+    }
   },
   "265432155": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPAD_397.C": "G"
+    }
   },
   "265432150": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|BIASED_427.C": "G"
+    }
   },
   "265432174": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "fa5feeb8350698f22bce17d1c7028d0d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_125.C": "V"
+    }
   },
   "265432205": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "0df7a97c85150317ad8cce4db7cd1c0e",
+    "stato_mezzi": {
+      "AMBULANZA|SOCRHO_065.C": "V"
+    }
   },
   "267353800": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|BIACRG_145.C": "V"
+    }
   },
   "267353803": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "V",
+      "AUTOMEDICA|MI_010": "G"
+    }
   },
   "265432222": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "0c7ec0d07840949f1d1a3e57c39c1bb3",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_046.C": "V"
+    }
   },
   "265432221": {
     "stato": "ROSSO",
     "esito_hash": "d2aeeba54db1c7b35f11a36cf4d81fa6",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "stato_mezzi": {
+      "AMBULANZA|VES_MI_070.C": "G"
+    }
   },
   "265432240": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "729133e7b8825389fa4589aa8324c511",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_080.C": "V"
+    }
   },
   "265432236": {
     "stato": "GIALLO",
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "G"
+    }
   },
   "267353820": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|AZZTRZ_119.07B1": "G"
+    }
   },
   "265432257": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|ATA_MI_392": "G"
+    }
   },
   "265432259": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRICIN_112.C": "G"
+    }
   },
   "265432250": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "7540ccffeeec2a64e54ee8d6834658ae",
+    "stato_mezzi": {
+      "AMBULANZA|VIO_MI_036.C": "V"
+    }
   },
   "267353841": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "5e648212bf95bb3dc69005fc39aa6b7c",
+    "stato_mezzi": {
+      "AMBULANZA|BIARIV_J00": "V"
+    }
   },
   "265432276": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "c618b70eef2544b2d2cc01bec37ea0ab",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "V"
+    }
   },
   "265432272": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "a56f46931c8e84b22057324cdc841839",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_232.C": "V"
+    }
   },
   "267353851": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "8283c3addcdfe784f34b509555ae492b",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_C.BK": "G"
+    }
   },
   "265432268": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "926d28d43ed49c6e1465122467488f0d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_235": "V"
+    }
   },
   "265432279": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "2e5a04b7d4173cf735cd71a95726ee85",
+    "stato_mezzi": {
+      "AMBULANZA|VERBUC_304": "V"
+    }
   },
   "265432297": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "716b669a2096bf927dd25a2ee5c51f15",
+    "stato_mezzi": {
+      "AMBULANZA|BIABIN_196.C": "V"
+    }
   },
   "265432288": {
     "stato": "GIALLO",
-    "esito_hash": "fa3c3635b97dcdefdb43cc1cc1fe2ae0"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRIOPE_386.C": "G"
+    }
   },
   "267353879": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "G"
+    }
   },
   "267353877": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|PEMMIP_A00": "G"
+    }
   },
   "265432304": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "7e1c19e58f3a0c3deace9a353a350521",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "V"
+    }
   },
   "265432300": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "22315126bf50d942e533fb9d5848a013",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_087.C": "V"
+    }
   },
   "267353888": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "28b876eb7b55d3f8c1d65c03f8938473",
+    "stato_mezzi": {
+      "AMBULANZA|BIALAN_260.C": "V"
+    }
   },
   "265432315": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_025.C": "G"
+    }
   },
   "265432321": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "6c54c996b65e226d7c371b8d4daddd1b",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPAD_397.C": "V"
+    }
   },
   "265432319": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d875b0a189c219ba028c1a207d684c2a",
+    "stato_mezzi": {
+      "AMBULANZA|VIO_MI_036.C": "G"
+    }
   },
   "265432318": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "G"
+    }
   },
   "265432330": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "6cdf83969d0e568e0cd0fa137fc9294a",
+    "stato_mezzi": {
+      "AMBULANZA|CRICIN_215": "V"
+    }
   },
   "265432328": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "067b81de00412f7232811736523d0520",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_445.C": "V"
+    }
   },
   "265432327": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "26ceb60522c60f0afff147e78dc19d7e",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_105.C": "V"
+    }
   },
   "265432331": {
     "stato": "ROSSO",
     "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_032.C": "G",
+      "AUTOMEDICA|MI_005": "V"
+    }
   },
   "265432339": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "0ee54afda95eb4da029b31edeba3d927",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_097.C": "V"
+    }
   },
   "265432350": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "504a173d2fb426547cc0d781199c1874",
+    "stato_mezzi": {
+      "AMBULANZA|SOSNVT_051.C": "V"
+    }
   },
   "265432349": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_J00": "G"
+    }
   },
   "265432347": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "a6d7b150bb9bd9fa56ca433abf79bab2",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "V"
+    }
   },
   "265432352": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRICIN_112.C": "G"
+    }
   },
   "265432356": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d55fd6471423be5f97e58e4883750502",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_087.C": "V"
+    }
   },
   "265432358": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|ATA_MI_392": "G"
+    }
   },
   "265432369": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "stato_mezzi": {
+      "AMBULANZA|SOCRHO_065.C": "V",
+      "AUTOMEDICA|MI_002": "G"
+    }
   },
   "265432365": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e30960dff3a2e20c721b6e4d91a695a7",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_025.C": "V"
+    }
   },
   "265432376": {
     "stato": "ROSSO",
     "esito_hash": "0d32cdc77421850030ed207d619c57ab",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "G",
+      "AUTOMEDICA|MI_005": "V"
+    }
   },
   "265432392": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d326849b8b36e424fefff88e8bdb8a49",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_125.C": "V"
+    }
   },
   "265432425": {
     "stato": "ROSSO",
     "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_042.C": "R"
+    }
   },
   "265432443": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d4d1dc14370731f05edaecdf1db89c8f",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_097.C": "V"
+    }
   },
   "265432451": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRICUS_155.C": "V",
+      "AMBULANZA|SOCRHO_065.C": "V"
+    }
   },
   "265432444": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "48546c25bde7f6ce17c47716358dac09",
+    "stato_mezzi": {
+      "AMBULANZA|MISARE_372": "G"
+    }
   },
   "265432467": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "533f87da20b5d5ab282a64ff7c46ce81",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_151.M1": "G"
+    }
   },
   "265432486": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "2960f1f4fa953e437858f4ab0a44abb4",
+    "stato_mezzi": {
+      "AMBULANZA|CRICIN_112.C": "V"
+    }
   },
   "267354020": {
     "stato": "ROSSO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "rosso_iniziale_notificato": true,
-    "deceduto_notificato": true
+    "deceduto_notificato": true,
+    "stato_mezzi": {
+      "AUTOMEDICA|MI_010": "R",
+      "AMBULANZA|BIAMLZ_161.C": "R"
+    }
   },
   "265432515": {
     "stato": "GIALLO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d"
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRI_MI_E.BK": "G"
+    }
   },
   "265432524": {
     "stato": "ROSSO",
     "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_151.M1": "R"
+    }
+  },
+  "267354039": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZABB_295.C": "V"
+    }
+  },
+  "265432381": {
+    "stato": null,
+    "esito_hash": "77fb12d1ef894846ff56f110784f50ef",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_151.M1": "V"
+    }
+  },
+  "265432372": {
+    "stato": null,
+    "esito_hash": "1c0e91e2de4850c2eeede445d12527ce",
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_042.C": "V"
+    }
+  },
+  "265432308": {
+    "stato": null,
+    "esito_hash": "bfc077590ddcbff9655ea3bb0f34bf5b",
+    "stato_mezzi": {
+      "AMBULANZA|CRIOPE_386.C": "V"
+    }
+  },
+  "265432282": {
+    "stato": null,
+    "esito_hash": "c048b9f975363272676ebcdfffe6ff35",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_151.M1": "V"
+    }
+  },
+  "265432274": {
+    "stato": null,
+    "esito_hash": "4a682a0b7061c1ea5058222e77c350fb",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_097.C": "V"
+    }
+  },
+  "265432252": {
+    "stato": null,
+    "esito_hash": "ef5d70822b36809dac493b818c9bc5a3",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "V"
+    }
+  },
+  "265432144": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "V"
+    }
   }
 }
