@@ -8867,7 +8867,7 @@
   },
   "265432369": {
     "stato": "GIALLO",
-    "esito_hash": "684ce092cdb9339ced00a89f0986fd40",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V",
       "AUTOMEDICA|MI_002": "G",
@@ -8885,7 +8885,7 @@
   },
   "265432376": {
     "stato": "ROSSO",
-    "esito_hash": "b7b6ecf8a38a88b962da1ff7f5ea3ba8",
+    "esito_hash": "0d32cdc77421850030ed207d619c57ab",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_007.C": "G",
@@ -8955,7 +8955,7 @@
   },
   "267354020": {
     "stato": "ROSSO",
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "rosso_iniziale_notificato": true,
     "deceduto_notificato": true,
     "stato_mezzi": {
