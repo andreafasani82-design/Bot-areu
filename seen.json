@@ -9488,7 +9488,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ORO_MI_024.C": "V"
+      "AMBULANZA|ORO_MI_024.C": "G"
     }
   },
   "267354852": {
@@ -9503,6 +9503,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_025.C": "G"
+    }
+  },
+  "267354859": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZTRZ_119.07B1": "G"
     }
   }
 }
