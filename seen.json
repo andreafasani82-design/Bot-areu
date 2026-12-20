@@ -9269,7 +9269,7 @@
   },
   "265433109": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7b45dc7a2c7a08eec8ef56fd5a5ad974",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_087.C": "V"
     }
@@ -9311,7 +9311,7 @@
   },
   "267354585": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f671e69fb168d0bbe9f0ea9c52c0b2a4",
     "stato_mezzi": {
       "AMBULANZA|BIAMLZ_160.C": "V"
     }
@@ -9320,7 +9320,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRICIN_112.C": "G"
+      "AMBULANZA|CRICIN_112.C": "V"
     }
   },
   "265433135": {
@@ -9362,7 +9362,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIBUC_094.C": "G"
+      "AMBULANZA|CRIBUC_094.C": "V"
+    }
+  },
+  "265433162": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIOROZ_047.C": "G"
     }
   }
 }
