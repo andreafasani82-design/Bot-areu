@@ -9110,5 +9110,12 @@
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_052.C": "G"
     }
+  },
+  "265432667": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCAR_134.C": "G"
+    }
   }
 }
