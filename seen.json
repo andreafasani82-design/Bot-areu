@@ -8921,7 +8921,7 @@
   },
   "265432451": {
     "stato": "GIALLO",
-    "esito_hash": "c4751942814cd162ba6c6875c746bcad",
+    "esito_hash": "fecc9ebb55e5642e0d9b6c5a3852d8f0",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_155.C": "V",
       "AMBULANZA|SOCRHO_065.C": "V",
@@ -8955,7 +8955,7 @@
   },
   "267354020": {
     "stato": "ROSSO",
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "rosso_iniziale_notificato": true,
     "deceduto_notificato": true,
     "stato_mezzi": {
@@ -9078,7 +9078,7 @@
   },
   "267354182": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "90d12d6161894107eaa57f3e3677f5ee",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "V"
     }
