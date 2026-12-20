@@ -8760,7 +8760,7 @@
   },
   "265432331": {
     "stato": "ROSSO",
-    "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
+    "esito_hash": "d9fe0ead33b220b327c7ffba1a59f16f",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G",
@@ -8818,7 +8818,7 @@
   },
   "265432369": {
     "stato": "GIALLO",
-    "esito_hash": "684ce092cdb9339ced00a89f0986fd40",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V",
       "AUTOMEDICA|MI_002": "G"
