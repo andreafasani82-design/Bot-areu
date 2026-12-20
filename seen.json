@@ -8800,7 +8800,7 @@
   },
   "265432331": {
     "stato": "ROSSO",
-    "esito_hash": "d9fe0ead33b220b327c7ffba1a59f16f",
+    "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G",
@@ -8885,7 +8885,7 @@
   },
   "265432376": {
     "stato": "ROSSO",
-    "esito_hash": "b7b6ecf8a38a88b962da1ff7f5ea3ba8",
+    "esito_hash": "0d32cdc77421850030ed207d619c57ab",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_007.C": "G",
@@ -9122,7 +9122,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|PEMMIP_A00": "G"
+      "AMBULANZA|PEMMIP_A00": "V"
+    }
+  },
+  "265432794": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_046.C": "G"
     }
   }
 }
