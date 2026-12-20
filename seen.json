@@ -8800,7 +8800,7 @@
   },
   "265432331": {
     "stato": "ROSSO",
-    "esito_hash": "d9fe0ead33b220b327c7ffba1a59f16f",
+    "esito_hash": "0dec85b1a9d7e5ac6ff2af4e428f7b94",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G",
@@ -8867,7 +8867,7 @@
   },
   "265432369": {
     "stato": "GIALLO",
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "684ce092cdb9339ced00a89f0986fd40",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V",
       "AUTOMEDICA|MI_002": "G",
@@ -8955,7 +8955,7 @@
   },
   "267354020": {
     "stato": "ROSSO",
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "rosso_iniziale_notificato": true,
     "deceduto_notificato": true,
     "stato_mezzi": {
@@ -9048,7 +9048,7 @@
   },
   "267354087": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_115.C": "G",
       "AMBULANZA|CODICE|PEMMIP_115.C": "G"
