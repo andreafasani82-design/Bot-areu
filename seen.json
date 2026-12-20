@@ -8718,6 +8718,7 @@
   "267354020": {
     "stato": "ROSSO",
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "deceduto_notificato": true
   }
 }
