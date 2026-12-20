@@ -1,4 +1,3 @@
-
 import os
 import json
 import re
@@ -129,6 +128,82 @@ def get_event_id(ev):
     ])
 
     return hashlib.md5(base.encode("utf-8")).hexdigest()
+
+
+# ============================================================
+# NUOVA FUNZIONE: RAGGRUPPAMENTO DI TUTTI I MEZZI PER SOCCORSO
+# ============================================================
+
+def costruisci_mezzi_per_evento(eventi):
+    """Raggruppa i veicoli per intervento, eliminando le righe duplicate."""
+    mezzi_per_evento = {}
+
+    for ev in eventi:
+        event_id = get_event_id(ev)
+
+        tipo = str(ev.get("mi_ds_tp_mezzo") or "").strip().upper()
+        codice_mezzo = str(ev.get("mi_cd_mezzo") or "").strip()
+        ente = str(ev.get("mi_ac_ente") or "").strip()
+
+        if not tipo:
+            tipo = "ALTRO MEZZO"
+
+        # Il codice mezzo identifica il singolo veicolo.
+        # L'ente viene usato come informazione aggiuntiva e come
+        # ripiego se l'API non restituisce il codice del mezzo.
+        identificativo = codice_mezzo or ente or "IDENTIFICATIVO NON DISPONIBILE"
+        chiave = (tipo, identificativo.upper())
+
+        mezzi_per_evento.setdefault(event_id, {})[chiave] = {
+            "tipo": tipo,
+            "codice": codice_mezzo,
+            "ente": ente
+        }
+
+    return mezzi_per_evento
+
+
+# ============================================================
+# NUOVA FUNZIONE: INSERIMENTO MEZZI NEL MESSAGGIO TELEGRAM
+# ============================================================
+
+def aggiungi_mezzi(messaggio, event_id, mezzi_per_evento):
+    mezzi = mezzi_per_evento.get(event_id, {})
+
+    if not mezzi:
+        return messaggio
+
+    raggruppati = {}
+    for mezzo in mezzi.values():
+        raggruppati.setdefault(mezzo["tipo"], []).append(mezzo)
+
+    righe = ["\n\n🚑 <b>MEZZI IMPIEGATI</b>"]
+
+    for tipo in sorted(raggruppati):
+        elenco = sorted(
+            raggruppati[tipo],
+            key=lambda item: (item["codice"] or item["ente"]).upper()
+        )
+        quantita = len(elenco)
+        plurali = {
+            "AMBULANZA": "AMBULANZE",
+            "AUTOMEDICA": "AUTOMEDICHE",
+        }
+        nome_tipo = tipo if quantita == 1 else plurali.get(
+            tipo,
+            tipo
+        )
+        nome_tipo = html.escape(nome_tipo)
+        righe.append(f"\n<b>{quantita} {nome_tipo}</b>")
+
+        for mezzo in elenco:
+            identificativo = mezzo["codice"] or mezzo["ente"]
+            if identificativo:
+                righe.append(f"\n• {html.escape(identificativo)}")
+            else:
+                righe.append("\n• Identificativo non disponibile")
+
+    return messaggio + "".join(righe)
 
 
 def get_esiti(ev):
@@ -322,6 +397,10 @@ def main():
                 len(eventi)
             )
 
+            # Costruisce prima l'elenco completo dei mezzi per ogni
+            # soccorso: l'API restituisce una riga distinta per veicolo.
+            mezzi_per_evento = costruisci_mezzi_per_evento(eventi)
+
             for ev in eventi:
                 motivo = str(
                     ev.get("sc_ds_motivo") or ""
@@ -396,6 +475,12 @@ def main():
                     messaggio_mangiagalli = (
                         "⚠️ <b>AGGRESSIONE FEMMINILE | MANGIAGALLI</b>\n\n"
                         f"{pulisci_html(ev.get('evento') or '')}"
+                    )
+
+                    messaggio_mangiagalli = aggiungi_mezzi(
+                        messaggio_mangiagalli,
+                        event_id,
+                        mezzi_per_evento
                     )
 
                     messaggio_mangiagalli = aggiungi_posizione(
@@ -474,6 +559,12 @@ def main():
                                 f"{esito_testo}"
                             )
 
+                        messaggio_deceduto = aggiungi_mezzi(
+                            messaggio_deceduto,
+                            event_id,
+                            mezzi_per_evento
+                        )
+
                         messaggio_deceduto = aggiungi_posizione(
                             messaggio_deceduto,
                             ev
@@ -532,6 +623,12 @@ def main():
                             f"{esito_testo}"
                         )
 
+                    messaggio_finale = aggiungi_mezzi(
+                        messaggio_finale,
+                        event_id,
+                        mezzi_per_evento
+                    )
+
                     messaggio_finale = aggiungi_posizione(
                         messaggio_finale,
                         ev
@@ -569,6 +666,12 @@ def main():
                             "\n\n🚑 <b>Esito:</b>\n"
                             f"{esito_testo}"
                         )
+
+                    messaggio = aggiungi_mezzi(
+                        messaggio,
+                        event_id,
+                        mezzi_per_evento
+                    )
 
                     messaggio = aggiungi_posizione(
                         messaggio,
@@ -638,4 +741,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
