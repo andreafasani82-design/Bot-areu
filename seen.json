@@ -8565,7 +8565,7 @@
   },
   "267353803": {
     "stato": "GIALLO",
-    "esito_hash": "eabd1cf9ee5d40e25ec95f3833addc40",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|VOSGOR_153.C": "V",
       "AUTOMEDICA|MI_010": "G",
@@ -8885,7 +8885,7 @@
   },
   "265432376": {
     "stato": "ROSSO",
-    "esito_hash": "b7b6ecf8a38a88b962da1ff7f5ea3ba8",
+    "esito_hash": "0d32cdc77421850030ed207d619c57ab",
     "rosso_iniziale_notificato": true,
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_007.C": "G",
@@ -8921,7 +8921,7 @@
   },
   "265432451": {
     "stato": "GIALLO",
-    "esito_hash": "c4751942814cd162ba6c6875c746bcad",
+    "esito_hash": "fecc9ebb55e5642e0d9b6c5a3852d8f0",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_155.C": "V",
       "AMBULANZA|SOCRHO_065.C": "V",
@@ -9085,14 +9085,14 @@
   },
   "265432656": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1a6531a19b42a7a342a82d8754d2349c",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_025.C": "G"
     }
   },
   "265432663": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f032298195b3b4a327c5ec5d438425d1",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "V"
     }
