@@ -9409,7 +9409,7 @@
   },
   "265433235": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3c21686a03769a083a95d50c8bf76a59",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_126.C": "G"
     }
@@ -9489,6 +9489,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "G"
+    }
+  },
+  "267354852": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "G"
     }
   }
 }
