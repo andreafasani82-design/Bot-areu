@@ -9346,7 +9346,7 @@
   },
   "265433147": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3123186944ec3266ca250b249d446d24",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "V"
     }
@@ -9383,7 +9383,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRI_MI_E.BK": "G"
+      "AMBULANZA|CRI_MI_E.BK": "V"
+    }
+  },
+  "265433224": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ARSPER_022.A": "G"
     }
   }
 }
