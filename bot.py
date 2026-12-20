@@ -131,7 +131,7 @@ def get_event_id(ev):
 
 
 # ============================================================
-# NUOVA FUNZIONE: RAGGRUPPAMENTO DI TUTTI I MEZZI PER SOCCORSO
+# RAGGRUPPAMENTO DI TUTTI I MEZZI PER SOCCORSO
 # ============================================================
 
 def costruisci_mezzi_per_evento(eventi):
@@ -149,9 +149,13 @@ def costruisci_mezzi_per_evento(eventi):
             tipo = "ALTRO MEZZO"
 
         # Il codice mezzo identifica il singolo veicolo.
-        # L'ente viene usato come informazione aggiuntiva e come
-        # ripiego se l'API non restituisce il codice del mezzo.
-        identificativo = codice_mezzo or ente or "IDENTIFICATIVO NON DISPONIBILE"
+        # L'ente viene usato come ripiego se manca il codice.
+        identificativo = (
+            codice_mezzo
+            or ente
+            or "IDENTIFICATIVO NON DISPONIBILE"
+        )
+
         chiave = (tipo, identificativo.upper())
 
         mezzi_per_evento.setdefault(event_id, {})[chiave] = {
@@ -164,7 +168,7 @@ def costruisci_mezzi_per_evento(eventi):
 
 
 # ============================================================
-# NUOVA FUNZIONE: INSERIMENTO MEZZI NEL MESSAGGIO TELEGRAM
+# INSERIMENTO MEZZI NEL MESSAGGIO TELEGRAM
 # ============================================================
 
 def aggiungi_mezzi(messaggio, event_id, mezzi_per_evento):
@@ -184,20 +188,26 @@ def aggiungi_mezzi(messaggio, event_id, mezzi_per_evento):
             raggruppati[tipo],
             key=lambda item: (item["codice"] or item["ente"]).upper()
         )
+
         quantita = len(elenco)
+
         plurali = {
             "AMBULANZA": "AMBULANZE",
             "AUTOMEDICA": "AUTOMEDICHE",
         }
+
         nome_tipo = tipo if quantita == 1 else plurali.get(
             tipo,
             tipo
         )
+
         nome_tipo = html.escape(nome_tipo)
+
         righe.append(f"\n<b>{quantita} {nome_tipo}</b>")
 
         for mezzo in elenco:
             identificativo = mezzo["codice"] or mezzo["ente"]
+
             if identificativo:
                 righe.append(f"\n• {html.escape(identificativo)}")
             else:
@@ -303,6 +313,7 @@ def main():
     seen = load_seen()
 
     alerts = []
+    alerts_finali = []
     alerts_deceduto = []
     alerts_mangiagalli = []
 
@@ -327,6 +338,7 @@ def main():
                 wait_until="domcontentloaded",
                 timeout=60000
             )
+
             page.wait_for_timeout(3000)
 
             for btn_text in [
@@ -374,6 +386,7 @@ def main():
                     wait_until="domcontentloaded",
                     timeout=60000
                 )
+
                 page.wait_for_timeout(4000)
 
             # 3. Selezione Milano
@@ -397,8 +410,7 @@ def main():
                 len(eventi)
             )
 
-            # Costruisce prima l'elenco completo dei mezzi per ogni
-            # soccorso: l'API restituisce una riga distinta per veicolo.
+            # Elenco completo dei mezzi per ogni soccorso.
             mezzi_per_evento = costruisci_mezzi_per_evento(eventi)
 
             for ev in eventi:
@@ -413,9 +425,7 @@ def main():
                     ev.get("mi_id_codice_e")
                 )
 
-                # Codice finale effettivamente restituito dall'API.
-                # Non sostituirlo con quello iniziale: serve per
-                # distinguere il rosso iniziale dal rosso finale.
+                # Codice aggiornato restituito dall'API.
                 codice_finale = codice_valido(
                     ev.get("mi_id_codice_t")
                 )
@@ -577,15 +587,98 @@ def main():
                         record["deceduto_notificato"] = True
                         seen[event_id] = record
 
-                # 8. Memorizza i gialli senza inviare notifiche
-                if not is_rosso:
-                    if is_giallo and stato_precedente is None:
-                        record["stato"] = "GIALLO"
-                        record["esito_hash"] = esito_hash
-                        seen[event_id] = record
-                    continue
+                # ==================================================
+                # 8. STATO E NOTIFICHE DEL SINGOLO MEZZO
+                # ==================================================
 
-                # 9. Verifica conclusione effettiva in codice rosso
+                tipo_mezzo = str(
+                    ev.get("mi_ds_tp_mezzo") or "ALTRO MEZZO"
+                ).strip().upper()
+
+                codice_mezzo = str(
+                    ev.get("mi_cd_mezzo") or ""
+                ).strip()
+
+                ente_mezzo = str(
+                    ev.get("mi_ac_ente") or ""
+                ).strip()
+
+                identificativo_mezzo = (
+                    codice_mezzo
+                    or ente_mezzo
+                    or "IDENTIFICATIVO NON DISPONIBILE"
+                )
+
+                chiave_mezzo = (
+                    tipo_mezzo + "|" + identificativo_mezzo
+                ).upper()
+
+                # mi_id_codice_t è il codice aggiornato del mezzo.
+                # Se manca, viene utilizzato quello iniziale.
+                codice_corrente_mezzo = (
+                    codice_finale or codice_iniziale
+                )
+
+                # Memoria separata per ogni singolo mezzo.
+                stato_mezzi = record.setdefault("stato_mezzi", {})
+
+                stato_precedente_mezzo = stato_mezzi.get(
+                    chiave_mezzo
+                )
+
+                if codice_corrente_mezzo == "R":
+
+                    # Notifica soltanto quando il mezzo entra in rosso.
+                    # Se al controllo successivo è ancora rosso,
+                    # non viene inviato un secondo messaggio.
+                    if stato_precedente_mezzo != "R":
+
+                        if codice_iniziale == "G":
+                            titolo = (
+                                "⚠️ <b>MEZZO PASSATO DA GIALLO A ROSSO</b>"
+                            )
+                        elif codice_iniziale == "V":
+                            titolo = (
+                                "🚨 <b>MEZZO PASSATO DA VERDE A ROSSO</b>"
+                            )
+                        else:
+                            titolo = (
+                                "🚨 <b>MEZZO IN CODICE ROSSO</b>"
+                            )
+
+                        messaggio_mezzo = (
+                            f"{titolo} | AREU MILANO\n\n"
+                            f"{summary}\n\n"
+                            "🚑 <b>MEZZO:</b> "
+                            f"{html.escape(tipo_mezzo)} - "
+                            f"{html.escape(identificativo_mezzo)}"
+                        )
+
+                        if esito_testo:
+                            messaggio_mezzo += (
+                                "\n\n🚑 <b>Esito:</b>\n"
+                                f"{esito_testo}"
+                            )
+
+                        messaggio_mezzo = aggiungi_posizione(
+                            messaggio_mezzo,
+                            ev
+                        )
+
+                        alerts.append(messaggio_mezzo)
+
+                # Aggiornamento della memoria del singolo veicolo.
+                if codice_corrente_mezzo:
+                    stato_mezzi[chiave_mezzo] = (
+                        codice_corrente_mezzo
+                    )
+
+                record["stato_mezzi"] = stato_mezzi
+
+                # ==================================================
+                # 9. NOTIFICA FINALE IN CODICE ROSSO
+                # ==================================================
+
                 esito_missione = str(
                     ev.get("esito_missione") or ""
                 ).strip().upper()
@@ -600,10 +693,6 @@ def main():
                     and missione_conclusa
                 )
 
-                # 10. Seconda notifica: almeno un mezzo concluso in rosso.
-                # Flag separato per impedire qualsiasi doppione.
-                # Funziona anche con i vecchi record già presenti
-                # in seen.json.
                 if (
                     rosso_finale
                     and not record.get(
@@ -634,60 +723,10 @@ def main():
                         ev
                     )
 
-                    alerts.append(messaggio_finale)
+                    alerts_finali.append(messaggio_finale)
 
                     record["rosso_finale_notificato"] = True
-                    seen[event_id] = record
 
-                # 11. Prima notifica: partenza rossa o passaggio
-                # da giallo a rosso. Una sola volta per intervento.
-                # I vecchi record ROSSO vengono considerati già notificati.
-                iniziale_gia_notificato = record.get(
-                    "rosso_iniziale_notificato",
-                    stato_precedente == "ROSSO"
-                )
-
-                if not iniziale_gia_notificato:
-                    if (
-                        passaggio_giallo_rosso
-                        or stato_precedente == "GIALLO"
-                    ):
-                        titolo = "⚠️ <b>GIALLO ➔ ROSSO</b>"
-                    else:
-                        titolo = "🚨 <b>CODICE ROSSO</b>"
-
-                    messaggio = (
-                        f"{titolo} | AREU MILANO\n\n"
-                        f"{summary}"
-                    )
-
-                    if esito_testo:
-                        messaggio += (
-                            "\n\n🚑 <b>Esito:</b>\n"
-                            f"{esito_testo}"
-                        )
-
-                    messaggio = aggiungi_mezzi(
-                        messaggio,
-                        event_id,
-                        mezzi_per_evento
-                    )
-
-                    messaggio = aggiungi_posizione(
-                        messaggio,
-                        ev
-                    )
-
-                    alerts.append(messaggio)
-
-                    record["rosso_iniziale_notificato"] = True
-                    record["stato"] = "ROSSO"
-                    record["esito_hash"] = esito_hash
-                    seen[event_id] = record
-
-                # Mantiene aggiornato il record senza sovrascrivere
-                # i flag delle altre notifiche.
-                record["stato"] = "ROSSO"
                 record["esito_hash"] = esito_hash
                 seen[event_id] = record
 
@@ -701,24 +740,32 @@ def main():
                     wait_until="domcontentloaded",
                     timeout=15000
                 )
+
                 page.wait_for_timeout(1000)
+
                 print("Logout AREU completato.")
+
             except Exception as e:
                 print("Avviso durante logout AREU:", e)
 
             browser.close()
 
-    # Invio degli alert
-    # L'ordine inverso mantiene prima la notifica iniziale
-    # e poi quella di conferma finale quando sono generate
-    # nello stesso controllo.
+    # ============================================================
+    # INVIO DEGLI ALERT
+    # ============================================================
+
     for alert in reversed(alerts_mangiagalli):
         send_telegram(alert)
 
     for alert in reversed(alerts_deceduto):
         send_telegram(alert)
 
+    # Prima le notifiche dei singoli mezzi.
     for alert in reversed(alerts):
+        send_telegram(alert)
+
+    # Poi le eventuali conferme finali.
+    for alert in reversed(alerts_finali):
         send_telegram(alert)
 
     print(
@@ -733,7 +780,7 @@ def main():
 
     print(
         "Notifiche da inviare:",
-        len(alerts)
+        len(alerts) + len(alerts_finali)
     )
 
     print("Controllo completato.")
