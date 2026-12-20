@@ -8921,7 +8921,7 @@
   },
   "265432451": {
     "stato": "GIALLO",
-    "esito_hash": "fecc9ebb55e5642e0d9b6c5a3852d8f0",
+    "esito_hash": "c4751942814cd162ba6c6875c746bcad",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_155.C": "V",
       "AMBULANZA|SOCRHO_065.C": "V",
@@ -9064,7 +9064,7 @@
   },
   "265432606": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c90c3203e751723eb524508632607bc2",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_042.C": "G"
     }
