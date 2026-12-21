@@ -9664,7 +9664,7 @@
   },
   "267355134": {
     "stato": null,
-    "esito_hash": "1630d4c7f83a0bff893865347120caca",
+    "esito_hash": "18dd712a798b2352f33e592654fc2a2c",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
@@ -9681,7 +9681,7 @@
   },
   "265433779": {
     "stato": null,
-    "esito_hash": "db7ff38c6ef6f099f92fe90030ca11a8",
+    "esito_hash": "a24369216f69816b71bccf25c67d4a86",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_J00": "G",
       "AMBULANZA|MDC_MI_025.C": "V"
