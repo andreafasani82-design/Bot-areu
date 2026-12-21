@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "19b3bae8bdff0726767e242395fcafdc",
+    "esito_hash": "99edd204a37380269fad7acb7ef49d7a",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9668,7 +9668,7 @@
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
-      "AMBULANZA|BIAMEL_J01": "V",
+      "AMBULANZA|BIAMEL_J01": "G",
       "AMBULANZA|CRIPES_127.C": "V"
     }
   },
