@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "99edd204a37380269fad7acb7ef49d7a",
+    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9636,7 +9636,7 @@
   },
   "267355112": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9175ea0fb4e5ca362c72df525da9aa0d",
     "stato_mezzi": {
       "AMBULANZA|VOSGOR_153.C": "V"
     }
