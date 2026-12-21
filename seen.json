@@ -9731,7 +9731,7 @@
   },
   "265433865": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "6d6b7b27b2aa6f0329c54ba171dca328",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_072.C": "V"
     }
@@ -9790,7 +9790,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BIASGI_135.11A2": "G"
+      "AMBULANZA|BIASGI_135.11A2": "V"
+    }
+  },
+  "267355267": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIAMAG_431.C": "G"
     }
   }
 }
