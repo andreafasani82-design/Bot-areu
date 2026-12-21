@@ -10641,7 +10641,7 @@
   },
   "265434929": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "ee7978fa9075f97e139e2671a305648b",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_094.C": "G"
     }
@@ -10700,6 +10700,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G"
+    }
+  },
+  "265435012": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_013.C": "G"
     }
   }
 }
