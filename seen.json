@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "99edd204a37380269fad7acb7ef49d7a",
+    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9689,7 +9689,7 @@
   },
   "265433784": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "24bb33ad508f461db3775baabbf81dfa",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "V"
     }
