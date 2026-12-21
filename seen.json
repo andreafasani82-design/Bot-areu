@@ -9700,5 +9700,12 @@
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_125.C": "V"
     }
+  },
+  "265433814": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_125.C": "G"
+    }
   }
 }
