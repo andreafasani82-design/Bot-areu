@@ -9664,7 +9664,7 @@
   },
   "267355134": {
     "stato": null,
-    "esito_hash": "5a1a847c807f3d7f2372091471015955",
+    "esito_hash": "570a51f74d3d16649fe39810ddb2447e",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
@@ -9681,7 +9681,7 @@
   },
   "265433779": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "db7ff38c6ef6f099f92fe90030ca11a8",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_J00": "G",
       "AMBULANZA|MDC_MI_025.C": "V"
@@ -9759,7 +9759,7 @@
   },
   "267355235": {
     "stato": null,
-    "esito_hash": "922a21848991c00f685a92b1537dbc1a",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_137.C": "V",
       "MSI|MI_009": "V"
@@ -9781,7 +9781,7 @@
   },
   "267355241": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1853c7bd821aff555df57cc984df47f4",
     "stato_mezzi": {
       "AMBULANZA|CROCAS_004.C": "G"
     }
@@ -9795,7 +9795,7 @@
   },
   "267355267": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_431.C": "G"
     }
@@ -9811,7 +9811,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BLUGAR_412": "G"
+      "AMBULANZA|BLUGAR_412": "V"
     }
   }
 }
