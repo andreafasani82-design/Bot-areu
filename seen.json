@@ -9816,7 +9816,7 @@
   },
   "265433980": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "69672a1c11b7ab1b3b2437fc5a09f2bb",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_052.C": "V"
     }
@@ -9854,6 +9854,27 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_J00": "G"
+    }
+  },
+  "267355386": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZABB_295.C": "G"
+    }
+  },
+  "265434074": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_J00": "G"
+    }
+  },
+  "265434067": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "G"
     }
   }
 }
