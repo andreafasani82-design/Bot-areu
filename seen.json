@@ -9830,7 +9830,7 @@
   },
   "265433995": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cd1bc50a44598a6e8bf7021569efe020",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_158.M3": "V"
     }
@@ -9896,6 +9896,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "V"
+    }
+  },
+  "267355399": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIAMAG_431.C": "G"
     }
   }
 }
