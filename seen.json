@@ -9978,7 +9978,7 @@
   },
   "265434175": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|AMB_MI_027.C": "G"
@@ -10071,7 +10071,7 @@
   },
   "267355598": {
     "stato": null,
-    "esito_hash": "5b2a56026cdf02ad4022f5b5eeeed3ef",
+    "esito_hash": "943ea918f35656b0780712c248ebbfbc",
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
@@ -10311,7 +10311,7 @@
   },
   "265434594": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "b8b40f86145f175c9c42022f56c37150",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V",
       "AUTOMEDICA|MI_013": "G"
@@ -10382,7 +10382,7 @@
   },
   "265434676": {
     "stato": null,
-    "esito_hash": "15913f6d04a294e3e3f699b1e18d0269",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_073.C": "G",
       "AUTOMEDICA|MI_001": "R"
@@ -10391,7 +10391,7 @@
   },
   "265434670": {
     "stato": null,
-    "esito_hash": "2bd90535e752a17a50adcfc95afd66a4",
+    "esito_hash": "0155bf765269b37807e0be67cc1e5a55",
     "stato_mezzi": {
       "AMBULANZA|CRISDO_443.C": "G",
       "MSI|LO_002": "V",
@@ -10458,7 +10458,7 @@
   },
   "263343281": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "c9a53959bdc0e46f2158e009fc1685fe",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "G",
       "AMBULANZA|CRIBUS_J01": "V"
@@ -10517,7 +10517,7 @@
   },
   "265434792": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "12decdca3a89112e77d740f4ce22ca75",
     "stato_mezzi": {
       "AUTOMEDICA|MI_002": "V",
       "AMBULANZA|CRIPAD_397.C": "G",
@@ -10779,6 +10779,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_097.C": "V"
+    }
+  },
+  "265435148": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_080.C": "G"
     }
   }
 }
