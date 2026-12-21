@@ -9595,7 +9595,7 @@
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
-      "AUTOMEDICA|MI_002": "G"
+      "AUTOMEDICA|MI_002": "V"
     }
   },
   "265433666": {
@@ -9618,6 +9618,13 @@
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "R",
       "AMBULANZA|CRILEG_C.BK": "R"
+    }
+  },
+  "265433700": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "G"
     }
   }
 }
