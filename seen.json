@@ -9597,5 +9597,12 @@
       "AMBULANZA|MISARE_372": "G",
       "AUTOMEDICA|MI_002": "G"
     }
+  },
+  "265433666": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_151.M1": "V"
+    }
   }
 }
