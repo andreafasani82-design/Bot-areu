@@ -10014,7 +10014,7 @@
   },
   "265434239": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "b0311185333dcc32d1d53e1ab1308ded",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "V"
     }
@@ -10095,14 +10095,14 @@
   },
   "265434313": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "5ee7eb2e3bbf03b956e0b21f272f62ba",
     "stato_mezzi": {
       "AMBULANZA|SOV_MI_018.C": "V"
     }
   },
   "267355636": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "397db7ecc436d9989a9e7eae6582f652",
     "stato_mezzi": {
       "AMBULANZA|BIAMLZ_160.C": "V"
     }
