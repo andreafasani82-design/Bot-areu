@@ -10210,7 +10210,7 @@
   },
   "267355691": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VERTRE_251": "V"
     }
@@ -10319,7 +10319,7 @@
   },
   "265434599": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_108.C": "G"
     }
