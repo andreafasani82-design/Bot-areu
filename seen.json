@@ -10419,5 +10419,12 @@
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_037.C": "G"
     }
+  },
+  "265434681": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "G"
+    }
   }
 }
