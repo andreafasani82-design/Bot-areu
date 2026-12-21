@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "99edd204a37380269fad7acb7ef49d7a",
+    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9614,7 +9614,7 @@
   },
   "267355071": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "R",
       "AMBULANZA|CRILEG_C.BK": "R"
@@ -9646,6 +9646,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|FVSAGG_A00": "G"
+    }
+  },
+  "265433744": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSM_MI_099.C": "R"
     }
   }
 }
