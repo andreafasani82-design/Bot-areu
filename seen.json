@@ -9567,5 +9567,12 @@
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "V"
     }
+  },
+  "265433636": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|ATA_MI_392": "G"
+    }
   }
 }
