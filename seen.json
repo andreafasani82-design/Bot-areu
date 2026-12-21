@@ -9978,7 +9978,7 @@
   },
   "265434175": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|AMB_MI_027.C": "G"
@@ -10042,7 +10042,7 @@
   },
   "265434284": {
     "stato": null,
-    "esito_hash": "9cc2cb30224915c1e137a977dd63a88a",
+    "esito_hash": "a1a448e17b3585f2b75219d87675ac8e",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V",
       "AMBULANZA|CRISDO_443.C": "V"
@@ -10326,7 +10326,7 @@
   },
   "267355835": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "77b1d590b4f3fbf911c3c274774e45fb",
     "stato_mezzi": {
       "AMBULANZA|CRIVIG_256.C": "G"
     }
@@ -10370,14 +10370,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATZ_MI_J00": "G"
+      "AMBULANZA|ATZ_MI_J00": "V"
     }
   },
   "265434661": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VESPIO_043.C": "G"
+      "AMBULANZA|VESPIO_043.C": "V"
     }
   },
   "265434676": {
