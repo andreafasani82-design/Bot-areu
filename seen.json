@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
+    "esito_hash": "19b3bae8bdff0726767e242395fcafdc",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9665,7 +9665,7 @@
   },
   "267355134": {
     "stato": null,
-    "esito_hash": "570a51f74d3d16649fe39810ddb2447e",
+    "esito_hash": "1630d4c7f83a0bff893865347120caca",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
@@ -10148,7 +10148,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATA_MI_392": "V"
+      "AMBULANZA|ATA_MI_392": "G"
     }
   },
   "265434354": {
@@ -10198,6 +10198,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIALAN_260.C": "G"
+    }
+  },
+  "267355705": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIASED_427.C": "G"
     }
   }
 }
