@@ -10071,7 +10071,7 @@
   },
   "267355598": {
     "stato": null,
-    "esito_hash": "5b2a56026cdf02ad4022f5b5eeeed3ef",
+    "esito_hash": "943ea918f35656b0780712c248ebbfbc",
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
@@ -10304,7 +10304,7 @@
   },
   "265434585": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "bd271d51a868e6d059bf26b174c9f9d1",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_005.C": "V"
     }
