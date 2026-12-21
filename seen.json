@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "19b3bae8bdff0726767e242395fcafdc",
+    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9665,7 +9665,7 @@
   },
   "267355134": {
     "stato": null,
-    "esito_hash": "1630d4c7f83a0bff893865347120caca",
+    "esito_hash": "570a51f74d3d16649fe39810ddb2447e",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
@@ -9760,7 +9760,7 @@
   },
   "267355235": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "922a21848991c00f685a92b1537dbc1a",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_137.C": "V",
       "MSI|MI_009": "V"
@@ -10057,7 +10057,7 @@
   },
   "265434292": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7358566d3d90c7f7ef7462be7ffe586d",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_02": "V"
     }
@@ -10075,8 +10075,9 @@
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
-      "MSI|MI_009": "G"
-    }
+      "MSI|MI_009": "R"
+    },
+    "rosso_iniziale_notificato": true
   },
   "265434243": {
     "stato": null,
@@ -10124,7 +10125,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VEC_MI_093.C": "G"
+      "AMBULANZA|VEC_MI_093.C": "V"
     }
   },
   "265434348": {
@@ -10169,6 +10170,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_093.C": "G"
+    }
+  },
+  "265434378": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CIN_MI_334": "G"
     }
   }
 }
