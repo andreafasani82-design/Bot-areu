@@ -9858,7 +9858,7 @@
   },
   "267355386": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "dab1245cbe4262119ca675d6a5a057d8",
     "stato_mezzi": {
       "AMBULANZA|AZZABB_295.C": "G"
     }
@@ -9893,7 +9893,7 @@
   },
   "265434099": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "16042bfcc71d4b31f46b48187fb5b9f1",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "V"
     }
@@ -9914,7 +9914,7 @@
   },
   "265434112": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "03b16b4525d6913640ed62edc23002cf",
     "stato_mezzi": {
       "AMBULANZA|EMS_MI_006.C": "V"
     }
@@ -9970,7 +9970,7 @@
   },
   "267355469": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VOSGOR_153.C": "G"
     }
@@ -10009,6 +10009,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "G"
+    }
+  },
+  "265434239": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPES_127.C": "G"
     }
   }
 }
