@@ -9591,7 +9591,7 @@
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "19b3bae8bdff0726767e242395fcafdc",
+    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9614,7 +9614,7 @@
   },
   "267355071": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "R",
       "AMBULANZA|CRILEG_C.BK": "R"
@@ -9665,7 +9665,7 @@
   },
   "267355134": {
     "stato": null,
-    "esito_hash": "1630d4c7f83a0bff893865347120caca",
+    "esito_hash": "570a51f74d3d16649fe39810ddb2447e",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_043.C": "V",
       "MSI|MI_013": "V",
@@ -9760,7 +9760,7 @@
   },
   "267355235": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "922a21848991c00f685a92b1537dbc1a",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_137.C": "V",
       "MSI|MI_009": "V"
@@ -9978,7 +9978,7 @@
   },
   "265434175": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|AMB_MI_027.C": "G"
@@ -10042,7 +10042,7 @@
   },
   "265434284": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a1a448e17b3585f2b75219d87675ac8e",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V",
       "AMBULANZA|CRISDO_443.C": "V"
@@ -10071,7 +10071,7 @@
   },
   "267355598": {
     "stato": null,
-    "esito_hash": "943ea918f35656b0780712c248ebbfbc",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
@@ -10154,7 +10154,7 @@
   },
   "265434354": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3c1eefa18dd4d254d61fef62f65ec3b7",
     "stato_mezzi": {
       "AMBULANZA|MISARE_066.C": "V"
     }
@@ -10258,6 +10258,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "G"
+    }
+  },
+  "265434542": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOCRHO_064.C": "G"
     }
   }
 }
