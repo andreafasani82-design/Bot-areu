@@ -9978,7 +9978,7 @@
   },
   "265434175": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|AMB_MI_027.C": "G"
@@ -10315,6 +10315,13 @@
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "G",
       "AUTOMEDICA|MI_013": "G"
+    }
+  },
+  "265434599": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_108.C": "G"
     }
   }
 }
