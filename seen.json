@@ -10729,5 +10729,12 @@
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_099.C": "G"
     }
+  },
+  "265435104": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|NHS_MI_019.C": "G"
+    }
   }
 }
