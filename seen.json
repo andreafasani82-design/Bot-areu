@@ -10813,7 +10813,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_087.C": "G"
+      "AMBULANZA|MDC_MI_087.C": "V"
     }
   },
   "267356333": {
@@ -10821,6 +10821,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VOLVIM_049.C": "G"
+    }
+  },
+  "265435202": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPES_127.C": "V"
     }
   }
 }
