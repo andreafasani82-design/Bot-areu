@@ -10042,7 +10042,7 @@
   },
   "265434284": {
     "stato": null,
-    "esito_hash": "a1a448e17b3585f2b75219d87675ac8e",
+    "esito_hash": "9cc2cb30224915c1e137a977dd63a88a",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V",
       "AMBULANZA|CRISDO_443.C": "V"
@@ -10071,7 +10071,7 @@
   },
   "267355598": {
     "stato": null,
-    "esito_hash": "5b2a56026cdf02ad4022f5b5eeeed3ef",
+    "esito_hash": "943ea918f35656b0780712c248ebbfbc",
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
@@ -10458,7 +10458,7 @@
   },
   "263343281": {
     "stato": null,
-    "esito_hash": "c9a53959bdc0e46f2158e009fc1685fe",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "G",
       "AMBULANZA|CRIBUS_J01": "V"
@@ -10495,7 +10495,7 @@
   },
   "265434778": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8a115a4198fa6041b6f679c5c5ce4e90",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_105.C": "V"
     }
@@ -10526,7 +10526,7 @@
   },
   "265434802": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cf12111701467e4aa2bdadc111ae4b4d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_J00": "V"
     }
