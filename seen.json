@@ -9584,14 +9584,14 @@
   },
   "267355053": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "791f5da39eb189118b3f03f144c56172",
     "stato_mezzi": {
       "AMBULANZA|BIACRG_145.C": "V"
     }
   },
   "265433673": {
     "stato": null,
-    "esito_hash": "6fa6b083e09a77ad7c921f1d577771d0",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "V",
       "AMBULANZA|MISARE_372": "G",
@@ -9629,7 +9629,7 @@
   },
   "265433719": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_032.C": "G"
     }
