@@ -9978,7 +9978,7 @@
   },
   "265434175": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|AMB_MI_027.C": "G"
@@ -10042,7 +10042,7 @@
   },
   "265434284": {
     "stato": null,
-    "esito_hash": "a1a448e17b3585f2b75219d87675ac8e",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V",
       "AMBULANZA|CRISDO_443.C": "V"
@@ -10071,7 +10071,7 @@
   },
   "267355598": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "943ea918f35656b0780712c248ebbfbc",
     "stato_mezzi": {
       "ELICOTTERO|ELI_MI": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
@@ -10203,7 +10203,7 @@
   },
   "267355705": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a8b8000b3683bc4dadc3fd254b2d8f86",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "G"
     }
@@ -10250,7 +10250,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VOLARL_138.C": "G"
+      "AMBULANZA|VOLARL_138.C": "V"
     }
   },
   "265434519": {
