@@ -148,8 +148,6 @@ def costruisci_mezzi_per_evento(eventi):
         if not tipo:
             tipo = "ALTRO MEZZO"
 
-        # Il codice mezzo identifica il singolo veicolo.
-        # L'ente viene usato come ripiego se manca il codice.
         identificativo = (
             codice_mezzo
             or ente
@@ -425,7 +423,6 @@ def main():
                     ev.get("mi_id_codice_e")
                 )
 
-                # Codice aggiornato restituito dall'API.
                 codice_finale = codice_valido(
                     ev.get("mi_id_codice_t")
                 )
@@ -613,8 +610,6 @@ def main():
                     tipo_mezzo + "|" + identificativo_mezzo
                 ).upper()
 
-                # mi_id_codice_t è il codice aggiornato del mezzo.
-                # Se manca, viene utilizzato quello iniziale.
                 codice_corrente_mezzo = (
                     codice_finale or codice_iniziale
                 )
@@ -622,36 +617,52 @@ def main():
                 # Memoria separata per ogni singolo mezzo.
                 stato_mezzi = record.setdefault("stato_mezzi", {})
 
+                # Compatibilità con il vecchio seen.json.
+                # Se almeno un mezzo risultava già rosso,
+                # consideriamo già inviata la notifica iniziale.
+                if (
+                    not record.get("rosso_iniziale_notificato", False)
+                    and any(
+                        str(stato).upper() == "R"
+                        for stato in stato_mezzi.values()
+                    )
+                ):
+                    record["rosso_iniziale_notificato"] = True
+
                 stato_precedente_mezzo = stato_mezzi.get(
                     chiave_mezzo
                 )
 
                 if codice_corrente_mezzo == "R":
 
-                    # Notifica soltanto quando il mezzo entra in rosso.
-                    # Se al controllo successivo è ancora rosso,
-                    # non viene inviato un secondo messaggio.
-                    if stato_precedente_mezzo != "R":
+                    # UNA SOLA NOTIFICA INIZIALE PER INTERVENTO.
+                    # Gli altri mezzi continuano a essere monitorati.
+                    if not record.get("rosso_iniziale_notificato", False):
 
                         if codice_iniziale == "G":
                             titolo = (
-                                "⚠️ <b>MEZZO PASSATO DA GIALLO A ROSSO</b>"
+                                "⚠️ <b>INTERVENTO PASSATO DA GIALLO A ROSSO</b>"
                             )
                         elif codice_iniziale == "V":
                             titolo = (
-                                "🚨 <b>MEZZO PASSATO DA VERDE A ROSSO</b>"
+                                "🚨 <b>INTERVENTO PASSATO DA VERDE A ROSSO</b>"
                             )
                         else:
                             titolo = (
-                                "🚨 <b>MEZZO IN CODICE ROSSO</b>"
+                                "🚨 <b>INTERVENTO IN CODICE ROSSO</b>"
                             )
 
                         messaggio_mezzo = (
                             f"{titolo} | AREU MILANO\n\n"
-                            f"{summary}\n\n"
-                            "🚑 <b>MEZZO:</b> "
-                            f"{html.escape(tipo_mezzo)} - "
-                            f"{html.escape(identificativo_mezzo)}"
+                            f"{summary}"
+                        )
+
+                        # Tutti i mezzi disponibili al momento
+                        # della prima notifica.
+                        messaggio_mezzo = aggiungi_mezzi(
+                            messaggio_mezzo,
+                            event_id,
+                            mezzi_per_evento
                         )
 
                         if esito_testo:
@@ -666,6 +677,8 @@ def main():
                         )
 
                         alerts.append(messaggio_mezzo)
+
+                        record["rosso_iniziale_notificato"] = True
 
                 # Aggiornamento della memoria del singolo veicolo.
                 if codice_corrente_mezzo:
@@ -760,11 +773,9 @@ def main():
     for alert in reversed(alerts_deceduto):
         send_telegram(alert)
 
-    # Prima le notifiche dei singoli mezzi.
     for alert in reversed(alerts):
         send_telegram(alert)
 
-    # Poi le eventuali conferme finali.
     for alert in reversed(alerts_finali):
         send_telegram(alert)
 
