@@ -11983,7 +11983,7 @@
   },
   "265436565": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "043ba722bed4096f773f19559a1380a0",
     "stato_mezzi": {
       "AMBULANZA|CRISET_375": "V"
     }
@@ -12019,7 +12019,7 @@
   },
   "265436630": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_013.C": "G"
     }
