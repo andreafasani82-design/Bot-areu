@@ -11204,7 +11204,7 @@
   },
   "267356777": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "9b263064fa605c4712661931fe202500",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "V",
@@ -12040,7 +12040,7 @@
   },
   "267357418": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "2665c4834e69141d6eb3379765cf11f8",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "V"
     }
@@ -12061,7 +12061,7 @@
   },
   "265436681": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1c52628eca39712cf8dde8a057aa5151",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_156.P2": "V"
     }
@@ -12071,6 +12071,27 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIOPE_386.C": "G"
+    }
+  },
+  "265436717": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ONEBOL_A.BK": "V"
+    }
+  },
+  "265436716": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_096.C": "G"
+    }
+  },
+  "267357457": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_C.BK": "G"
     }
   }
 }
