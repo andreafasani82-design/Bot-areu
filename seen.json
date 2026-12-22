@@ -11676,7 +11676,7 @@
   },
   "263344318": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8e7ff74e892c4a7677c27bf16d092fdd",
     "stato_mezzi": {
       "AMBULANZA|AZZCAD_516.C": "G"
     }
@@ -11708,14 +11708,14 @@
   },
   "267357173": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "5e7d787da8a000a862feaa18dd568d4f",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_J00": "G"
     }
   },
   "265436264": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f7f2a486566c40d34df1c00c48851621",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_J00": "V"
     },
@@ -11765,7 +11765,7 @@
   },
   "265436352": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_005.C": "G"
     }
@@ -11852,7 +11852,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIBUS_069.C": "V",
+      "AMBULANZA|CRIBUS_069.C": "R",
       "AUTOMEDICA|VA_005": "V",
       "AMBULANZA|CRILEG_C.BK": "G"
     },
@@ -11888,6 +11888,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PASCAD_030.C": "V"
+    }
+  },
+  "265436442": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_113.C": "G"
     }
   }
 }
