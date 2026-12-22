@@ -11204,7 +11204,7 @@
   },
   "267356777": {
     "stato": null,
-    "esito_hash": "7ddc671aa52a50072bd91d8efdcf17aa",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "V",
@@ -11236,7 +11236,7 @@
   },
   "265435727": {
     "stato": null,
-    "esito_hash": "1ced13e31ecf66c92115882b71518ea6",
+    "esito_hash": "b8d04376412314261d3c9c9bba6149af",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_091.C": "V",
       "AMBULANZA|SOSSES_029.C": "V"
@@ -11503,7 +11503,7 @@
   },
   "265436088": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "46b07e7fb1a54104fe72cf03b337fbfe",
     "stato_mezzi": {
       "MOTOSOCCORSO|CRI_MB_MOTO": "G",
       "AMBULANZA|MDC_MI_087.C": "G"
@@ -11518,7 +11518,7 @@
   },
   "267357035": {
     "stato": null,
-    "esito_hash": "a0a724ca44676f26300f762bc85d171e",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_045.C": "V",
       "AUTOMEDICA|MI_010": "R"
