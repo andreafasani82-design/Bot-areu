@@ -10864,5 +10864,12 @@
     "stato_mezzi": {
       "AMBULANZA|VES_MI_072.C": "V"
     }
+  },
+  "263343611": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AVIMED_003.E": "V"
+    }
   }
 }
