@@ -11010,7 +11010,7 @@
   },
   "265435491": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "ecc39f51be886a9901ad13da47f62e7c",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_080.C": "V"
     }
@@ -11089,7 +11089,7 @@
   },
   "265435567": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3c9021bdd461073ec6641a675ef070ee",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_021.C": "V"
     }
@@ -11124,7 +11124,7 @@
   },
   "265435578": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "88084febdba414b64f00c57c51cd3223",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_097.C": "V"
     }
