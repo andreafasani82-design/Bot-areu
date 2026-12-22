@@ -10977,5 +10977,12 @@
     "stato_mezzi": {
       "AMBULANZA|CRILEG_237.C": "G"
     }
+  },
+  "265435435": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|APMPAD_A.BK": "G"
+    }
   }
 }
