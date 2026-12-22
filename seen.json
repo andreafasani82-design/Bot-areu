@@ -11459,7 +11459,7 @@
   },
   "267357009": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "V",
       "AMBULANZA|CRILEG_C.BK": "V"
@@ -11518,7 +11518,7 @@
   },
   "267357035": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_045.C": "V",
       "AUTOMEDICA|MI_010": "R"
@@ -11537,6 +11537,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_029.C": "G"
+    }
+  },
+  "267357056": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_232.C": "G"
     }
   }
 }
