@@ -10928,7 +10928,7 @@
   },
   "265435330": {
     "stato": null,
-    "esito_hash": "1219fae3f6781d5c144f35cea75cfb21",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "G",
       "AUTOMEDICA|MI_001": "G",
@@ -10966,7 +10966,7 @@
   },
   "267356532": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "17a3c4c76dc73fedfff8f56044b9decb",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_A00": "V"
     }
