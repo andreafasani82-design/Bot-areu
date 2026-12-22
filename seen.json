@@ -10928,7 +10928,7 @@
   },
   "265435330": {
     "stato": null,
-    "esito_hash": "4ef918c08fcb395520138380b97476e6",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "G",
       "AUTOMEDICA|MI_001": "G",
@@ -11159,7 +11159,7 @@
   },
   "265435655": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8ad414497d54526b598c8148c9a38750",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_094.C": "V"
     }
@@ -11298,6 +11298,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_108.C": "G"
+    }
+  },
+  "267356862": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIASED_427.C": "G"
     }
   }
 }
