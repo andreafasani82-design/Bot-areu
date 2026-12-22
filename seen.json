@@ -11397,7 +11397,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VES_MI_071.C": "G"
+      "AMBULANZA|VES_MI_071.C": "V"
     }
   },
   "265435978": {
@@ -11419,6 +11419,14 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIASAL_035.C": "G"
+    }
+  },
+  "265435993": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_158.M3": "G",
+      "AUTOMEDICA|MI_008": "G"
     }
   }
 }
