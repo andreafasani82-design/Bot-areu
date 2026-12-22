@@ -11265,7 +11265,7 @@
   },
   "267356824": {
     "stato": null,
-    "esito_hash": "f5e4731b238c44e6d3ff2fe6ef1df803",
+    "esito_hash": "c69905a0cb7b81b5e7b13e66cb81afe0",
     "stato_mezzi": {
       "MSI|MI_007": "V",
       "AMBULANZA|AZZCUG_090.C": "G"
@@ -11323,7 +11323,7 @@
   },
   "265435855": {
     "stato": null,
-    "esito_hash": "76567fed308860ca92899b01a7f125d7",
+    "esito_hash": "efe9ede0ff4120cdc0552ade07fc9e8a",
     "stato_mezzi": {
       "AUTOMEDICA|MI_001": "V",
       "AMBULANZA|MDC_MI_J00": "G"
@@ -11423,7 +11423,7 @@
   },
   "265435993": {
     "stato": null,
-    "esito_hash": "90d2892aaff430c505e4651042c0725f",
+    "esito_hash": "9ac3767bed1692527e735c483ca7aa0d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_158.M3": "G",
       "AUTOMEDICA|MI_008": "V"
@@ -11503,7 +11503,7 @@
   },
   "265436088": {
     "stato": null,
-    "esito_hash": "46b07e7fb1a54104fe72cf03b337fbfe",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|CRI_MB_MOTO": "G",
       "AMBULANZA|MDC_MI_087.C": "G"
@@ -11518,7 +11518,7 @@
   },
   "267357035": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "a0a724ca44676f26300f762bc85d171e",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_045.C": "V",
       "AUTOMEDICA|MI_010": "R"
@@ -11723,7 +11723,7 @@
   },
   "267357178": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "85627e024145ef84b7a5809c6aa07d5c",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_431.C": "G"
     }
@@ -11829,7 +11829,7 @@
   },
   "265436321": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V"
     }
@@ -11862,7 +11862,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|INT_MI_105.C": "G"
+      "AMBULANZA|INT_MI_105.C": "V"
     }
   },
   "265436414": {
@@ -11887,7 +11887,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|PASCAD_030.C": "G"
+      "AMBULANZA|PASCAD_030.C": "V"
     }
   }
 }
