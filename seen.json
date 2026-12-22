@@ -10897,10 +10897,10 @@
   },
   "267356415": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "b145fa22443901f6163ee9ed8226efde",
     "stato_mezzi": {
-      "AMBULANZA|AZZBST_010.C": "R",
-      "AUTOMEDICA|MI_009": "R",
+      "AMBULANZA|AZZBST_010.C": "V",
+      "AUTOMEDICA|MI_009": "V",
       "AMBULANZA|PEMMIP_A00": "R"
     },
     "rosso_iniziale_notificato": true
