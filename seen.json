@@ -11172,5 +11172,26 @@
       "AMBULANZA|ATA_MI_392": "G",
       "AUTOMEDICA|MI_006": "G"
     }
+  },
+  "267356759": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_234.C": "V"
+    }
+  },
+  "267356762": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEMMIP_114.C": "G"
+    }
+  },
+  "265435674": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_124.C": "G"
+    }
   }
 }
