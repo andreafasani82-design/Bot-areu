@@ -11110,14 +11110,14 @@
   },
   "265435569": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9673feb50d6c9183609c82b7fd63c7f2",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_093.C": "V"
     }
   },
   "265435580": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9a0ea1ae2d0fecff2018deda818e7bef",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_111.C": "V"
     }
@@ -11152,7 +11152,7 @@
   },
   "265435632": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "4ae31733f0ba5ad44882a3bf3cec5523",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V"
     }
@@ -11206,10 +11206,10 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|AZZCUG_348": "R",
+      "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "G",
       "AUTOMEDICA|VA_005": "G",
-      "MSI|MI_009": "R"
+      "MSI|MI_009": "G"
     },
     "rosso_iniziale_notificato": true
   },
@@ -11255,5 +11255,21 @@
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_115.C": "G"
     }
+  },
+  "265435767": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_042.C": "G"
+    }
+  },
+  "267356824": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "MSI|MI_007": "R",
+      "AMBULANZA|AZZCUG_090.C": "R"
+    },
+    "rosso_iniziale_notificato": true
   }
 }
