@@ -10921,14 +10921,14 @@
   },
   "265435326": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "bfa0448ff96a3cf53cac143fa0f2253c",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_038.C": "V"
     }
   },
   "265435330": {
     "stato": null,
-    "esito_hash": "1219fae3f6781d5c144f35cea75cfb21",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "G",
       "AUTOMEDICA|MI_001": "G",
