@@ -12065,5 +12065,12 @@
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_156.P2": "V"
     }
+  },
+  "265436705": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIOPE_386.C": "G"
+    }
   }
 }
