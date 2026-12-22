@@ -11204,7 +11204,7 @@
   },
   "267356777": {
     "stato": null,
-    "esito_hash": "9b263064fa605c4712661931fe202500",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "V",
@@ -11236,7 +11236,7 @@
   },
   "265435727": {
     "stato": null,
-    "esito_hash": "1ced13e31ecf66c92115882b71518ea6",
+    "esito_hash": "b8d04376412314261d3c9c9bba6149af",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_091.C": "V",
       "AMBULANZA|SOSSES_029.C": "V"
@@ -11265,7 +11265,7 @@
   },
   "267356824": {
     "stato": null,
-    "esito_hash": "f5e4731b238c44e6d3ff2fe6ef1df803",
+    "esito_hash": "c69905a0cb7b81b5e7b13e66cb81afe0",
     "stato_mezzi": {
       "MSI|MI_007": "V",
       "AMBULANZA|AZZCUG_090.C": "G"
@@ -11649,7 +11649,7 @@
   },
   "267357142": {
     "stato": null,
-    "esito_hash": "f02435bb9171066b652ca15ce6f4d360",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MSI|VA_006": "V",
       "AMBULANZA|VOLARL_138.C": "R",
@@ -11803,7 +11803,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MISARE_079.C": "G"
+      "AMBULANZA|MISARE_079.C": "V"
     }
   },
   "265436387": {
