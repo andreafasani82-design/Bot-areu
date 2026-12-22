@@ -10897,7 +10897,7 @@
   },
   "267356415": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "V",
       "AUTOMEDICA|MI_009": "V",
@@ -11070,7 +11070,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOV_MI_018.C": "G"
+      "AMBULANZA|SOV_MI_018.C": "V"
     }
   }
 }
