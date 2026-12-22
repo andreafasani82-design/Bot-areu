@@ -10811,7 +10811,7 @@
   },
   "265435193": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a6de93f3acc2d3ea1a9b01d32bafb396",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_087.C": "V"
     }
@@ -10848,7 +10848,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATA_MI_392": "G"
+      "AMBULANZA|ATA_MI_392": "V"
     }
   },
   "265435237": {
