@@ -11192,7 +11192,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_124.C": "G",
-      "AMBULANZA|MISARE_079.C": "G"
+      "AMBULANZA|MISARE_079.C": "V"
     }
   },
   "267356770": {
@@ -11217,7 +11217,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|RCE_MI_126.C": "G"
+      "AMBULANZA|RCE_MI_126.C": "V"
     }
   },
   "265435717": {
@@ -11238,7 +11238,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_091.C": "G"
+      "AMBULANZA|MDC_MI_091.C": "G",
+      "AMBULANZA|SOSSES_029.C": "G"
     }
   },
   "265435745": {
