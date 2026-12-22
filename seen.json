@@ -10928,7 +10928,7 @@
   },
   "265435330": {
     "stato": null,
-    "esito_hash": "1219fae3f6781d5c144f35cea75cfb21",
+    "esito_hash": "4ef918c08fcb395520138380b97476e6",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "G",
       "AUTOMEDICA|MI_001": "G",
@@ -11204,7 +11204,7 @@
   },
   "267356777": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "7ddc671aa52a50072bd91d8efdcf17aa",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "V",
@@ -11265,7 +11265,7 @@
   },
   "267356824": {
     "stato": null,
-    "esito_hash": "f5e4731b238c44e6d3ff2fe6ef1df803",
+    "esito_hash": "c69905a0cb7b81b5e7b13e66cb81afe0",
     "stato_mezzi": {
       "MSI|MI_007": "V",
       "AMBULANZA|AZZCUG_090.C": "G"
@@ -11459,7 +11459,7 @@
   },
   "267357009": {
     "stato": null,
-    "esito_hash": "8a21118e2bfc118efeff83edd3cebe61",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "V",
       "AMBULANZA|CRILEG_C.BK": "V"
@@ -11649,7 +11649,7 @@
   },
   "267357142": {
     "stato": null,
-    "esito_hash": "f02435bb9171066b652ca15ce6f4d360",
+    "esito_hash": "b1c22228fb15de71cb97bfbab0de705c",
     "stato_mezzi": {
       "MSI|VA_006": "V",
       "AMBULANZA|VOLARL_138.C": "R",
@@ -11745,7 +11745,7 @@
   },
   "265436332": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1307dd615d7807af94956c290d768f29",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_025.C": "V"
     }
@@ -11886,7 +11886,7 @@
   },
   "267357259": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "25f0bf03dedcfdaa8c47517bd0a2614a",
     "stato_mezzi": {
       "AMBULANZA|PASCAD_030.C": "V"
     }
@@ -11919,7 +11919,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIPES_127.C": "G"
+      "AMBULANZA|CRIPES_127.C": "V"
     }
   },
   "265436470": {
