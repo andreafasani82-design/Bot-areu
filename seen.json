@@ -10850,5 +10850,12 @@
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G"
     }
+  },
+  "265435237": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_080.C": "V"
+    }
   }
 }
