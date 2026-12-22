@@ -10897,7 +10897,7 @@
   },
   "267356415": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "V",
       "AUTOMEDICA|MI_009": "V",
@@ -10928,7 +10928,7 @@
   },
   "265435330": {
     "stato": null,
-    "esito_hash": "1219fae3f6781d5c144f35cea75cfb21",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "G",
       "AUTOMEDICA|MI_001": "G",
@@ -11166,7 +11166,7 @@
   },
   "265435634": {
     "stato": null,
-    "esito_hash": "9494f5e0ddd7c098d36929250eff0c5a",
+    "esito_hash": "ced286d787d065214e180e628652220c",
     "stato_mezzi": {
       "AMBULANZA|BIASGI_135.11A2": "G",
       "AMBULANZA|ATA_MI_392": "G",
@@ -11204,7 +11204,7 @@
   },
   "267356777": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "7ddc671aa52a50072bd91d8efdcf17aa",
     "stato_mezzi": {
       "AMBULANZA|AZZCUG_348": "G",
       "AMBULANZA|BIAMAG_431.C": "V",
