@@ -10832,7 +10832,7 @@
   },
   "265435198": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "44811f920808afe14bbb50fec0aaf454",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "V"
     }
@@ -10897,12 +10897,19 @@
   },
   "267356415": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "V",
       "AUTOMEDICA|MI_009": "V",
       "AMBULANZA|PEMMIP_A00": "R"
     },
     "rosso_iniziale_notificato": true
+  },
+  "265435316": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MISSEG_231": "V"
+    }
   }
 }
