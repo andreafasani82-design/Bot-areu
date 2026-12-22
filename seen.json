@@ -10834,7 +10834,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ORO_MI_024.C": "G"
+      "AMBULANZA|ORO_MI_024.C": "V"
     }
   },
   "267356348": {
@@ -10842,6 +10842,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIBRU_451.C": "G"
+    }
+  },
+  "265435233": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATA_MI_392": "G"
     }
   }
 }
