@@ -11166,7 +11166,7 @@
   },
   "265435634": {
     "stato": null,
-    "esito_hash": "ced286d787d065214e180e628652220c",
+    "esito_hash": "02dcdfc2dad808264b3a011fed09b96a",
     "stato_mezzi": {
       "AMBULANZA|BIASGI_135.11A2": "G",
       "AMBULANZA|ATA_MI_392": "G",
@@ -11518,7 +11518,7 @@
   },
   "267357035": {
     "stato": null,
-    "esito_hash": "a0a724ca44676f26300f762bc85d171e",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_045.C": "V",
       "AUTOMEDICA|MI_010": "R"
@@ -11557,7 +11557,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AUTOMEDICA|MI_010": "G",
+      "AUTOMEDICA|MI_010": "V",
       "AMBULANZA|CRITRE_135.C": "G"
     }
   },
@@ -11586,7 +11586,7 @@
   },
   "265436206": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_035.C": "V"
     }
@@ -11595,14 +11595,42 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BIACRG_142.C": "G"
+      "AMBULANZA|BIACRG_142.C": "V"
     }
   },
   "265436208": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BIAPAU_045.C": "G"
+      "AMBULANZA|BIAPAU_045.C": "V"
+    }
+  },
+  "265436256": {
+    "stato": null,
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|CRIBRE_076.C": "G"
+    }
+  },
+  "265436252": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_235": "G"
+    }
+  },
+  "265436247": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SCABAR_J00": "G"
+    }
+  },
+  "265436119": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MIS_MI_035.C": "G"
     }
   }
 }
