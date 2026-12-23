@@ -12611,7 +12611,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "MSI|BG_010": "G",
+      "MSI|BG_010": "V",
       "AMBULANZA|BIAMLZ_160.C": "V",
       "AMBULANZA|BIARIV_J00": "G"
     }
@@ -12720,6 +12720,34 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "G"
+    }
+  },
+  "265437555": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_042.C": "G"
+    }
+  },
+  "265437553": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_045.C": "G"
+    }
+  },
+  "265437552": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIOROZ_051.C": "V"
+    }
+  },
+  "263345246": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSUBO_138.C": "G"
     }
   }
 }
