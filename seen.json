@@ -12923,7 +12923,7 @@
   },
   "265437693": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f3e385775549f75e9707906cb9175630",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_A.BK": "V"
     }
@@ -13178,7 +13178,7 @@
   },
   "265437906": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "442f3322c01cd71a4c6ca4693f9ee56c",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_097.C": "V"
     }
@@ -13216,6 +13216,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_093.C": "V"
+    }
+  },
+  "265437953": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|NHS_MI_019.C": "V"
+    }
+  },
+  "267358405": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISIZ_338": "G"
     }
   }
 }
