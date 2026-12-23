@@ -12390,7 +12390,7 @@
   },
   "267357795": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CROCAS_019.C": "G",
       "MSI|LO_002": "G"
@@ -12499,7 +12499,7 @@
   },
   "265437261": {
     "stato": null,
-    "esito_hash": "2b3c1ccb90f221fe4e7b9825a8d59c62",
+    "esito_hash": "d2a2c02b34f35281a4d368e0e3a79194",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_E.BK": "G",
       "AUTOMEDICA|MI_005": "V"
@@ -12514,7 +12514,7 @@
   },
   "267357889": {
     "stato": null,
-    "esito_hash": "95978deba8287e980891ffa8b1dd05ab",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|MISSEG_339": "G",
       "AUTOMEDICA|MI_010": "R"
@@ -12639,7 +12639,7 @@
   },
   "265437454": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "5d0b9edf17ee72bf2a428c613c6de762",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|BIC_MI_009.C": "V"
@@ -12745,7 +12745,7 @@
   },
   "263345246": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e28e78afeadb2b3c7814a76f382a154c",
     "stato_mezzi": {
       "AMBULANZA|SOSUBO_138.C": "V"
     }
@@ -12759,7 +12759,7 @@
   },
   "265437561": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a83e49133cc81b908158d77f14a30c9c",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "G"
     },
@@ -12882,7 +12882,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|PEMMIP_A00": "G"
+      "AMBULANZA|PEMMIP_A00": "V"
     }
   },
   "265437679": {
@@ -12911,6 +12911,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_069.C": "G"
+    }
+  },
+  "265437691": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_443.C": "G"
+    }
+  },
+  "265437693": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|APMPAD_A.BK": "G"
     }
   }
 }
