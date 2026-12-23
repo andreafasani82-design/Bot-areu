@@ -12731,7 +12731,7 @@
   },
   "265437553": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "73b27c97fd7995cca927d0c36c3997eb",
     "stato_mezzi": {
       "AMBULANZA|VERPIO_045.C": "G"
     }
@@ -12808,7 +12808,7 @@
       "ELICOTTERO|ELI_MI": "R",
       "AMBULANZA|AZZCUG_090.C": "R",
       "MSI|MI_009": "V",
-      "AMBULANZA|BIAMAG_137.C": "G",
+      "AMBULANZA|BIAMAG_137.C": "R",
       "AUTOMEDICA|MI_008": "R"
     },
     "rosso_iniziale_notificato": true
@@ -12860,7 +12860,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SSM_MI_099.C": "G"
+      "AMBULANZA|SSM_MI_099.C": "V"
     }
   },
   "265437649": {
