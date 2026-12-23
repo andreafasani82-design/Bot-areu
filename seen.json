@@ -12802,7 +12802,7 @@
   },
   "267358124": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "8360117f0799fbbc6d77d57b79430eb5",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_025.C": "G",
       "ELICOTTERO|ELI_MI": "R",
@@ -12811,7 +12811,8 @@
       "AMBULANZA|BIAMAG_137.C": "R",
       "AUTOMEDICA|MI_008": "R"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "267358159": {
     "stato": null,
@@ -12964,7 +12965,7 @@
   },
   "265437723": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "993224e39735bf8e4f5bcb5eea6bde29",
     "stato_mezzi": {
       "AMBULANZA|CRISES_497.C": "G"
     },
@@ -13007,7 +13008,7 @@
   },
   "265437758": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "fc804ba95adbbd1a43201b5216a3afb6",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_183.A2": "V"
     }
@@ -13028,7 +13029,7 @@
   },
   "265437773": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_257.C": "G"
     }
