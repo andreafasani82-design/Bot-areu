@@ -12339,7 +12339,7 @@
   },
   "267357746": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MSI|MI_009": "R",
       "AMBULANZA|AZZCUG_090.C": "G"
@@ -12430,6 +12430,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BLUGAR_412": "G"
+    }
+  },
+  "265437215": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ORO_MI_024.C": "G"
     }
   }
 }
