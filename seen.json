@@ -12405,7 +12405,7 @@
   },
   "265437166": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_008": "G",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -12502,7 +12502,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_E.BK": "G",
-      "AUTOMEDICA|MI_005": "G"
+      "AUTOMEDICA|MI_005": "V"
     }
   },
   "265437278": {
@@ -12514,7 +12514,7 @@
   },
   "267357889": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|MISSEG_339": "G",
       "AUTOMEDICA|MI_010": "R"
