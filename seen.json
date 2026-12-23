@@ -13376,5 +13376,12 @@
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_062.C": "V"
     }
+  },
+  "265438144": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_113.C": "G"
+    }
   }
 }
