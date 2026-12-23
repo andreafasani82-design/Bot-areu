@@ -12738,7 +12738,7 @@
   },
   "265437552": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "99a8bf6250cc921c56408ace0d9d90b1",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_051.C": "V"
     }
@@ -12853,7 +12853,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOSSES_029.C": "G"
+      "AMBULANZA|SOSSES_029.C": "V"
     }
   },
   "265437638": {
@@ -12875,6 +12875,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_052.C": "V"
+    }
+  },
+  "267358195": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEMMIP_A00": "G"
     }
   }
 }
