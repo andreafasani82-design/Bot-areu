@@ -12232,7 +12232,7 @@
   },
   "265436999": {
     "stato": null,
-    "esito_hash": "5263de950ae840146d1175447e9acbf5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "G",
       "AUTOMEDICA|MI_005": "R"
@@ -12332,7 +12332,7 @@
   },
   "265437098": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a5f06fe678ce8e5baa073e4e6ed194b4",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V"
     }
@@ -12362,7 +12362,7 @@
   },
   "267357730": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c3f47f86dbb3ff59ef3638282df81283",
     "stato_mezzi": {
       "AMBULANZA|BIACRG_142.C": "V"
     }
