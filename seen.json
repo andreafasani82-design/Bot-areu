@@ -13262,7 +13262,7 @@
   },
   "265437989": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c64dc753de183b7a27d9331f0b5d6447",
     "stato_mezzi": {
       "AMBULANZA|MISSEG_339": "G"
     }
@@ -13316,7 +13316,7 @@
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_005.C": "G",
       "AMBULANZA|MIS_MI_041.C": "G",
-      "AUTOMEDICA|MI_006": "G"
+      "AUTOMEDICA|MI_006": "V"
     }
   },
   "265438037": {
