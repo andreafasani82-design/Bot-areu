@@ -13294,5 +13294,12 @@
     "stato_mezzi": {
       "AMBULANZA|AVICOL_042.C": "V"
     }
+  },
+  "265438021": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_105.C": "G"
+    }
   }
 }
