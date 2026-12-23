@@ -12868,7 +12868,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
-      "AMBULANZA|ATZ_MI_J00": "G"
+      "AMBULANZA|ATZ_MI_J00": "V"
     }
   },
   "265437650": {
@@ -12889,7 +12889,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIBRE_076.C": "G"
+      "AMBULANZA|CRIBRE_076.C": "V"
     }
   },
   "265437673": {
