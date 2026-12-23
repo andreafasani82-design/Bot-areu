@@ -12802,7 +12802,7 @@
   },
   "267358124": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_025.C": "G",
       "ELICOTTERO|ELI_MI": "R",
@@ -12866,7 +12866,7 @@
   },
   "265437649": {
     "stato": null,
-    "esito_hash": "025f40d07b8cfcc4a4dcf89997e46650",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|ATZ_MI_J00": "V"
@@ -13036,7 +13036,7 @@
   },
   "265437786": {
     "stato": null,
-    "esito_hash": "9ce0b4f1c5ce8b6d342ec67f00ed3e69",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_008": "G",
       "AMBULANZA|VES_MI_069.C": "V",
@@ -13146,7 +13146,7 @@
   },
   "267358351": {
     "stato": null,
-    "esito_hash": "f814631af8e897e2b55e4ac2a618f097",
+    "esito_hash": "559459c45539271a24a6b97186dedd75",
     "stato_mezzi": {
       "AUTOMEDICA|MI_009": "V",
       "AMBULANZA|PEMMIP_115.C": "G",
