@@ -12390,7 +12390,7 @@
   },
   "267357795": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|CROCAS_019.C": "G",
       "MSI|LO_002": "G"
@@ -12499,7 +12499,7 @@
   },
   "265437261": {
     "stato": null,
-    "esito_hash": "d2a2c02b34f35281a4d368e0e3a79194",
+    "esito_hash": "2b3c1ccb90f221fe4e7b9825a8d59c62",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_E.BK": "G",
       "AUTOMEDICA|MI_005": "V"
@@ -12586,7 +12586,7 @@
   },
   "265437401": {
     "stato": null,
-    "esito_hash": "26eb1149a1e5a645c0a50f3a4fb473b2",
+    "esito_hash": "284fcd619c0004411afde178ee03f258",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "G",
       "AUTOMEDICA|MI_002": "V"
@@ -12802,7 +12802,7 @@
   },
   "267358124": {
     "stato": null,
-    "esito_hash": "c663d6f275eae031ab5e3f26906b388c",
+    "esito_hash": "8360117f0799fbbc6d77d57b79430eb5",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_025.C": "G",
       "ELICOTTERO|ELI_MI": "R",
@@ -13036,7 +13036,7 @@
   },
   "265437786": {
     "stato": null,
-    "esito_hash": "9ce0b4f1c5ce8b6d342ec67f00ed3e69",
+    "esito_hash": "bf0142d93c80ca7fe2119fcd98c680cf",
     "stato_mezzi": {
       "AUTOMEDICA|MI_008": "G",
       "AMBULANZA|VES_MI_069.C": "V",
@@ -13132,7 +13132,7 @@
   },
   "265437858": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "b0cc203d7bc99445c99556b5e1885a25",
     "stato_mezzi": {
       "AMBULANZA|FVSAGG_A00": "V"
     }
@@ -13192,7 +13192,7 @@
   },
   "265437925": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "877ef84cb855af0d9f54c2093429d788",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V"
     }
@@ -13258,6 +13258,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|NHS_MI_019.C": "V"
+    }
+  },
+  "265437989": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MISSEG_339": "G"
     }
   }
 }
