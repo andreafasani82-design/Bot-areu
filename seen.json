@@ -13060,7 +13060,7 @@
   },
   "267358293": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "d2d7af884850c7032531b0dddbf18698",
     "stato_mezzi": {
       "AMBULANZA|BIALEG_208.C": "V"
     }
@@ -13112,6 +13112,29 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_071.C": "G"
+    }
+  },
+  "265437855": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_032.C": "G"
+    }
+  },
+  "267358330": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AUTOMEDICA|VA_005": "G",
+      "AMBULANZA|SOSUBO_138.C": "G",
+      "AMBULANZA|BIAMAG_137.C": "G"
+    }
+  },
+  "265437858": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "G"
     }
   }
 }
