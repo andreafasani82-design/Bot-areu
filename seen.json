@@ -12390,7 +12390,7 @@
   },
   "267357795": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|CROCAS_019.C": "G",
       "MSI|LO_002": "G"
@@ -12484,7 +12484,7 @@
   },
   "267357884": {
     "stato": null,
-    "esito_hash": "008788aa852ebe074ba3619bf03014b5",
+    "esito_hash": "1290011e9ba0f0ac8045e3f6953d6c16",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_235": "G",
       "MSI|MI_007": "G"
@@ -12586,7 +12586,7 @@
   },
   "265437401": {
     "stato": null,
-    "esito_hash": "26eb1149a1e5a645c0a50f3a4fb473b2",
+    "esito_hash": "284fcd619c0004411afde178ee03f258",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "G",
       "AUTOMEDICA|MI_002": "V"
@@ -12802,7 +12802,7 @@
   },
   "267358124": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_025.C": "G",
       "ELICOTTERO|ELI_MI": "R",
@@ -12929,7 +12929,7 @@
   },
   "265437714": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "fc8e7a38465a2065bafc02caa6d59592",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "G"
     }
