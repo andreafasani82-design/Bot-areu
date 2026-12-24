@@ -13697,7 +13697,7 @@
   },
   "265438654": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -13712,7 +13712,7 @@
   },
   "267359092": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CRIBGH_307.C": "G"
     }
@@ -13786,6 +13786,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_111.C": "V"
+    }
+  },
+  "265438752": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_443.C": "G"
     }
   }
 }
