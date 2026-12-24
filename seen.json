@@ -13443,7 +13443,7 @@
   },
   "267358630": {
     "stato": null,
-    "esito_hash": "03e8c8a01e2742bbe2f3190264b18e6c",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "V",
       "AMBULANZA|BIAMEL_021.C": "V"
@@ -13616,7 +13616,7 @@
   },
   "265438553": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "0dccc8fed0526cfbe7b17909a6d4a1b7",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_J01": "V",
       "MSI|MI_007": "G"
@@ -13829,7 +13829,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATZ_MI_155.P3": "G"
+      "AMBULANZA|ATZ_MI_155.P3": "V"
     }
   },
   "265438793": {
@@ -13837,6 +13837,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VEB_MI_050.C": "G"
+    }
+  },
+  "267359208": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIAMLZ_162.C": "G"
     }
   }
 }
