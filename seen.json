@@ -13443,7 +13443,7 @@
   },
   "267358630": {
     "stato": null,
-    "esito_hash": "03e8c8a01e2742bbe2f3190264b18e6c",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "V",
       "AMBULANZA|BIAMEL_021.C": "V"
@@ -13631,7 +13631,7 @@
   },
   "267358950": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "MSI|LO_002": "R",
       "AMBULANZA|BIAMEL_021.C": "R"
@@ -13804,7 +13804,7 @@
   },
   "267359188": {
     "stato": null,
-    "esito_hash": "9987e5495b8cacc0afc495ae1c8bf4cf",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_010": "R",
       "AMBULANZA|AVICOL_038.C": "G"
@@ -14053,7 +14053,7 @@
   },
   "267359340": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "a3f939295ffab441f14a99d7fd534d52",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "G",
       "AMBULANZA|CRILEG_237.C": "G"
@@ -14096,7 +14096,7 @@
   },
   "265438992": {
     "stato": null,
-    "esito_hash": "85174178531c5ff5cc6e6022b4247c90",
+    "esito_hash": "bbc194117963c9cfcd68e4b0cb7d23d1",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_047.C": "V",
       "AMBULANZA|BIABIN_196.C": "V"
@@ -14167,7 +14167,7 @@
   },
   "267359456": {
     "stato": null,
-    "esito_hash": "b107324d4de2ad408269b63f23adc2b1",
+    "esito_hash": "3962d50e90463f81f1b01a40d8d33f44",
     "stato_mezzi": {
       "AMBULANZA|BIALEG_208.C": "R",
       "AMBULANZA|CRIBUS_043.C": "V",
@@ -14263,7 +14263,7 @@
   },
   "265439194": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AUTOMEDICA|MI_002": "G",
       "AMBULANZA|MDC_MI_025.C": "V",
@@ -14338,6 +14338,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_156.P2": "V"
+    }
+  },
+  "267359655": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIACRG_142.C": "G"
     }
   }
 }
