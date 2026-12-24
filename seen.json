@@ -13571,5 +13571,12 @@
     "stato_mezzi": {
       "AMBULANZA|BIARIV_111.C": "G"
     }
+  },
+  "265438478": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_052.C": "G"
+    }
   }
 }
