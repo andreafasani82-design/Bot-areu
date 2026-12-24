@@ -13631,7 +13631,7 @@
   },
   "267358950": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "MSI|LO_002": "R",
       "AMBULANZA|BIAMEL_021.C": "R"
@@ -13697,7 +13697,7 @@
   },
   "265438654": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -13705,7 +13705,7 @@
   },
   "265438672": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1a871617c581fe23a4aabf77e7e4a606",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "V"
     }
