@@ -14061,7 +14061,7 @@
   },
   "265438965": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a6922d1b18bff9798767212d39f48d3f",
     "stato_mezzi": {
       "AMBULANZA|MISARE_062.C": "V"
     }
@@ -14162,7 +14162,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|AVICOL_042.C": "G"
+      "AMBULANZA|AVICOL_042.C": "V"
     }
   }
 }
