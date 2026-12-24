@@ -14011,7 +14011,7 @@
   },
   "265438935": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "08abbe6ba364bcb2b17844896a7aab6d",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "V"
     }
@@ -14039,7 +14039,7 @@
   },
   "267359331": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8fef259b23a68e7d00b39d552eaaaf27",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "V"
     }
@@ -14098,7 +14098,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VIOROZ_047.C": "V"
+      "AMBULANZA|VIOROZ_047.C": "V",
+      "AMBULANZA|BIABIN_196.C": "G"
     }
   },
   "265438993": {
