@@ -13609,14 +13609,14 @@
   },
   "267358937": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "08cd6e55c98fc3863923ed174649944c",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_A00": "V"
     }
   },
   "265438553": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_J01": "V",
       "MSI|MI_007": "G"
@@ -13647,7 +13647,7 @@
   },
   "265438568": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "006a91fa9f9e342187f05a99e3a3f2c6",
     "stato_mezzi": {
       "AMBULANZA|VEB_MI_048.C": "G"
     }
@@ -13671,6 +13671,14 @@
     "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|ARSPER_022.A": "G"
+    }
+  },
+  "265438630": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIANM_159.C": "G",
+      "AMBULANZA|CRICUS_155.C": "G"
     }
   }
 }
