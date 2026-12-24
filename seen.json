@@ -14300,7 +14300,7 @@
   },
   "265439224": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "222d62df92cf721f7e117b31a01aa9ef",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_095.C": "V"
     }
@@ -14345,6 +14345,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIACRG_142.C": "G"
+    }
+  },
+  "267359664": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIAMLZ_160.C": "G"
     }
   }
 }
