@@ -13423,7 +13423,15 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|FVSAGG_A00": "V"
+      "AMBULANZA|FVSAGG_A00": "V",
+      "AMBULANZA|CRISET_375": "V"
+    }
+  },
+  "265438225": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MIS_MI_041.C": "G"
     }
   }
 }
