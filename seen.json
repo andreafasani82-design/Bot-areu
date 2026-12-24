@@ -13775,7 +13775,7 @@
   },
   "267359146": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "5488bd47ea083b9d25c89342d94819c8",
     "stato_mezzi": {
       "AMBULANZA|VERPIO_045.C": "G",
       "AUTOMEDICA|MI_010": "G"
@@ -13783,7 +13783,7 @@
   },
   "265438744": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a8bfba2e7f8cfc2139c7fa7f0edc7bbb",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_111.C": "V"
     }
@@ -13915,6 +13915,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_013.C": "G"
+    }
+  },
+  "267359253": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIACER_114.C": "G"
     }
   }
 }
