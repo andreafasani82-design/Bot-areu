@@ -13443,7 +13443,7 @@
   },
   "267358630": {
     "stato": null,
-    "esito_hash": "03e8c8a01e2742bbe2f3190264b18e6c",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "V",
       "AMBULANZA|BIAMEL_021.C": "V"
@@ -13539,7 +13539,7 @@
   },
   "265438356": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "ea77674f5f6b1283de045a27dc52e600",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "V"
     }
