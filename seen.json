@@ -13443,7 +13443,7 @@
   },
   "267358630": {
     "stato": null,
-    "esito_hash": "03e8c8a01e2742bbe2f3190264b18e6c",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "V",
       "AMBULANZA|BIAMEL_021.C": "V"
@@ -13631,7 +13631,7 @@
   },
   "267358950": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "MSI|LO_002": "R",
       "AMBULANZA|BIAMEL_021.C": "R"
@@ -13675,7 +13675,7 @@
   },
   "265438630": {
     "stato": null,
-    "esito_hash": "f915311523b55f8cdf8b4f29d23bcf26",
+    "esito_hash": "d1a444c5aadf8c31251aa626809882d9",
     "stato_mezzi": {
       "AMBULANZA|CRIANM_159.C": "G",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -13697,7 +13697,7 @@
   },
   "265438654": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "539f3c3e6ca25cbbfd22a0672bc6f9ca",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -13804,7 +13804,7 @@
   },
   "267359188": {
     "stato": null,
-    "esito_hash": "9987e5495b8cacc0afc495ae1c8bf4cf",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_010": "R",
       "AMBULANZA|AVICOL_038.C": "G"
@@ -14053,7 +14053,7 @@
   },
   "267359340": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "a3f939295ffab441f14a99d7fd534d52",
     "stato_mezzi": {
       "AUTOMEDICA|VA_005": "G",
       "AMBULANZA|CRILEG_237.C": "G"
@@ -14167,7 +14167,7 @@
   },
   "267359456": {
     "stato": null,
-    "esito_hash": "b107324d4de2ad408269b63f23adc2b1",
+    "esito_hash": "3962d50e90463f81f1b01a40d8d33f44",
     "stato_mezzi": {
       "AMBULANZA|BIALEG_208.C": "R",
       "AMBULANZA|CRIBUS_043.C": "V",
@@ -14324,6 +14324,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIAMLZ_160.C": "G"
+    }
+  },
+  "267359542": {
+    "stato": null,
+    "esito_hash": "cbf48b47953a9fb2f46c8c85ee27db09",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCUG_090.C": "V"
     }
   }
 }
