@@ -13919,14 +13919,14 @@
   },
   "267359253": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "25fe939f664003153536d8274f8113fb",
     "stato_mezzi": {
       "AMBULANZA|BIACER_114.C": "G"
     }
   },
   "265438870": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cb017e7d238fa295d8b3fdd789542af6",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_037.C": "V"
     }
@@ -14006,7 +14006,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BLUGAR_412": "G"
+      "AMBULANZA|BLUGAR_412": "V"
     }
   },
   "265438935": {
