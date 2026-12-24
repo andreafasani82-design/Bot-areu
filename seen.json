@@ -13775,7 +13775,7 @@
   },
   "267359146": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "5488bd47ea083b9d25c89342d94819c8",
     "stato_mezzi": {
       "AMBULANZA|VERPIO_045.C": "G",
       "AUTOMEDICA|MI_010": "G"
@@ -13827,7 +13827,7 @@
   },
   "265438791": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "db3e999abd42ac0f51bff4d5821ecd62",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_155.P3": "V"
     }
