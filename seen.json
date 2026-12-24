@@ -13509,7 +13509,7 @@
   },
   "267358676": {
     "stato": null,
-    "esito_hash": "e74805a9799fef836d4db6c534c3dfd0",
+    "esito_hash": "1747e5b9cdd1e589469b81f2e04ca4b4",
     "stato_mezzi": {
       "AMBULANZA|CRILEG_232.C": "G",
       "AUTOMEDICA|VA_005": "V"
@@ -13584,6 +13584,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SOSUBO_138.C": "G"
+    }
+  },
+  "265438500": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIOPE_386.C": "G"
     }
   }
 }
