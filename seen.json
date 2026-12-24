@@ -13393,7 +13393,7 @@
   },
   "265438161": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3abd3d8cd075b400f4ad8f904cbc591a",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "V"
     }
@@ -13417,6 +13417,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "G"
+    }
+  },
+  "265438219": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "V"
     }
   }
 }
