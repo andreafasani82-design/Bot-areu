@@ -14224,5 +14224,12 @@
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_J00": "V"
     }
+  },
+  "265439140": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MISSEG_231": "V"
+    }
   }
 }
