@@ -13517,16 +13517,16 @@
   },
   "265438308": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "63f3cb9f7d9fa1f4b6dc5c7fd83b6531",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_099.C": "V"
     }
   },
   "265438310": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_189.A4": "V"
+      "AMBULANZA|MDC_MI_189.A4": "G"
     }
   }
 }
