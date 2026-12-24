@@ -13443,7 +13443,7 @@
   },
   "267358630": {
     "stato": null,
-    "esito_hash": "03e8c8a01e2742bbe2f3190264b18e6c",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "V",
       "AMBULANZA|BIAMEL_021.C": "V"
@@ -13480,7 +13480,7 @@
   },
   "267358648": {
     "stato": null,
-    "esito_hash": "5534fdf5a0ca4adc6beb4bf1c908d133",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AUTOMEDICA|MI_009": "V",
       "AMBULANZA|VOLARL_138.C": "V"
@@ -13509,7 +13509,7 @@
   },
   "267358676": {
     "stato": null,
-    "esito_hash": "e74805a9799fef836d4db6c534c3dfd0",
+    "esito_hash": "1747e5b9cdd1e589469b81f2e04ca4b4",
     "stato_mezzi": {
       "AMBULANZA|CRILEG_232.C": "G",
       "AUTOMEDICA|VA_005": "V"
@@ -14252,6 +14252,29 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_J00": "V"
+    }
+  },
+  "265439192": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ONEBOL_A.BK": "V"
+    }
+  },
+  "265439194": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AUTOMEDICA|MI_002": "G",
+      "AMBULANZA|MDC_MI_025.C": "G",
+      "AMBULANZA|SOCRHO_065.C": "G"
+    }
+  },
+  "267359568": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VOLARL_138.C": "G"
     }
   }
 }
