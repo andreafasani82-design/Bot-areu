@@ -13480,7 +13480,7 @@
   },
   "267358648": {
     "stato": null,
-    "esito_hash": "5534fdf5a0ca4adc6beb4bf1c908d133",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AUTOMEDICA|MI_009": "V",
       "AMBULANZA|VOLARL_138.C": "V"
@@ -13616,7 +13616,7 @@
   },
   "265438553": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "0dccc8fed0526cfbe7b17909a6d4a1b7",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_J01": "V",
       "MSI|MI_007": "G"
