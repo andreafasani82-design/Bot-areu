@@ -14942,7 +14942,7 @@
   },
   "267360715": {
     "stato": null,
-    "esito_hash": "",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIAMLZ_160.C": "G"
     }
@@ -15063,7 +15063,7 @@
   },
   "265440485": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "G",
       "AMBULANZA|CRISET_375": "G"
@@ -15089,7 +15089,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|NHS_MI_019.C": "G"
+      "AMBULANZA|NHS_MI_019.C": "V"
     }
   }
 }
