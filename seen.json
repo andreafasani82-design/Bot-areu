@@ -14689,7 +14689,7 @@
   },
   "265439869": {
     "stato": null,
-    "esito_hash": "87332cf6f9facb4a439be04036ea67ee",
+    "esito_hash": "7f50159dac30fef81c58640f4c6e015d",
     "stato_mezzi": {
       "AMBULANZA|VIO_MI_038.C": "V",
       "AMBULANZA|VIO_MI_036.C": "V"
@@ -14711,7 +14711,7 @@
   },
   "265439912": {
     "stato": null,
-    "esito_hash": "c839b544377516fb62f42a4838790637",
+    "esito_hash": "0b2c7b3bbfaba0dcae7a91fa9d57572c",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "V",
       "AMBULANZA|SSM_MI_104.C": "G",
@@ -14942,7 +14942,7 @@
   },
   "267360715": {
     "stato": null,
-    "esito_hash": "",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIAMLZ_160.C": "G"
     }
