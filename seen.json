@@ -14476,7 +14476,7 @@
   },
   "267359790": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "G"
     }
@@ -14500,6 +14500,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|FVSAGG_A00": "V"
+    }
+  },
+  "265439427": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPAD_395.C": "G"
     }
   }
 }
