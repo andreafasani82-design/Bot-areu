@@ -14561,9 +14561,16 @@
   },
   "265439539": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c427888b0ee6ca2bdc037ac11382dbbf",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_189.A4": "V"
+    }
+  },
+  "267359925": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZABB_295.C": "G"
     }
   }
 }
