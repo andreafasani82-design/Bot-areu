@@ -14787,15 +14787,15 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SLCZSG_J00": "G"
+      "AMBULANZA|SLCZSG_J00": "V"
     }
   },
   "265440018": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SSM_MI_100.C": "R",
-      "AUTOMEDICA|MI_005": "R"
+      "AMBULANZA|SSM_MI_100.C": "G",
+      "AUTOMEDICA|MI_005": "G"
     },
     "rosso_iniziale_notificato": true
   },
