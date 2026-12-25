@@ -14704,7 +14704,7 @@
   },
   "265439897": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "470d506ba896acc27eac26f5cb70f362",
     "stato_mezzi": {
       "AMBULANZA|MISARE_064.C": "V"
     }
@@ -14752,6 +14752,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_185.A3": "V"
+    }
+  },
+  "265439928": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ORO_MI_024.C": "V"
     }
   }
 }
