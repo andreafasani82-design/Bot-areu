@@ -15001,7 +15001,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIACER_114.C": "G",
-      "AUTOMEDICA|MI_010": "G"
+      "AUTOMEDICA|MI_010": "V"
     }
   },
   "267360819": {
@@ -15009,6 +15009,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PASCAD_030.C": "G"
+    }
+  },
+  "265440366": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "G"
     }
   }
 }
