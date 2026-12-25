@@ -14572,5 +14572,12 @@
     "stato_mezzi": {
       "AMBULANZA|AZZABB_295.C": "G"
     }
+  },
+  "265439578": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_106.C": "G"
+    }
   }
 }
