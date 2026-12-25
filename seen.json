@@ -14593,5 +14593,12 @@
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_A00": "G"
     }
+  },
+  "265439731": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "G"
+    }
   }
 }
