@@ -14603,7 +14603,7 @@
   },
   "265439741": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cf2077b9e836422c6cad89140271cefc",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "V"
     }
@@ -14656,6 +14656,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_157.M2": "V"
+    }
+  },
+  "265439818": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "G"
     }
   }
 }
