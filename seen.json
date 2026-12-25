@@ -15006,7 +15006,7 @@
   },
   "267360819": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|PASCAD_030.C": "G"
     }
@@ -15024,6 +15024,13 @@
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "G",
       "AMBULANZA|MDC_MI_189.A4": "G"
+    }
+  },
+  "265440389": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSM_MI_095.C": "G"
     }
   }
 }
