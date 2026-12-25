@@ -14624,7 +14624,7 @@
   },
   "265439758": {
     "stato": null,
-    "esito_hash": "bfd4e6d6d391e103d4230ff27ffc63b8",
+    "esito_hash": "cdb0d3d0e06c5f1ed83ef340071fc1a7",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "G",
       "AMBULANZA|VEC_MI_097.C": "G"
@@ -14727,7 +14727,7 @@
   },
   "265439916": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "597b8a442aadbe59f658fe1bbf73f809",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_109.C": "G"
     }
@@ -14757,7 +14757,7 @@
   },
   "265439928": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "V"
     }
