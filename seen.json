@@ -14455,7 +14455,7 @@
   },
   "265439408": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8050625e09eb95d4b30127bd1d1b6f85",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_047.C": "V"
     }
@@ -14486,6 +14486,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "G"
+    }
+  },
+  "267359795": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_045.C": "V"
+    }
+  },
+  "265439403": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "V"
     }
   }
 }
