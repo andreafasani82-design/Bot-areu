@@ -14689,7 +14689,7 @@
   },
   "265439869": {
     "stato": null,
-    "esito_hash": "87332cf6f9facb4a439be04036ea67ee",
+    "esito_hash": "7f50159dac30fef81c58640f4c6e015d",
     "stato_mezzi": {
       "AMBULANZA|VIO_MI_038.C": "V",
       "AMBULANZA|VIO_MI_036.C": "V"
@@ -14822,7 +14822,7 @@
   },
   "265440086": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_052.C": "R"
     },
