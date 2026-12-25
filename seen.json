@@ -14399,7 +14399,7 @@
   },
   "265439362": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "49e7360649e267ad556dc211087bc533",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_395.C": "V"
     }
@@ -14462,7 +14462,7 @@
   },
   "267359789": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIABIN_196.C": "G"
     }
@@ -14479,6 +14479,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AZZBST_010.C": "G"
+    }
+  },
+  "265439417": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_113.C": "G"
     }
   }
 }
