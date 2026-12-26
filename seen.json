@@ -15159,7 +15159,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRICUS_155.C": "G"
+      "AMBULANZA|CRICUS_155.C": "V"
     }
   },
   "267361170": {
@@ -15167,6 +15167,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIABIN_196.C": "V"
+    }
+  },
+  "265440672": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRI_MB_284.C": "G"
     }
   }
 }
