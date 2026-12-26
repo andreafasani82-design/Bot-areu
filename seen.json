@@ -15185,7 +15185,7 @@
   },
   "265440705": {
     "stato": null,
-    "esito_hash": "49adb7d29d3846ceedbca8c8a188b6fc",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "G",
       "AMBULANZA|VIO_MI_036.C": "V",
@@ -15222,7 +15222,7 @@
   },
   "265440770": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f06321c01ee1c0aff3a1f5adfedaecec",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_065.C": "G"
     }
