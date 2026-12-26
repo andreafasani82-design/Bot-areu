@@ -15154,5 +15154,12 @@
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_095.C": "V"
     }
+  },
+  "265440666": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRICUS_155.C": "G"
+    }
   }
 }
