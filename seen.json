@@ -15440,7 +15440,7 @@
   },
   "265441296": {
     "stato": null,
-    "esito_hash": "6dff23e14905b3fcc816e95138007ebb",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|RCE_MI_126.C": "V"
@@ -15618,7 +15618,7 @@
   },
   "265441497": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "aa80dd379ea7492a353b4d03cc74cd12",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_072.C": "V"
     }
