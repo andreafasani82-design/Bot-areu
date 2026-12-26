@@ -15359,5 +15359,12 @@
     "stato_mezzi": {
       "AMBULANZA|INT_MI_109.C": "V"
     }
+  },
+  "267361639": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRI_LO_E.BK": "G"
+    }
   }
 }
