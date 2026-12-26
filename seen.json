@@ -15101,7 +15101,7 @@
   },
   "265440565": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "ecc73b817bdf3ec832a0461e14b07ffb",
     "stato_mezzi": {
       "AMBULANZA|CRICUS_155.C": "V"
     }
@@ -15111,6 +15111,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "G"
+    }
+  },
+  "265440596": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISET_375": "G"
+    }
+  },
+  "265440595": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ORO_MI_038.C": "G"
     }
   }
 }
