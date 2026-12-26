@@ -15419,7 +15419,7 @@
   },
   "265441268": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f9727c1205b81ec9fabe4c0fc69d5538",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V"
     }
@@ -15451,6 +15451,13 @@
     "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_094.C": "G"
+    }
+  },
+  "265441318": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_005.C": "V"
     }
   }
 }
