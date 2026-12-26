@@ -15660,7 +15660,7 @@
   },
   "265441604": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1becac7539eebcbd6a9e34b0eea5b42f",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_097.C": "V",
       "AMBULANZA|NHS_MI_019.C": "V"
@@ -15689,7 +15689,7 @@
   },
   "265441648": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "599860fa3180adb48f74b4d58e44a819",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "V"
     }
