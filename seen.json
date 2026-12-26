@@ -15629,5 +15629,12 @@
     "stato_mezzi": {
       "AMBULANZA|BIAMEL_021.C": "G"
     }
+  },
+  "265441517": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|EMS_MI_006.C": "G"
+    }
   }
 }
