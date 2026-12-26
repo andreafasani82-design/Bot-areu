@@ -15440,7 +15440,7 @@
   },
   "265441296": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "6dff23e14905b3fcc816e95138007ebb",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|RCE_MI_126.C": "V"
@@ -15518,7 +15518,7 @@
   },
   "267361953": {
     "stato": null,
-    "esito_hash": "56ff1418a0432d9af6680e51a4e42ee4",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AUTOMEDICA|LO_001": "G",
       "AMBULANZA|BIASGI_135.11A2": "G"
@@ -15620,12 +15620,12 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SSL_MI_072.C": "G"
+      "AMBULANZA|SSL_MI_072.C": "V"
     }
   },
   "267362028": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIAMEL_021.C": "G"
     }
