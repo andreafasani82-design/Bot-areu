@@ -15444,5 +15444,12 @@
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V"
     }
+  },
+  "265441301": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|CRIBUC_094.C": "G"
+    }
   }
 }
