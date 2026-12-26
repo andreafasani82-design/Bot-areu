@@ -15240,5 +15240,12 @@
     "stato_mezzi": {
       "AMBULANZA|MISARE_064.C": "G"
     }
+  },
+  "265440853": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "G"
+    }
   }
 }
