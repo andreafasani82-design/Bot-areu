@@ -15636,5 +15636,12 @@
     "stato_mezzi": {
       "AMBULANZA|EMS_MI_006.C": "V"
     }
+  },
+  "265441545": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_043.C": "G"
+    }
   }
 }
