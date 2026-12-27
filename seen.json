@@ -15845,7 +15845,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOSSES_028.C": "G"
+      "AMBULANZA|SOSSES_028.C": "V"
+    }
+  },
+  "265441833": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_113.C": "G"
     }
   }
 }
