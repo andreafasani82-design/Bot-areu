@@ -16034,7 +16034,7 @@
   },
   "265442280": {
     "stato": null,
-    "esito_hash": "85f4ec4f8125e67371815801a6914e99",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|SCABAR_033.C": "V"
@@ -16063,7 +16063,7 @@
   },
   "265442312": {
     "stato": null,
-    "esito_hash": "44506306f3af6b4289d4b1f11f90422d",
+    "esito_hash": "d2ee004576583c1ecf2374689e875ffc",
     "stato_mezzi": {
       "AUTOMEDICA|MI_013": "V",
       "AMBULANZA|CRIPES_127.C": "G"
@@ -16107,7 +16107,7 @@
   },
   "265442384": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "2dda5819b929cd987927fe3262ff2f09",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|APMPAD_A.BK": "V"
@@ -16122,7 +16122,7 @@
   },
   "265442177": {
     "stato": null,
-    "esito_hash": "28c57b63fbbf25eec9e8d6564b3c5c4f",
+    "esito_hash": "584991b1f65afbe40881a2068e1fea1b",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_070.C": "R",
       "AUTOMEDICA|MI_006": "V"
@@ -16156,7 +16156,7 @@
   },
   "265442442": {
     "stato": null,
-    "esito_hash": "066178320bded25d9e7353da7a28e781",
+    "esito_hash": "7294db0cae978b1cae7408d9934c52e3",
     "stato_mezzi": {
       "AMBULANZA|CRI_MB_284.C": "R",
       "AUTOMEDICA|MB_011": "V"
@@ -16294,7 +16294,7 @@
   },
   "265442654": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "b1d869ab39fadb5fe617898ea0b361ff",
     "stato_mezzi": {
       "AMBULANZA|VIO_MI_038.C": "V"
     }
@@ -16339,6 +16339,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "V"
+    }
+  },
+  "267363175": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOPRHO_062.C": "G"
+    }
+  },
+  "265442723": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|NHS_MI_019.C": "V"
     }
   }
 }
