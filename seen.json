@@ -16049,7 +16049,7 @@
   },
   "265442296": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|AMSASS_310": "G"
     }
@@ -16082,6 +16082,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_070.C": "V"
+    }
+  },
+  "265442343": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_443.C": "G"
     }
   }
 }
