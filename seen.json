@@ -16150,7 +16150,8 @@
       "AUTOMEDICA|MI_013": "V",
       "AMBULANZA|CRIPES_127.C": "R"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "265442442": {
     "stato": null,
