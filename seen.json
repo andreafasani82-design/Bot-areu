@@ -16156,7 +16156,7 @@
   },
   "265442442": {
     "stato": null,
-    "esito_hash": "7294db0cae978b1cae7408d9934c52e3",
+    "esito_hash": "066178320bded25d9e7353da7a28e781",
     "stato_mezzi": {
       "AMBULANZA|CRI_MB_284.C": "R",
       "AUTOMEDICA|MB_011": "V"
@@ -16245,7 +16245,7 @@
   },
   "265442603": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_109.C": "V"
     }
