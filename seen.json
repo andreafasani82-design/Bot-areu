@@ -15822,7 +15822,7 @@
   },
   "267362332": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIAMAG_137.C": "G",
       "AUTOMEDICA|MI_009": "G"
@@ -16072,7 +16072,7 @@
   },
   "265442330": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "d0e1a28c6330a50e88997cda52c7377d",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_126.C": "V"
     }
