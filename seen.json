@@ -16175,5 +16175,12 @@
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|VIOROZ_051.C": "G"
     }
+  },
+  "265442509": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MIS_MI_041.C": "V"
+    }
   }
 }
