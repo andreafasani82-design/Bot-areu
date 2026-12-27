@@ -16469,5 +16469,12 @@
     "stato_mezzi": {
       "AMBULANZA|MISARE_372": "V"
     }
+  },
+  "265442930": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_113.C": "G"
+    }
   }
 }
