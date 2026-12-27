@@ -16122,12 +16122,13 @@
   },
   "265442177": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "28c57b63fbbf25eec9e8d6564b3c5c4f",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_070.C": "R",
       "AUTOMEDICA|MI_006": "V"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "267362841": {
     "stato": null,
@@ -16155,7 +16156,7 @@
   },
   "265442442": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7294db0cae978b1cae7408d9934c52e3",
     "stato_mezzi": {
       "AMBULANZA|CRI_MB_284.C": "R",
       "AUTOMEDICA|MB_011": "V"
@@ -16171,7 +16172,7 @@
   },
   "265442493": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|VIOROZ_051.C": "V"
