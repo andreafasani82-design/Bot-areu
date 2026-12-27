@@ -16107,7 +16107,7 @@
   },
   "265442384": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "2dda5819b929cd987927fe3262ff2f09",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|APMPAD_A.BK": "V"
@@ -16173,7 +16173,7 @@
   },
   "265442493": {
     "stato": null,
-    "esito_hash": "9f1cbab14c0cca606cdda97bb15e6660",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|VIOROZ_051.C": "V"
@@ -16232,7 +16232,15 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOCRHO_065.C": "G"
+      "AMBULANZA|SOCRHO_065.C": "V"
+    }
+  },
+  "267363043": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCUG_348": "G",
+      "AMBULANZA|AZZCUG_090.C": "G"
     }
   }
 }
