@@ -15877,5 +15877,12 @@
     "stato_mezzi": {
       "AMBULANZA|CRIBGH_300.C": "G"
     }
+  },
+  "265441863": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_007.C": "G"
+    }
   }
 }
