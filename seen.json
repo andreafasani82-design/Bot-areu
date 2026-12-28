@@ -17288,5 +17288,33 @@
     "stato_mezzi": {
       "AMBULANZA|SOSNVT_053.C": "V"
     }
+  },
+  "265444195": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_156.P2": "G"
+    }
+  },
+  "265444193": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_042.C": "G"
+    }
+  },
+  "267364499": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PASCAD_030.C": "G"
+    }
+  },
+  "265444192": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SLCZSG_J00": "V"
+    }
   }
 }
