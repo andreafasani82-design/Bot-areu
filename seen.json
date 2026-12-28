@@ -16875,7 +16875,22 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "MOTOSOCCORSO|INT_MI_MT1": "V"
+      "MOTOSOCCORSO|INT_MI_MT1": "V",
+      "AMBULANZA|ATZ_MI_155.P3": "V"
+    }
+  },
+  "263350850": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIMIS_313.C": "G"
+    }
+  },
+  "265443677": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_097.C": "G"
     }
   }
 }
