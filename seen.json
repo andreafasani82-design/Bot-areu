@@ -17078,14 +17078,22 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIBUC_094.C": "G"
+      "AMBULANZA|CRIBUC_094.C": "V"
     }
   },
   "265443947": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "MOTOSOCCORSO|INT_MI_MT1": "G"
+      "MOTOSOCCORSO|INT_MI_MT1": "G",
+      "AMBULANZA|BLUGAR_412": "V"
+    }
+  },
+  "267364287": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIALEG_208.C": "G"
     }
   }
 }
