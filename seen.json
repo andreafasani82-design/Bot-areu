@@ -16641,9 +16641,9 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VEC_MI_096.C": "G",
-      "AMBULANZA|CRIBUC_094.C": "V",
-      "AUTOMEDICA|MI_013": "V"
+      "AMBULANZA|VEC_MI_096.C": "V",
+      "AMBULANZA|CRIBUC_094.C": "G",
+      "AUTOMEDICA|MI_013": "G"
     }
   },
   "265443259": {
