@@ -16690,7 +16690,7 @@
   },
   "263350474": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "8442a0e3279850b6e3b08b6cbe8390c7",
     "stato_mezzi": {
       "AMBULANZA|AZZCAR_134.C": "V",
       "MSI|MIL_012": "G"
@@ -16803,7 +16803,7 @@
   },
   "265443539": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "68fad9fc701898b00d41369735ccaefe",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_027.C": "G"
     }
@@ -16861,7 +16861,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIBUC_093.C": "G"
+      "AMBULANZA|CRIBUC_093.C": "V"
     }
   }
 }
