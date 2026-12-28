@@ -16615,7 +16615,7 @@
   },
   "265443208": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "027a634bc078083a4dc985fb9bbe5c7d",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|CRISDO_445.C": "G",
@@ -16690,7 +16690,7 @@
   },
   "263350474": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "8442a0e3279850b6e3b08b6cbe8390c7",
     "stato_mezzi": {
       "AMBULANZA|AZZCAR_134.C": "V",
       "MSI|MIL_012": "G"
@@ -16712,7 +16712,7 @@
   },
   "267363785": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cd35785a1e56046ed012653654812076",
     "stato_mezzi": {
       "AMBULANZA|CRIBUS_043.C": "G"
     }
@@ -16750,6 +16750,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_008.C": "V"
+    }
+  },
+  "265443444": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_124.C": "G"
     }
   }
 }
