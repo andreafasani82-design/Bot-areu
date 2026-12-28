@@ -16873,7 +16873,7 @@
   },
   "265443662": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "6758c7a48c3de13baf50b44727e98a1d",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -16916,7 +16916,7 @@
   },
   "265443722": {
     "stato": null,
-    "esito_hash": "abb56a324104c3f3d58cb40fc3642018",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_051.C": "G",
       "AMBULANZA|VEB_MI_048.C": "G",
@@ -17004,7 +17004,7 @@
   },
   "265443835": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_008": "G",
       "AMBULANZA|CRIBRE_072.C": "G",
@@ -17083,7 +17083,7 @@
   },
   "265443947": {
     "stato": null,
-    "esito_hash": "c56c94838ed146302f1c839297dd1299",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|BLUGAR_412": "V"
@@ -17193,7 +17193,7 @@
   },
   "265444069": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "24ec85301449abd0abfad73c1f6f39ea",
     "stato_mezzi": {
       "AMBULANZA|SOSSES_028.C": "V"
     }
@@ -17284,7 +17284,7 @@
   },
   "265444184": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "366f43f96f6a20059542b67740d7c9bb",
     "stato_mezzi": {
       "AMBULANZA|SOSNVT_053.C": "V"
     }
