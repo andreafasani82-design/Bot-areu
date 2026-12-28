@@ -17083,7 +17083,7 @@
   },
   "265443947": {
     "stato": null,
-    "esito_hash": "c56c94838ed146302f1c839297dd1299",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|BLUGAR_412": "V"
@@ -17150,7 +17150,7 @@
   },
   "265444005": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "5db53d4f84d91e319e902cbf4317343b",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_013.C": "G"
     }
