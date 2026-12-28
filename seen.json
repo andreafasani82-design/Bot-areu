@@ -16916,7 +16916,7 @@
   },
   "265443722": {
     "stato": null,
-    "esito_hash": "34b7d2e6fa1ce19051a3df444b072fa8",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_051.C": "G",
       "AMBULANZA|VEB_MI_048.C": "G",
@@ -16976,7 +16976,7 @@
   },
   "265443785": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7eede919a054c9ae2e4782fa30061d36",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_155.P3": "V"
     }
@@ -17044,6 +17044,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_A00": "G"
+    }
+  },
+  "267364254": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCUG_090.C": "G"
     }
   }
 }
