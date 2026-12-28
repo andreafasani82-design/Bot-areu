@@ -16615,7 +16615,7 @@
   },
   "265443208": {
     "stato": null,
-    "esito_hash": "916fc62e0d391a29b2fd73cffc49489c",
+    "esito_hash": "027a634bc078083a4dc985fb9bbe5c7d",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|CRISDO_445.C": "G",
@@ -16683,7 +16683,7 @@
   },
   "265443316": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cfb00cba7ef30fe6e48f91ad61cd299a",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_004.C": "V"
     }
