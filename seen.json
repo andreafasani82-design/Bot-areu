@@ -16639,7 +16639,7 @@
   },
   "265443252": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_096.C": "V",
       "AMBULANZA|CRIBUC_094.C": "G",
@@ -16873,7 +16873,7 @@
   },
   "265443662": {
     "stato": null,
-    "esito_hash": "6758c7a48c3de13baf50b44727e98a1d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G",
       "AMBULANZA|ATZ_MI_155.P3": "V"
@@ -16916,7 +16916,7 @@
   },
   "265443722": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_051.C": "G",
       "AMBULANZA|VEB_MI_048.C": "G",
@@ -16971,7 +16971,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIPES_127.C": "G"
+      "AMBULANZA|CRIPES_127.C": "V"
     }
   },
   "265443785": {
@@ -16986,6 +16986,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_091.C": "V"
+    }
+  },
+  "265443810": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_107.C": "G"
     }
   }
 }
