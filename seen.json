@@ -16831,7 +16831,7 @@
   },
   "265443558": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "52021a39be1dca8f83d9be3c11ff5eda",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_073.C": "G"
     }
@@ -16883,7 +16883,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIMIS_313.C": "G"
+      "AMBULANZA|CRIMIS_313.C": "V"
     }
   },
   "265443677": {
