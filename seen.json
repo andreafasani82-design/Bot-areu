@@ -16782,7 +16782,7 @@
   },
   "265443478": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7fdf7482e47fc35a2088b426a1f94fd5",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "G"
     }
@@ -16848,6 +16848,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_A.BK": "G"
+    }
+  },
+  "267364015": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_045.C": "G"
     }
   }
 }
