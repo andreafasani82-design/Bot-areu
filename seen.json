@@ -17239,5 +17239,12 @@
     "stato_mezzi": {
       "AMBULANZA|CRILEG_236.C": "V"
     }
+  },
+  "267364426": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|AZZTRZ_119.07B1": "G"
+    }
   }
 }
