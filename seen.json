@@ -16680,5 +16680,20 @@
     "stato_mezzi": {
       "AMBULANZA|SOV_MI_016.C": "V"
     }
+  },
+  "265443316": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_004.C": "V"
+    }
+  },
+  "263350474": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCAR_134.C": "G",
+      "MSI|MIL_012": "G"
+    }
   }
 }
