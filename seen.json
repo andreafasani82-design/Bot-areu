@@ -16615,7 +16615,7 @@
   },
   "265443208": {
     "stato": null,
-    "esito_hash": "027a634bc078083a4dc985fb9bbe5c7d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|CRISDO_445.C": "G",
@@ -16690,7 +16690,7 @@
   },
   "263350474": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "8442a0e3279850b6e3b08b6cbe8390c7",
     "stato_mezzi": {
       "AMBULANZA|AZZCAR_134.C": "V",
       "MSI|MIL_012": "G"
@@ -16841,6 +16841,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MISARE_079.C": "G"
+    }
+  },
+  "265443610": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|APMPAD_A.BK": "G"
     }
   }
 }
