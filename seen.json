@@ -16578,7 +16578,7 @@
   },
   "265443127": {
     "stato": null,
-    "esito_hash": "00f68782c9463bc4c029b0c344cee1cc",
+    "esito_hash": "45197b3ba00083a797e972ab3b13a837",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "V",
       "AMBULANZA|INT_MI_106.C": "G"
@@ -16608,7 +16608,7 @@
   },
   "265443200": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8f207a54f44fa07801d1216efaeac208",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_125.C": "V"
     }
