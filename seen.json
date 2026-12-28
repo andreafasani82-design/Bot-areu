@@ -16892,5 +16892,12 @@
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_097.C": "G"
     }
+  },
+  "265443684": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VES_MI_072.C": "G"
+    }
   }
 }
