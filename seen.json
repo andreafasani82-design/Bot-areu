@@ -16819,14 +16819,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|APMPAD_E.BK": "G"
+      "AMBULANZA|APMPAD_E.BK": "V"
     }
   },
   "265443561": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOCRHO_065.C": "G"
+      "AMBULANZA|SOCRHO_065.C": "V"
     }
   },
   "265443558": {
@@ -16834,6 +16834,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_073.C": "G"
+    }
+  },
+  "265443568": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MISARE_079.C": "G"
     }
   }
 }
