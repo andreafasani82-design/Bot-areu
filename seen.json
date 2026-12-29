@@ -17826,7 +17826,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_009.C": "V",
-      "AMBULANZA|MDC_MI_189.A4": "G"
+      "AMBULANZA|MDC_MI_189.A4": "V"
     }
   },
   "265444992": {
@@ -17912,6 +17912,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_097.C": "G"
+    }
+  },
+  "265445127": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|ORO_MI_024.C": "G"
     }
   }
 }
