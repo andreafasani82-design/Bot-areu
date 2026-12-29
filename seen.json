@@ -17475,7 +17475,7 @@
   },
   "267364792": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "879b6f4e1564c8e1be33cd198e59c489",
     "stato_mezzi": {
       "AMBULANZA|CRILEG_231.C": "G"
     }
@@ -17492,8 +17492,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BIASED_427.C": "V",
-      "AUTOMEDICA|VA_005": "V"
+      "AMBULANZA|BIASED_427.C": "G",
+      "AUTOMEDICA|VA_005": "G"
     }
   },
   "265444570": {
@@ -17501,6 +17501,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_097.C": "G"
+    }
+  },
+  "265444584": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "V"
+    }
+  },
+  "263351647": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOCRHO_065.C": "G"
     }
   }
 }
