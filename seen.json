@@ -17591,7 +17591,7 @@
   },
   "265444733": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "321d342cb78bf68274a54439b89d9389",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_094.C": "V"
     }
@@ -17694,7 +17694,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRICUS_155.C": "G"
+      "AMBULANZA|CRICUS_155.C": "V"
     }
   },
   "267365054": {
