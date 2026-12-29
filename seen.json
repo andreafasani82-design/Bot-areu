@@ -17482,7 +17482,7 @@
   },
   "267364794": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "6314eafb0ce0cf008ecfa5e621fd9ec6",
     "stato_mezzi": {
       "AMBULANZA|BIABIN_196.C": "V"
     },
@@ -17490,7 +17490,7 @@
   },
   "267364798": {
     "stato": null,
-    "esito_hash": "75921c7c9ebd5cd10c73b99158f4221f",
+    "esito_hash": "f3361aa30ea4b24c9c5bee2e8ac2256b",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "G",
       "AUTOMEDICA|VA_005": "G"
@@ -17543,6 +17543,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_091.A": "V"
+    }
+  },
+  "265444644": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRICUS_155.C": "G"
     }
   }
 }
