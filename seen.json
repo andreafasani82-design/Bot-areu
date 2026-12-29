@@ -17932,7 +17932,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|AZZBST_010.C": "R"
+      "AMBULANZA|AZZBST_010.C": "G"
     },
     "rosso_iniziale_notificato": true
   },
@@ -17941,6 +17941,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VERTRE_251": "G"
+    }
+  },
+  "265445174": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_J00": "V"
+    }
+  },
+  "265445171": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SCABAR_J00": "G"
     }
   }
 }
