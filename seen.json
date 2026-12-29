@@ -17887,7 +17887,7 @@
   },
   "265445074": {
     "stato": null,
-    "esito_hash": "7305ae61dca1e8ab6e5e6ab9e346ba0a",
+    "esito_hash": "9c5630b6c255de8851cf812f668a434f",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "V",
       "AMBULANZA|SSL_MI_052.C": "V"
@@ -18057,7 +18057,7 @@
   },
   "265445305": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VIOCST_234.C": "G"
     }
@@ -18128,7 +18128,7 @@
   },
   "265445362": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "555e97bfb38c0cb1c7b70256e5b91d79",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_100.C": "V"
     }
@@ -18147,7 +18147,7 @@
       "AUTOMEDICA|MI_009": "G",
       "AMBULANZA|AZZABB_295.C": "G",
       "AMBULANZA|CRIVIG_256.C": "G",
-      "AMBULANZA|AZZVIG_J00": "R",
+      "AMBULANZA|AZZVIG_J00": "G",
       "AMBULANZA|PEMMIP_115.C": "G",
       "AUTOMEDICA|PV_003": "G",
       "AMBULANZA|CRICAP_049.C": "R"
@@ -18214,7 +18214,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SLCZSG_J00": "G"
+      "AMBULANZA|SLCZSG_J00": "V"
+    }
+  },
+  "265445458": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPES_127.C": "G"
     }
   }
 }
