@@ -18323,5 +18323,12 @@
     "stato_mezzi": {
       "AMBULANZA|AZZTRZ_119.07B1": "G"
     }
+  },
+  "267365813": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "G"
+    }
   }
 }
