@@ -17851,7 +17851,7 @@
   },
   "265445032": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "V"
     }
@@ -17875,6 +17875,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_097.C": "G"
+    }
+  },
+  "265445060": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_157.M2": "G"
     }
   }
 }
