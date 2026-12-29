@@ -17675,7 +17675,7 @@
   },
   "267365045": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "12d75640b4050d330543d66df9906a29",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_J00": "V",
       "AMBULANZA|AZZTRZ_119.07B1": "V",
@@ -17845,7 +17845,7 @@
   },
   "265445018": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "653ef82cc3c9a554f99c46e9a64c7bba",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_J01": "G"
     }
@@ -17905,6 +17905,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VOLVIM_049.C": "G"
+    }
+  },
+  "265445120": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VEC_MI_097.C": "G"
     }
   }
 }
