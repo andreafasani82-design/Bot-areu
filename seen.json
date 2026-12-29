@@ -17675,7 +17675,7 @@
   },
   "267365045": {
     "stato": null,
-    "esito_hash": "5e282862c87f6dc993aa2af9f2833b8e",
+    "esito_hash": "12d75640b4050d330543d66df9906a29",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_J00": "V",
       "AMBULANZA|AZZTRZ_119.07B1": "V",
@@ -17814,7 +17814,7 @@
   },
   "267365194": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_013": "R",
       "AMBULANZA|ORO_MI_024.C": "R"
@@ -17973,7 +17973,7 @@
   },
   "265445212": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "923813dac45835f4577b80783958af76",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_02": "G"
     }
@@ -18089,6 +18089,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_104.C": "V"
+    }
+  },
+  "265445320": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_183.A2": "G"
     }
   }
 }
