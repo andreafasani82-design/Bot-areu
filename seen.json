@@ -17675,7 +17675,7 @@
   },
   "267365045": {
     "stato": null,
-    "esito_hash": "12d75640b4050d330543d66df9906a29",
+    "esito_hash": "5e282862c87f6dc993aa2af9f2833b8e",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_J00": "V",
       "AMBULANZA|AZZTRZ_119.07B1": "V",
@@ -17823,7 +17823,7 @@
   },
   "265444977": {
     "stato": null,
-    "esito_hash": "e6cb39b1a964de3ba56af2f1393ac00f",
+    "esito_hash": "b80c1298b1e115b3a46297e7ade53109",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_009.C": "V",
       "AMBULANZA|MDC_MI_189.A4": "V"
@@ -17887,7 +17887,7 @@
   },
   "265445074": {
     "stato": null,
-    "esito_hash": "9c5630b6c255de8851cf812f668a434f",
+    "esito_hash": "7305ae61dca1e8ab6e5e6ab9e346ba0a",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "V",
       "AMBULANZA|SSL_MI_052.C": "V"
@@ -17987,7 +17987,7 @@
   },
   "265445219": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "7b45dc7a2c7a08eec8ef56fd5a5ad974",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_095.C": "V"
     }
@@ -18010,7 +18010,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_073.C": "G"
+      "AMBULANZA|MDC_MI_073.C": "V"
     }
   },
   "265445267": {
