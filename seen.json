@@ -17490,7 +17490,7 @@
   },
   "267364798": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "75921c7c9ebd5cd10c73b99158f4221f",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "G",
       "AUTOMEDICA|VA_005": "G"
@@ -17542,7 +17542,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|INT_MI_091.A": "G"
+      "AMBULANZA|INT_MI_091.A": "V"
     }
   }
 }
