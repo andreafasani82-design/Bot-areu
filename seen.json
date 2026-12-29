@@ -17701,7 +17701,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "MSI|LO_002": "G",
+      "MSI|LO_002": "R",
       "AMBULANZA|BIASGI_232": "R"
     },
     "rosso_iniziale_notificato": true
@@ -17711,6 +17711,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VERNOV_313": "G"
+    }
+  },
+  "265444827": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_126.C": "G"
     }
   }
 }
