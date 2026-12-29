@@ -17887,7 +17887,7 @@
   },
   "265445074": {
     "stato": null,
-    "esito_hash": "7305ae61dca1e8ab6e5e6ab9e346ba0a",
+    "esito_hash": "9c5630b6c255de8851cf812f668a434f",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "V",
       "AMBULANZA|SSL_MI_052.C": "V"
@@ -18142,7 +18142,7 @@
   },
   "267365571": {
     "stato": null,
-    "esito_hash": "c0a835c8c58b5dc7aa4f2c88d2f48d74",
+    "esito_hash": "8827baa1b741662e49f75c63ac5578dc",
     "stato_mezzi": {
       "AUTOMEDICA|MI_009": "G",
       "AMBULANZA|AZZABB_295.C": "G",
@@ -18234,7 +18234,7 @@
   },
   "265445500": {
     "stato": null,
-    "esito_hash": "1fa0a13d3fc99ba4b443d1b6b5b95a97",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_013.C": "V",
       "AMBULANZA|ORO_MI_027.C": "V"
@@ -18256,7 +18256,7 @@
   },
   "267365728": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_A00": "V"
     }
