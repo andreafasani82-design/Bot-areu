@@ -17667,9 +17667,33 @@
   },
   "265444792": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_154.P1": "G"
+    }
+  },
+  "267365045": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIAPAU_J00": "R",
+      "AMBULANZA|AZZTRZ_119.07B1": "R",
+      "AUTOMEDICA|MI_010": "R"
+    },
+    "rosso_iniziale_notificato": true
+  },
+  "265444818": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIBRE_072.C": "G"
+    }
+  },
+  "265444794": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRICUS_155.C": "G"
     }
   }
 }
