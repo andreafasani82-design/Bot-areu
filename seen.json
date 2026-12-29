@@ -17490,7 +17490,7 @@
   },
   "267364798": {
     "stato": null,
-    "esito_hash": "f3361aa30ea4b24c9c5bee2e8ac2256b",
+    "esito_hash": "75921c7c9ebd5cd10c73b99158f4221f",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "G",
       "AUTOMEDICA|VA_005": "G"
@@ -17618,7 +17618,7 @@
   },
   "265444728": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VIOCST_234.C": "G"
     }
@@ -17649,6 +17649,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "G"
+    }
+  },
+  "265444777": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSM_MI_104.C": "G"
     }
   }
 }
