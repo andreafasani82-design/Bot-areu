@@ -17626,7 +17626,7 @@
   },
   "263351786": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c4024119a85e717c074804accc567224",
     "stato_mezzi": {
       "AMBULANZA|AVIMED_002.C": "V"
     }
@@ -17675,7 +17675,7 @@
   },
   "267365045": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "12d75640b4050d330543d66df9906a29",
     "stato_mezzi": {
       "AMBULANZA|BIAPAU_J00": "V",
       "AMBULANZA|AZZTRZ_119.07B1": "V",
@@ -17766,7 +17766,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOV_MI_016.C": "G"
+      "AMBULANZA|SOV_MI_016.C": "V"
     }
   },
   "265444942": {
@@ -17803,6 +17803,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRISES_497.C": "G"
+    }
+  },
+  "265444956": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "V"
     }
   }
 }
