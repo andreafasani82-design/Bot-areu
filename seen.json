@@ -17887,7 +17887,7 @@
   },
   "265445074": {
     "stato": null,
-    "esito_hash": "7305ae61dca1e8ab6e5e6ab9e346ba0a",
+    "esito_hash": "9c5630b6c255de8851cf812f668a434f",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_038.C": "V",
       "AMBULANZA|SSL_MI_052.C": "V"
@@ -18008,14 +18008,14 @@
   },
   "265445271": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c6e69b9f73bb5a40063d72d99a35d19f",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_073.C": "V"
     }
   },
   "265445267": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f7ccdcc62d51f10dcac514acb999373c",
     "stato_mezzi": {
       "AMBULANZA|BLUGAR_412": "V"
     }
@@ -18096,6 +18096,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_183.A2": "G"
+    }
+  },
+  "265445332": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_075.C": "G"
     }
   }
 }
