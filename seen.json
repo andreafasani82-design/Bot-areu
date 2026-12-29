@@ -18079,7 +18079,7 @@
   },
   "265445317": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_100.C": "G"
     }
@@ -18093,7 +18093,7 @@
   },
   "265445320": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_183.A2": "G"
     }
@@ -18102,7 +18102,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_075.C": "G"
+      "AMBULANZA|MDC_MI_075.C": "V"
     }
   }
 }
