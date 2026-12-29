@@ -17778,7 +17778,7 @@
   },
   "265444938": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1bed3bbdb7d243c947a044f9ee616fbd",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_013.C": "V"
     }
@@ -17814,7 +17814,7 @@
   },
   "267365194": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AUTOMEDICA|MI_013": "R",
       "AMBULANZA|ORO_MI_024.C": "R"
