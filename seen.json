@@ -18524,7 +18524,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRILEG_234.C": "G"
+      "AMBULANZA|CRILEG_234.C": "V"
+    }
+  },
+  "267366206": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEMMIP_114.C": "G"
     }
   }
 }
