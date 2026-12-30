@@ -18529,7 +18529,7 @@
   },
   "267366206": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|PEMMIP_114.C": "G"
     }
@@ -18568,6 +18568,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|APMPAD_A.BK": "G"
+    }
+  },
+  "265446109": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|RCE_MI_124.C": "G"
+    }
+  },
+  "267366273": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AMIBAS_020.C": "G"
     }
   }
 }
