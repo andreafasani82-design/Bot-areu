@@ -18477,5 +18477,19 @@
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_J00": "G"
     }
+  },
+  "265446005": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|CRISES_497.C": "G"
+    }
+  },
+  "265446006": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_009.C": "V"
+    }
   }
 }
