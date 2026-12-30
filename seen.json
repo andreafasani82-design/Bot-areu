@@ -18522,7 +18522,7 @@
   },
   "267366201": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3256bed03c309df4e9b619ac7e47f6fd",
     "stato_mezzi": {
       "AMBULANZA|CRILEG_234.C": "V"
     }
@@ -18574,7 +18574,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|RCE_MI_124.C": "G"
+      "AMBULANZA|RCE_MI_124.C": "V"
     }
   },
   "267366273": {
@@ -18582,6 +18582,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AMIBAS_020.C": "G"
+    }
+  },
+  "267366281": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIBGH_300.C": "G"
     }
   }
 }
