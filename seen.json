@@ -18650,7 +18650,7 @@
   },
   "265446281": {
     "stato": null,
-    "esito_hash": "9ee19bf95df602edc4b4040aedfad169",
+    "esito_hash": "b90b9df427d4d1c9997d4ccaaba4d175",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "V",
       "AMBULANZA|VEB_MI_050.C": "G"
@@ -18732,7 +18732,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|BIASGI_232": "G"
+      "AMBULANZA|BIASGI_232": "V"
     }
   },
   "265446408": {
@@ -18744,9 +18744,30 @@
   },
   "265446413": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
-      "AMBULANZA|ONEBOL_A.BK": "V"
+      "AMBULANZA|ONEBOL_A.BK": "G"
+    }
+  },
+  "265446427": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSNVT_052.C": "G"
+    }
+  },
+  "265446420": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRICUS_155.C": "G"
+    }
+  },
+  "265446423": {
+    "stato": null,
+    "esito_hash": "",
+    "stato_mezzi": {
+      "AMBULANZA|EMS_MI_006.C": "G"
     }
   }
 }
