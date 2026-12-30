@@ -18543,14 +18543,14 @@
   },
   "265446070": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9fa0b9840bf3844f9646fd4e68b323b3",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_J00": "V"
     }
   },
   "265446077": {
     "stato": null,
-    "esito_hash": "6607d57ba9e21730570b4adf65968fff",
+    "esito_hash": "33b08b371b41c2000fbd4a483a9d0a68",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_033.C": "G",
       "AUTOMEDICA|MI_002": "V"
