@@ -18375,7 +18375,7 @@
   },
   "267365872": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "ae2d38b8698b6499d929c645d89aa9d6",
     "stato_mezzi": {
       "AMBULANZA|BIARIV_J00": "V"
     }
@@ -18434,6 +18434,13 @@
     "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|VERPIO_046.C": "G"
+    }
+  },
+  "267365961": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "G"
     }
   }
 }
