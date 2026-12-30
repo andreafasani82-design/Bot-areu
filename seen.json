@@ -18550,7 +18550,7 @@
   },
   "265446077": {
     "stato": null,
-    "esito_hash": "33b08b371b41c2000fbd4a483a9d0a68",
+    "esito_hash": "6607d57ba9e21730570b4adf65968fff",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_033.C": "G",
       "AUTOMEDICA|MI_002": "V"
@@ -18900,7 +18900,7 @@
   },
   "265446568": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_J00": "G"
     }
