@@ -18550,7 +18550,7 @@
   },
   "265446077": {
     "stato": null,
-    "esito_hash": "6607d57ba9e21730570b4adf65968fff",
+    "esito_hash": "33b08b371b41c2000fbd4a483a9d0a68",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_033.C": "G",
       "AUTOMEDICA|MI_002": "V"
@@ -18635,7 +18635,7 @@
   },
   "267366401": {
     "stato": null,
-    "esito_hash": "bf0ec40689581b52c1cd1669d7fab9c1",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MSI|BG_003": "G",
       "AMBULANZA|CRIBGH_300.C": "V"
@@ -18650,7 +18650,7 @@
   },
   "265446281": {
     "stato": null,
-    "esito_hash": "b90b9df427d4d1c9997d4ccaaba4d175",
+    "esito_hash": "9ee19bf95df602edc4b4040aedfad169",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "V",
       "AMBULANZA|VEB_MI_050.C": "G"
@@ -18680,7 +18680,7 @@
   },
   "267366475": {
     "stato": null,
-    "esito_hash": "c783b7491e41b56bb0beb328b0bbbfc3",
+    "esito_hash": "a294ffb3742caca8c370839e4101d44b",
     "stato_mezzi": {
       "MSI|LO_002": "V",
       "AMBULANZA|BIAPAU_042.C": "G"
@@ -19000,7 +19000,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CSI_MB_011.C": "G"
+      "AMBULANZA|CSI_MB_011.C": "V"
     }
   },
   "265446723": {
@@ -19015,6 +19015,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_151.M1": "G"
+    }
+  },
+  "265446737": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ONEBOL_A.BK": "V"
     }
   }
 }
