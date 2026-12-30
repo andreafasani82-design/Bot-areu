@@ -18709,7 +18709,7 @@
   },
   "265446398": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3b5cd9d20b7860168e82ab8714c22b96",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G"
     }
@@ -18845,6 +18845,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_104.C": "V"
+    }
+  },
+  "265446505": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|INT_MI_105.C": "G"
     }
   }
 }
