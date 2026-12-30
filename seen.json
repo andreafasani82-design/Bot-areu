@@ -18412,7 +18412,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|AVICOL_043.C": "G"
+      "AMBULANZA|AVICOL_043.C": "V"
+    }
+  },
+  "265445760": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIO_MI_036.C": "G"
     }
   }
 }
