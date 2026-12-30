@@ -18772,7 +18772,7 @@
   },
   "265446435": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "45b8abfe2e871d5a059fd81ba49987c4",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_094.C": "G"
     }
@@ -18793,7 +18793,7 @@
   },
   "265446449": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "cc1fba01ddf1aa7199f76286aebd1adc",
     "stato_mezzi": {
       "AMBULANZA|SOCRHO_064.C": "V"
     }
@@ -18835,7 +18835,7 @@
   },
   "265446487": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|ONEBOL_A.BK": "V"
     }
