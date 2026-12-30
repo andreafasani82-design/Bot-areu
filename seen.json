@@ -18821,14 +18821,14 @@
   },
   "265446472": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "6636d5ebbfbd5b6efbce132dd829b8a7",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "V"
     }
   },
   "265446483": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8eb590831770b21b6bf3967af1c09f74",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_052.C": "V"
     }
@@ -18842,14 +18842,14 @@
   },
   "265446491": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "79fecbced15b8828f7a8c531461ba592",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_104.C": "V"
     }
   },
   "265446505": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_105.C": "G"
     }
