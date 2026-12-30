@@ -18354,14 +18354,14 @@
   },
   "265445688": {
     "stato": null,
-    "esito_hash": "5fc5a9a6ede5112471c53e3c67f76982",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "V"
     }
   },
   "265445697": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "463cbad496847a986762ad2d3b0da0d5",
     "stato_mezzi": {
       "AMBULANZA|CRIOPE_386.C": "G"
     }
