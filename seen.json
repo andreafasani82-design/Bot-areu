@@ -18666,7 +18666,7 @@
   },
   "263353050": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "0f4121f8dc4f78ce0908667acebfaa4f",
     "stato_mezzi": {
       "AMBULANZA|VIOCST_234.C": "V"
     }
@@ -18704,7 +18704,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VEC_MI_097.C": "G"
+      "AMBULANZA|VEC_MI_097.C": "V"
     }
   },
   "265446398": {
@@ -18712,6 +18712,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G"
+    }
+  },
+  "265446404": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BLUGAR_412": "G"
+    }
+  },
+  "267366551": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIALEG_208.C": "G"
     }
   }
 }
