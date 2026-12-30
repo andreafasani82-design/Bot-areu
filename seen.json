@@ -18491,5 +18491,12 @@
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_009.C": "V"
     }
+  },
+  "265446014": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_158.M3": "G"
+    }
   }
 }
