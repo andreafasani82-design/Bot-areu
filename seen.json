@@ -19173,7 +19173,7 @@
   },
   "265446930": {
     "stato": null,
-    "esito_hash": "5cf598f92ffbd578405581ac9d01e677",
+    "esito_hash": "2489128ecc42cf5aae98df4b2fec5e0d",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_105.C": "V",
       "AMBULANZA|ATA_MI_392": "V"
@@ -19203,7 +19203,7 @@
   },
   "265446967": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "c8934b5ccb45e232dd3933cf4bd8181e",
     "stato_mezzi": {
       "AMBULANZA|VEC_MI_096.C": "V"
     }
