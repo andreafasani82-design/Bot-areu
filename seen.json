@@ -19072,7 +19072,7 @@
   },
   "265446833": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a2d2263c80ecbabf96ad66911d4b7026",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_125.C": "V"
     }
@@ -19101,7 +19101,7 @@
   },
   "265446865": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "1b7cee379f7ac68a4a97565efa4f1318",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_189.A4": "G"
     }
@@ -19147,14 +19147,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CSI_MB_011.C": "G"
+      "AMBULANZA|CSI_MB_011.C": "V"
     }
   },
   "265446897": {
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATZ_MI_154.P1": "G"
+      "AMBULANZA|ATZ_MI_154.P1": "V"
     }
   }
 }
