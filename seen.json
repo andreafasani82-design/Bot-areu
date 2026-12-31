@@ -19602,7 +19602,7 @@
   },
   "267367608": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|VOLARL_138.C": "G",
       "AUTOMEDICA|VA_005": "G"
@@ -19781,7 +19781,7 @@
   },
   "265447759": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "603dd871957519a092c2ea7e8d70b835",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_038.C": "V"
     }
