@@ -19181,7 +19181,7 @@
   },
   "265446935": {
     "stato": null,
-    "esito_hash": "345928b1499279135343a0c4b0698ff1",
+    "esito_hash": "018f69cba354988571929d29372953b5",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V",
       "AUTOMEDICA|MI_005": "V"
@@ -19291,6 +19291,14 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VIOROZ_050.C": "V"
+    }
+  },
+  "265447140": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VES_MI_074.C": "G",
+      "AUTOMEDICA|MI_008": "G"
     }
   }
 }
