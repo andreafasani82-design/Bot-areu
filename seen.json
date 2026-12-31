@@ -19418,7 +19418,7 @@
   },
   "265447359": {
     "stato": null,
-    "esito_hash": "85f4ec4f8125e67371815801a6914e99",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_100.C": "V",
       "AMBULANZA|BIC_MI_006.C": "V"
@@ -19433,7 +19433,7 @@
   },
   "267367378": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "894114d6e802fb8bfd060ae0e3ba854c",
     "stato_mezzi": {
       "AMBULANZA|BIAMEL_023.C": "V"
     }
