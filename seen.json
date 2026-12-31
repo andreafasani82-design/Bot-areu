@@ -19335,14 +19335,28 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOPRHO_062.C": "G"
+      "AMBULANZA|SOPRHO_062.C": "V"
     }
   },
   "265447278": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_004.C": "G"
+    }
+  },
+  "265447305": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_013.C": "G"
+    }
+  },
+  "265447296": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIOPE_386.C": "G"
     }
   }
 }
