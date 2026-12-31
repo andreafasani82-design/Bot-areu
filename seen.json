@@ -19181,7 +19181,7 @@
   },
   "265446935": {
     "stato": null,
-    "esito_hash": "345928b1499279135343a0c4b0698ff1",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V",
       "AUTOMEDICA|MI_005": "V"
@@ -19191,7 +19191,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRISDO_445.C": "G"
+      "AMBULANZA|CRISDO_445.C": "V"
     }
   },
   "265446965": {
@@ -19213,6 +19213,13 @@
     "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|BIAMEL_021.C": "G"
+    }
+  },
+  "265446975": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIO_MI_036.C": "G"
     }
   }
 }
