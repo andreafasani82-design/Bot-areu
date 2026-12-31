@@ -19324,7 +19324,7 @@
   },
   "267367296": {
     "stato": null,
-    "esito_hash": "9e5ca266a1ba95820cff48e94b9d05fd",
+    "esito_hash": "a46ae5d2010a4fe415cc914545f9c5e2",
     "stato_mezzi": {
       "AUTOMEDICA|PV_003": "G",
       "AMBULANZA|PEMMIP_114.C": "G"
@@ -19735,7 +19735,7 @@
   },
   "267367777": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|BIALAN_260.C": "V",
@@ -19790,12 +19790,12 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SLCZSG_027.A": "V"
+      "AMBULANZA|SLCZSG_027.A": "G"
     }
   },
   "265447774": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_042.C": "G"
     }
