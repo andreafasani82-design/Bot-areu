@@ -19735,12 +19735,12 @@
   },
   "267367777": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|BIALAN_260.C": "R",
-      "AUTOMEDICA|MI_010": "R",
-      "AMBULANZA|CRISDO_445.C": "R"
+      "AUTOMEDICA|MI_010": "G",
+      "AMBULANZA|CRISDO_445.C": "G"
     },
     "rosso_iniziale_notificato": true
   },
@@ -19791,6 +19791,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SLCZSG_027.A": "G"
+    }
+  },
+  "265447774": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_042.C": "G"
     }
   }
 }
