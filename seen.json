@@ -19133,7 +19133,8 @@
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G",
       "AUTOMEDICA|MI_006": "G"
-    }
+    },
+    "deceduto_notificato": true
   },
   "265446888": {
     "stato": null,
