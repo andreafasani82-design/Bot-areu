@@ -19173,7 +19173,7 @@
   },
   "265446930": {
     "stato": null,
-    "esito_hash": "2489128ecc42cf5aae98df4b2fec5e0d",
+    "esito_hash": "5cf598f92ffbd578405581ac9d01e677",
     "stato_mezzi": {
       "AMBULANZA|INT_MI_105.C": "V",
       "AMBULANZA|ATA_MI_392": "V"
@@ -19231,7 +19231,7 @@
   },
   "265447021": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "dacd13408696d527fcf11a28afc7baa8",
     "stato_mezzi": {
       "AMBULANZA|BIABRU_152.C": "G",
       "AUTOMEDICA|MI_013": "G"
@@ -19306,6 +19306,13 @@
     "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|SCABAR_033.C": "G"
+    }
+  },
+  "267367274": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AZZCUG_090.C": "G"
     }
   }
 }
