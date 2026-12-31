@@ -19966,9 +19966,38 @@
   },
   "275000021": {
     "stato": null,
+    "esito_hash": "59109dd132431fa662325cebf55d5563",
+    "stato_mezzi": {
+      "SQ|D_02": "G",
+      "AMBULANZA|B_01": "V"
+    }
+  },
+  "275000037": {
+    "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "SQ|D_02": "G"
+      "AMBULANZA|CRIOPE_386.C": "G"
+    }
+  },
+  "275000039": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_154.P1": "G"
+    }
+  },
+  "275000033": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPAD_397.C": "G"
+    }
+  },
+  "275000032": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_335": "G"
     }
   }
 }
