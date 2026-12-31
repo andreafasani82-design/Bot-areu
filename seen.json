@@ -19333,7 +19333,7 @@
   },
   "265447274": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "26b5e034d70bf28eb775a1a1bcde873c",
     "stato_mezzi": {
       "AMBULANZA|SOPRHO_062.C": "V"
     }
@@ -19357,6 +19357,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIOPE_386.C": "G"
+    }
+  },
+  "265447307": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "V"
+    }
+  },
+  "265447298": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ORO_MI_024.C": "V"
     }
   }
 }
