@@ -19714,8 +19714,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "MSI|MI_013": "G",
-      "AMBULANZA|INT_MI_108.C": "G"
+      "MSI|MI_013": "V",
+      "AMBULANZA|INT_MI_108.C": "V"
     }
   }
 }
