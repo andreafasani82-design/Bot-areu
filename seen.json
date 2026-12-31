@@ -19628,5 +19628,12 @@
     "stato_mezzi": {
       "AMBULANZA|AZZABB_295.C": "G"
     }
+  },
+  "265447622": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIC_MI_006.C": "V"
+    }
   }
 }
