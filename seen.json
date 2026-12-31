@@ -19567,7 +19567,7 @@
   },
   "267367573": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a72c5ada3cb409d1cebdd9c672969e75",
     "stato_mezzi": {
       "AMBULANZA|CRILEG_C.BK": "G"
     }
@@ -19604,7 +19604,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VOLARL_138.C": "G"
+      "AMBULANZA|VOLARL_138.C": "G",
+      "AUTOMEDICA|VA_005": "G"
     }
   }
 }
