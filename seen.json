@@ -19638,11 +19638,12 @@
   },
   "265447642": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "6bff01270fe71c7a5b0012e08c72d85b",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_075.C": "R"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "267367667": {
     "stato": null,
@@ -19653,7 +19654,7 @@
   },
   "265447646": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "641034962a700a5ccb441c46daef1e31",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "V"
     }
