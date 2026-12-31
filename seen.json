@@ -19056,11 +19056,12 @@
   },
   "265446823": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "8e9fa233e7f73e3eab4cd162eb8a5558",
     "stato_mezzi": {
       "AMBULANZA|CRICIN_215": "R"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "265446828": {
     "stato": null,
