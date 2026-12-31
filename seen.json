@@ -19324,7 +19324,7 @@
   },
   "267367296": {
     "stato": null,
-    "esito_hash": "a46ae5d2010a4fe415cc914545f9c5e2",
+    "esito_hash": "9e5ca266a1ba95820cff48e94b9d05fd",
     "stato_mezzi": {
       "AUTOMEDICA|PV_003": "G",
       "AMBULANZA|PEMMIP_114.C": "G"
@@ -19418,7 +19418,7 @@
   },
   "265447359": {
     "stato": null,
-    "esito_hash": "85f4ec4f8125e67371815801a6914e99",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|SSM_MI_100.C": "V",
       "AMBULANZA|BIC_MI_006.C": "V"
