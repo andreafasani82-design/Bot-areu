@@ -19129,7 +19129,7 @@
   },
   "267366980": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G",
       "AUTOMEDICA|MI_006": "G"
@@ -19181,7 +19181,7 @@
   },
   "265446935": {
     "stato": null,
-    "esito_hash": "018f69cba354988571929d29372953b5",
+    "esito_hash": "345928b1499279135343a0c4b0698ff1",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_113.C": "V",
       "AUTOMEDICA|MI_005": "V"
@@ -19324,7 +19324,7 @@
   },
   "267367296": {
     "stato": null,
-    "esito_hash": "a46ae5d2010a4fe415cc914545f9c5e2",
+    "esito_hash": "9e5ca266a1ba95820cff48e94b9d05fd",
     "stato_mezzi": {
       "AUTOMEDICA|PV_003": "G",
       "AMBULANZA|PEMMIP_114.C": "G"
@@ -19602,7 +19602,7 @@
   },
   "267367608": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VOLARL_138.C": "G",
       "AUTOMEDICA|VA_005": "G"
@@ -19712,7 +19712,7 @@
   },
   "265447714": {
     "stato": null,
-    "esito_hash": "276fbfaea804fb88fd0855d4e777c6c8",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MSI|MI_013": "G",
       "AMBULANZA|INT_MI_108.C": "V"
@@ -19735,7 +19735,7 @@
   },
   "267367777": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "96bbeb24f7e69f5bef960d7cf58177fa",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "R",
       "AMBULANZA|BIALAN_260.C": "V",
@@ -19760,7 +19760,7 @@
   },
   "265447757": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "5017396d45458adb27a351b9c410dfad",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_159.C": "V"
     }
@@ -19825,7 +19825,21 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|PEM_MI_J00": "G"
+      "AMBULANZA|PEM_MI_J00": "V"
+    }
+  },
+  "265447819": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_042.C": "G"
+    }
+  },
+  "265447818": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_J00": "V"
     }
   }
 }
