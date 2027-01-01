@@ -20025,7 +20025,7 @@
   },
   "275000051": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_075.C": "G"
     }
@@ -20046,7 +20046,7 @@
   },
   "275000056": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_02": "G"
     }
@@ -20062,7 +20062,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|SOCRHO_064.C": "G"
+      "AMBULANZA|SOCRHO_064.C": "V"
     }
   },
   "275000079": {
