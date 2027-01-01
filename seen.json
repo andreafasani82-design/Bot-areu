@@ -21446,7 +21446,7 @@
   },
   "275001278": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "3507d2aff1726f706eb50e1bb6d92554",
     "stato_mezzi": {
       "AMBULANZA|CRILAI_303.E": "V"
     }
@@ -21467,7 +21467,7 @@
   },
   "275001294": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "6c20c842802a14872a5b4b50afe80627",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_062.C": "V"
     }
@@ -21493,6 +21493,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SSL_MI_042.C": "V"
+    }
+  },
+  "275001351": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|PEM_MI_097.C": "G"
     }
   }
 }
