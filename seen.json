@@ -19966,7 +19966,7 @@
   },
   "275000021": {
     "stato": null,
-    "esito_hash": "0df89af215a1ea4b97b4ddf5133523dc",
+    "esito_hash": "b1742ba7cf3fcdd0d6b28889e1147b62",
     "stato_mezzi": {
       "SQ|D_02": "G",
       "AMBULANZA|B_01": "V"
@@ -20009,7 +20009,7 @@
   },
   "273000033": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "16a07d26b280abb50c37a9e28bf31164",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
@@ -20466,7 +20466,7 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "V",
-      "AMBULANZA|AVICOL_043.C": "G"
+      "AMBULANZA|AVICOL_043.C": "V"
     }
   },
   "275000235": {
@@ -20506,7 +20506,7 @@
   },
   "275000241": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G",
       "AMBULANZA|VEB_MI_048.C": "R",
@@ -20558,7 +20558,7 @@
   },
   "275000294": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|CRISDO_445.C": "G"
     }
@@ -20596,6 +20596,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_161.C": "G"
+    }
+  },
+  "277000235": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRILEG_231.C": "G"
+    }
+  },
+  "275000320": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATA_MI_392": "G"
     }
   }
 }
