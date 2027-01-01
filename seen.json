@@ -21524,5 +21524,12 @@
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_097.C": "V"
     }
+  },
+  "275001450": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRISDO_443.C": "V"
+    }
   }
 }
