@@ -20088,7 +20088,7 @@
   },
   "275000091": {
     "stato": null,
-    "esito_hash": "37ceaeedf3db6e3cdbbbca016f775ebe",
+    "esito_hash": "d5e3360db3a4655791304c755a144dde",
     "stato_mezzi": {
       "SQ|D_08": "V",
       "AMBULANZA|B_03": "V"
@@ -20125,7 +20125,7 @@
   },
   "277000097": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "f57dd7e47e71c6c060ff537e997edd28",
     "stato_mezzi": {
       "AMBULANZA|CRITRE_135.C": "G"
     }
@@ -20362,7 +20362,7 @@
   },
   "275000196": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "f2d01a8618ea511d02798010a14eabf3",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|SSM_MI_095.C": "G"
@@ -20492,9 +20492,9 @@
   },
   "275000246": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
-      "AMBULANZA|CRISDO_335": "V"
+      "AMBULANZA|CRISDO_335": "G"
     }
   },
   "275000242": {
@@ -20506,7 +20506,7 @@
   },
   "275000241": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G",
       "AMBULANZA|VEB_MI_048.C": "R",
@@ -20567,7 +20567,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIPES_127.C": "G"
+      "AMBULANZA|CRIPES_127.C": "V"
     }
   },
   "275000297": {
@@ -20575,6 +20575,27 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CIN_MI_334": "G"
+    }
+  },
+  "275000304": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SRMAGG_03": "G"
+    }
+  },
+  "275000310": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "G"
+    }
+  },
+  "275000301": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_161.C": "G"
     }
   }
 }
