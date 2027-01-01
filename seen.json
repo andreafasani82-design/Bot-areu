@@ -20009,7 +20009,7 @@
   },
   "273000033": {
     "stato": null,
-    "esito_hash": "16a07d26b280abb50c37a9e28bf31164",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
@@ -20246,7 +20246,7 @@
   },
   "275000163": {
     "stato": null,
-    "esito_hash": "d767c5e5ce15a6d10aa88130cd2fb391",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G",
       "AMBULANZA|ORO_MI_038.C": "V"
@@ -20463,7 +20463,7 @@
   },
   "275000236": {
     "stato": null,
-    "esito_hash": "08ce38a8db4d7fa344d34d9f5c54f017",
+    "esito_hash": "eadc014d86265f58136702a26609433b",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "V",
       "AMBULANZA|AVICOL_043.C": "V"
@@ -20579,7 +20579,7 @@
   },
   "275000304": {
     "stato": null,
-    "esito_hash": "ad3eed1b8e5a7000a5c7eb21ca2e83a7",
+    "esito_hash": "280bb54a150e2ee50ba1a0b15c96d2b8",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_03": "V",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -21002,7 +21002,8 @@
       "AMBULANZA|MDC_MI_189.A4": "R",
       "AUTOMEDICA|MI_013": "V"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "277000444": {
     "stato": null,
@@ -21081,6 +21082,20 @@
     "stato_mezzi": {
       "MSI|MI_007": "G",
       "AMBULANZA|VES_MI_073.C": "G"
+    }
+  },
+  "275000726": {
+    "stato": null,
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "stato_mezzi": {
+      "AMBULANZA|SOSSES_028.C": "G"
+    }
+  },
+  "275000723": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_062.C": "V"
     }
   }
 }
