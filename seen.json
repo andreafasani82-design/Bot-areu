@@ -20579,7 +20579,7 @@
   },
   "275000304": {
     "stato": null,
-    "esito_hash": "ad3eed1b8e5a7000a5c7eb21ca2e83a7",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_03": "V",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -20760,14 +20760,14 @@
   },
   "275000379": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "20f517606a5d0ff2f6f7c1c087817ee4",
     "stato_mezzi": {
       "AMBULANZA|RCE_MI_125.C": "V"
     }
   },
   "275000392": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "G",
       "AMBULANZA|BIC_MI_013.C": "V"
@@ -20812,7 +20812,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIOPE_386.C": "V"
+      "AMBULANZA|CRIOPE_386.C": "V",
+      "AMBULANZA|SLCZSG_J00": "G"
     }
   },
   "275000411": {
@@ -20833,7 +20834,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|ATZ_MI_163.C": "G"
+      "AMBULANZA|ATZ_MI_163.C": "V"
     }
   },
   "275000424": {
@@ -20859,11 +20860,11 @@
   },
   "275000437": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
-      "MSI|MI_013": "R",
-      "AMBULANZA|CRIOPE_386.C": "R",
-      "AUTOMEDICA|MI_006": "R",
+      "MSI|MI_013": "G",
+      "AMBULANZA|CRIOPE_386.C": "G",
+      "AUTOMEDICA|MI_006": "G",
       "AMBULANZA|MDC_MI_151.M1": "R"
     },
     "rosso_iniziale_notificato": true
@@ -20887,6 +20888,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|VOSGOR_153.C": "G"
+    }
+  },
+  "275000425": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|FVSAGG_A00": "V"
     }
   }
 }
