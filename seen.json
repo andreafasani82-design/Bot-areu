@@ -20860,7 +20860,7 @@
   },
   "275000437": {
     "stato": null,
-    "esito_hash": "9db77be5d1980ee8893a2e1d247b1b6e",
+    "esito_hash": "e1b04d54214076022ab2328d5bc6e86b",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|CRIOPE_386.C": "G",
@@ -21014,7 +21014,7 @@
   },
   "275000592": {
     "stato": null,
-    "esito_hash": "cbdb64be18266079c98835f02ca0d724",
+    "esito_hash": "1a8462564b83e42b0dfac1b931a34b30",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_035.C": "V",
       "AMBULANZA|MIS_MI_041.C": "V"
