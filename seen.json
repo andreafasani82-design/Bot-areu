@@ -21053,5 +21053,12 @@
     "stato_mezzi": {
       "AMBULANZA|SCABAR_J00": "V"
     }
+  },
+  "275000616": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VIOROZ_051.C": "G"
+    }
   }
 }
