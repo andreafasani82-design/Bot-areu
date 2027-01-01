@@ -20009,7 +20009,7 @@
   },
   "273000033": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "55177e57afddd599957bd9205b9e796d",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
@@ -20290,7 +20290,7 @@
   },
   "275000173": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "b09c31a3fd29dc78540191d6772bd705",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G"
     }
@@ -20318,12 +20318,13 @@
   },
   "275000179": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "d59205a173b9f6ad769f3df62d4fa7c6",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_075.C": "R",
       "AMBULANZA|BLUGAR_412": "G"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "275000176": {
     "stato": null,
@@ -20464,7 +20465,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRIPAD_397.C": "V"
+      "AMBULANZA|CRIPAD_397.C": "V",
+      "AMBULANZA|AVICOL_043.C": "G"
     }
   },
   "275000235": {
@@ -20492,7 +20494,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRISDO_335": "G"
+      "AMBULANZA|CRISDO_335": "V"
     }
   },
   "275000242": {
@@ -20549,7 +20551,7 @@
   },
   "275000286": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_071.C": "G"
     }
@@ -20559,6 +20561,20 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|CRISDO_445.C": "G"
+    }
+  },
+  "275000298": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRIPES_127.C": "G"
+    }
+  },
+  "275000297": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CIN_MI_334": "G"
     }
   }
 }
