@@ -20860,7 +20860,7 @@
   },
   "275000437": {
     "stato": null,
-    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
+    "esito_hash": "9db77be5d1980ee8893a2e1d247b1b6e",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|CRIOPE_386.C": "G",
@@ -21014,7 +21014,7 @@
   },
   "275000592": {
     "stato": null,
-    "esito_hash": "1a8462564b83e42b0dfac1b931a34b30",
+    "esito_hash": "cbdb64be18266079c98835f02ca0d724",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_035.C": "V",
       "AMBULANZA|MIS_MI_041.C": "V"
@@ -21128,7 +21128,7 @@
   },
   "277000610": {
     "stato": null,
-    "esito_hash": "4fa9e97c309cd3b9abe3e627bceb7b6d",
+    "esito_hash": "acd47367ac58a1116af4fbb1a35b41dd",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "V",
       "AMBULANZA|SOPRHO_062.C": "V"
@@ -21178,7 +21178,7 @@
   },
   "275000810": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "345fb4d2e1c5c858574e217de3b19f78",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|VEC_MI_093.C": "V"
@@ -21284,7 +21284,7 @@
   },
   "275001013": {
     "stato": null,
-    "esito_hash": "788da8d47965e3ecf2970728c8336d4f",
+    "esito_hash": "c3407ec7bc9a025b3377bf58c30d67c7",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "V",
       "AMBULANZA|MIS_MI_035.C": "R"
@@ -21316,7 +21316,7 @@
   },
   "275001078": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e59269d510aaa4498d8d138d27418698",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_162.C": "V"
     }
