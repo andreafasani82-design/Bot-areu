@@ -21178,7 +21178,7 @@
   },
   "275000810": {
     "stato": null,
-    "esito_hash": "345fb4d2e1c5c858574e217de3b19f78",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|VEC_MI_093.C": "V"
@@ -21344,7 +21344,7 @@
   },
   "277000949": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "31491b76c6b652abb38fd3e58948a5e4",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
