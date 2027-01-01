@@ -21128,7 +21128,7 @@
   },
   "277000610": {
     "stato": null,
-    "esito_hash": "acd47367ac58a1116af4fbb1a35b41dd",
+    "esito_hash": "4fa9e97c309cd3b9abe3e627bceb7b6d",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "V",
       "AMBULANZA|SOPRHO_062.C": "V"
@@ -21178,7 +21178,7 @@
   },
   "275000810": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "345fb4d2e1c5c858574e217de3b19f78",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "V",
       "AMBULANZA|VEC_MI_093.C": "V"
@@ -21308,7 +21308,7 @@
   },
   "275001040": {
     "stato": null,
-    "esito_hash": "0acd05253d2262768afee3f92564cfaf",
+    "esito_hash": "dbc7bd548c71d054eaa6e36987883a1f",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "V",
       "AMBULANZA|SSM_MI_104.C": "G"
@@ -21344,7 +21344,7 @@
   },
   "277000949": {
     "stato": null,
-    "esito_hash": "12c14dddcb314953f3840d2dcec35edc",
+    "esito_hash": "31491b76c6b652abb38fd3e58948a5e4",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
@@ -21409,7 +21409,7 @@
   },
   "275001218": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "4a144dbaa7dc665ce88203c583debdf9",
     "stato_mezzi": {
       "AMBULANZA|CRISDO_443.C": "V",
       "AMBULANZA|BIASGI_135.11A2": "V"
@@ -21438,7 +21438,7 @@
   },
   "275001253": {
     "stato": null,
-    "esito_hash": "434648319bb951a90f847f316b05be56",
+    "esito_hash": "785899bcbc694a32d3532319d092206d",
     "stato_mezzi": {
       "AMBULANZA|CRIBUC_093.C": "V",
       "AMBULANZA|ORO_MI_038.C": "V"
@@ -21498,7 +21498,7 @@
   },
   "275001351": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|PEM_MI_097.C": "G"
     }
