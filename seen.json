@@ -20328,7 +20328,7 @@
   },
   "275000176": {
     "stato": null,
-    "esito_hash": "53e231946aeec1636050ec27c1ee348a",
+    "esito_hash": "37a92d3fe915f3de6f2455fc68d09b09",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "V",
       "AMBULANZA|MDC_MI_091.C": "G",
@@ -20362,7 +20362,7 @@
   },
   "275000196": {
     "stato": null,
-    "esito_hash": "f2d01a8618ea511d02798010a14eabf3",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|SSM_MI_095.C": "G"
@@ -20463,7 +20463,7 @@
   },
   "275000236": {
     "stato": null,
-    "esito_hash": "08ce38a8db4d7fa344d34d9f5c54f017",
+    "esito_hash": "eadc014d86265f58136702a26609433b",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "V",
       "AMBULANZA|AVICOL_043.C": "V"
@@ -20846,7 +20846,7 @@
   },
   "275000431": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "53d28f4ff1a8584bdd937cd6acf6fbf0",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_071.C": "V"
     }
@@ -20860,7 +20860,7 @@
   },
   "275000437": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MSI|MI_013": "G",
       "AMBULANZA|CRIOPE_386.C": "G",
@@ -20892,7 +20892,7 @@
   },
   "275000425": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|FVSAGG_A00": "V"
     }
@@ -20901,7 +20901,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_151.M1": "G"
+      "AMBULANZA|MDC_MI_151.M1": "V"
     }
   },
   "275000430": {
@@ -20913,9 +20913,16 @@
   },
   "275000465": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G"
+    }
+  },
+  "275000470": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_062.C": "G"
     }
   }
 }
