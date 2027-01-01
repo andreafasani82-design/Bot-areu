@@ -19966,7 +19966,7 @@
   },
   "275000021": {
     "stato": null,
-    "esito_hash": "0df89af215a1ea4b97b4ddf5133523dc",
+    "esito_hash": "b1742ba7cf3fcdd0d6b28889e1147b62",
     "stato_mezzi": {
       "SQ|D_02": "G",
       "AMBULANZA|B_01": "V"
@@ -20328,7 +20328,7 @@
   },
   "275000176": {
     "stato": null,
-    "esito_hash": "37a92d3fe915f3de6f2455fc68d09b09",
+    "esito_hash": "31f044e61dc2ad8a2423103cef163663",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "V",
       "AMBULANZA|MDC_MI_091.C": "G",
@@ -20362,7 +20362,7 @@
   },
   "275000196": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "f2d01a8618ea511d02798010a14eabf3",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|SSM_MI_095.C": "G"
@@ -20463,7 +20463,7 @@
   },
   "275000236": {
     "stato": null,
-    "esito_hash": "eadc014d86265f58136702a26609433b",
+    "esito_hash": "08ce38a8db4d7fa344d34d9f5c54f017",
     "stato_mezzi": {
       "AMBULANZA|CRIPAD_397.C": "V",
       "AMBULANZA|AVICOL_043.C": "V"
@@ -20506,7 +20506,7 @@
   },
   "275000241": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|AVICOL_043.C": "G",
       "AMBULANZA|VEB_MI_048.C": "R",
@@ -20733,12 +20733,12 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_097.C": "V",
-      "AUTOMEDICA|MI_001": "V"
+      "AUTOMEDICA|MI_001": "G"
     }
   },
   "277000286": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "02b94d868df18ee7ecc1d75f7bb5d062",
     "stato_mezzi": {
       "AMBULANZA|VOSGOR_153.C": "V"
     }
@@ -20767,7 +20767,7 @@
   },
   "275000392": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "G",
       "AMBULANZA|BIC_MI_013.C": "V"
@@ -20838,7 +20838,7 @@
   },
   "275000424": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|VES_MI_070.C": "G"
     }
