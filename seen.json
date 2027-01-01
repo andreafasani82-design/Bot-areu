@@ -20009,7 +20009,7 @@
   },
   "273000033": {
     "stato": null,
-    "esito_hash": "55177e57afddd599957bd9205b9e796d",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MSI|MIL_012": "G",
       "AMBULANZA|CRISAR_194.C": "G",
@@ -20249,7 +20249,7 @@
     "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|ATA_MI_392": "G",
-      "AMBULANZA|ORO_MI_038.C": "G"
+      "AMBULANZA|ORO_MI_038.C": "V"
     }
   },
   "275000162": {
@@ -20320,7 +20320,8 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_075.C": "G"
+      "AMBULANZA|MDC_MI_075.C": "G",
+      "AMBULANZA|BLUGAR_412": "G"
     }
   },
   "275000176": {
@@ -20377,6 +20378,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_161.C": "G"
+    }
+  },
+  "277000176": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_046.C": "G"
     }
   }
 }
