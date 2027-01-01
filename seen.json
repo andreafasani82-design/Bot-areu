@@ -20665,7 +20665,7 @@
   },
   "275000336": {
     "stato": null,
-    "esito_hash": "5e909f260c72689ed29b509865af83e3",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_075.C": "V",
       "MSI|MI_013": "G"
@@ -20767,7 +20767,7 @@
   },
   "275000392": {
     "stato": null,
-    "esito_hash": "09eb1dc8fd011c4ed87cc39fe456f81b",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AUTOMEDICA|MI_006": "G",
       "AMBULANZA|BIC_MI_013.C": "V"
@@ -21014,7 +21014,7 @@
   },
   "275000592": {
     "stato": null,
-    "esito_hash": "cbdb64be18266079c98835f02ca0d724",
+    "esito_hash": "1a8462564b83e42b0dfac1b931a34b30",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_035.C": "V",
       "AMBULANZA|MIS_MI_041.C": "V"
@@ -21482,7 +21482,7 @@
   },
   "275001311": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_007.C": "G"
     }
