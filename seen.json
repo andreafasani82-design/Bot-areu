@@ -21128,7 +21128,7 @@
   },
   "277000610": {
     "stato": null,
-    "esito_hash": "acd47367ac58a1116af4fbb1a35b41dd",
+    "esito_hash": "4fa9e97c309cd3b9abe3e627bceb7b6d",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "V",
       "AMBULANZA|SOPRHO_062.C": "V"
@@ -21308,7 +21308,7 @@
   },
   "275001040": {
     "stato": null,
-    "esito_hash": "dbc7bd548c71d054eaa6e36987883a1f",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AUTOMEDICA|MI_005": "V",
       "AMBULANZA|SSM_MI_104.C": "G"
@@ -21332,7 +21332,14 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|AZZABB_295.C": "G"
+      "AMBULANZA|AZZABB_295.C": "V"
+    }
+  },
+  "275001106": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ARSPER_022.A": "G"
     }
   }
 }
