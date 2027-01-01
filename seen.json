@@ -20579,7 +20579,7 @@
   },
   "275000304": {
     "stato": null,
-    "esito_hash": "ad3eed1b8e5a7000a5c7eb21ca2e83a7",
+    "esito_hash": "280bb54a150e2ee50ba1a0b15c96d2b8",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_03": "V",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -20983,7 +20983,7 @@
   },
   "275000550": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "5f07abf3d62049280ceb907402e77a52",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_161.C": "G"
     }
