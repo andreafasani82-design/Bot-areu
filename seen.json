@@ -20579,7 +20579,7 @@
   },
   "275000304": {
     "stato": null,
-    "esito_hash": "ad3eed1b8e5a7000a5c7eb21ca2e83a7",
+    "esito_hash": "280bb54a150e2ee50ba1a0b15c96d2b8",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_03": "V",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -20803,7 +20803,7 @@
   },
   "275000410": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "01079c501cbcb2be07870be6b5b4d289",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_02": "V"
     }
@@ -20860,7 +20860,7 @@
   },
   "275000437": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MSI|MI_013": "R",
       "AMBULANZA|CRIOPE_386.C": "G",
