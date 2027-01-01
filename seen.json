@@ -20579,7 +20579,7 @@
   },
   "275000304": {
     "stato": null,
-    "esito_hash": "280bb54a150e2ee50ba1a0b15c96d2b8",
+    "esito_hash": "ad3eed1b8e5a7000a5c7eb21ca2e83a7",
     "stato_mezzi": {
       "AMBULANZA|SRMAGG_03": "V",
       "AMBULANZA|CRICUS_155.C": "G"
@@ -20999,8 +20999,16 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|MDC_MI_189.A4": "G",
-      "AUTOMEDICA|MI_013": "G"
+      "AMBULANZA|MDC_MI_189.A4": "R",
+      "AUTOMEDICA|MI_013": "R"
+    },
+    "rosso_iniziale_notificato": true
+  },
+  "277000444": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VERPIO_046.C": "V"
     }
   }
 }
