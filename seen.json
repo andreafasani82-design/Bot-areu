@@ -21704,7 +21704,7 @@
   },
   "277001789": {
     "stato": null,
-    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
+    "esito_hash": "d05903697b29e54d6de6c1e9268aca0f",
     "stato_mezzi": {
       "AMBULANZA|CRICAP_049.C": "G",
       "MSI|MI_007": "R"
@@ -21876,7 +21876,7 @@
   },
   "275002360": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "4feb6e2d9a9f30d73f59c4528c23028d",
     "stato_mezzi": {
       "AMBULANZA|MIS_MI_041.C": "V"
     }
@@ -21901,6 +21901,27 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ORO_MI_024.C": "V"
+    }
+  },
+  "275002432": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|ATZ_MI_160.C": "G"
+    }
+  },
+  "275002429": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VEB_MI_049.C": "G"
+    }
+  },
+  "275002424": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|CRI_MB_496": "G"
     }
   }
 }
