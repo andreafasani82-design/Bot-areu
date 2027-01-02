@@ -21623,7 +21623,7 @@
   },
   "275001727": {
     "stato": null,
-    "esito_hash": "2865b78d2ee5353037ee9fc879a559ff",
+    "esito_hash": "6bc7c7b9e4d34d4feb01bee79f02e488",
     "stato_mezzi": {
       "AMBULANZA|MDC_MI_075.C": "G",
       "AUTOMEDICA|MI_001": "V"
@@ -21723,7 +21723,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|CRILEG_234.C": "V"
+      "AMBULANZA|CRILEG_234.C": "G"
     }
   },
   "275002077": {
@@ -21745,6 +21745,34 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G"
+    }
+  },
+  "275002147": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_097.C": "G"
+    }
+  },
+  "275002138": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|EMS_MI_006.C": "G"
+    }
+  },
+  "275002139": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|AVICOL_042.C": "G"
+    }
+  },
+  "275001999": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|MDC_MI_091.C": "G"
     }
   }
 }
