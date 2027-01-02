@@ -21604,12 +21604,13 @@
   },
   "275001711": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "366f399ce397de6c0f135801e63690b0",
     "stato_mezzi": {
       "AUTOMEDICA|MB_004": "V",
       "AMBULANZA|AVICOL_038.C": "R"
     },
-    "rosso_iniziale_notificato": true
+    "rosso_iniziale_notificato": true,
+    "rosso_finale_notificato": true
   },
   "275001717": {
     "stato": null,
@@ -21638,7 +21639,7 @@
   },
   "277001490": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIALAN_260.C": "G"
     }
