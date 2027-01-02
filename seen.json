@@ -21576,7 +21576,7 @@
   },
   "275001592": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "a776f9c7b96f0410ed74d9dedfea401e",
     "stato_mezzi": {
       "AMBULANZA|CRICIN_215": "V"
     }
@@ -21590,7 +21590,7 @@
   },
   "275001616": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_161.C": "G"
     }
