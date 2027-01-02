@@ -21604,7 +21604,7 @@
   },
   "275001711": {
     "stato": null,
-    "esito_hash": "366f399ce397de6c0f135801e63690b0",
+    "esito_hash": "c105ea364634b3469df27191a5e3a98b",
     "stato_mezzi": {
       "AUTOMEDICA|MB_004": "V",
       "AMBULANZA|AVICOL_038.C": "R"
@@ -21632,7 +21632,7 @@
   },
   "277001494": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "d787c00172bf944b1d820f2864605d8c",
     "stato_mezzi": {
       "AMBULANZA|BIASED_427.C": "V"
     }
