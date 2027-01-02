@@ -21653,7 +21653,7 @@
   },
   "275001809": {
     "stato": null,
-    "esito_hash": "6314ddeb025eb1e6cd1bce5b90f4d082",
+    "esito_hash": "807871c679f3d94ec1259ba997af66c4",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "G",
       "AUTOMEDICA|MI_013": "V"
@@ -21805,14 +21805,14 @@
   },
   "275002227": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "d3d60a21af3c8315afabdffbf863a04d",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_017.C": "V"
     }
   },
   "275002245": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "MOTOSOCCORSO|INT_MI_MT1": "G"
     }
