@@ -21604,7 +21604,7 @@
   },
   "275001711": {
     "stato": null,
-    "esito_hash": "c105ea364634b3469df27191a5e3a98b",
+    "esito_hash": "366f399ce397de6c0f135801e63690b0",
     "stato_mezzi": {
       "AUTOMEDICA|MB_004": "V",
       "AMBULANZA|AVICOL_038.C": "R"
@@ -21614,7 +21614,7 @@
   },
   "275001717": {
     "stato": null,
-    "esito_hash": "d6126b2b83e1c662fa717f7dbab71503",
+    "esito_hash": "f9ce7fa17d453a45187cbbcc39d50cab",
     "stato_mezzi": {
       "AUTOMEDICA|MI_002": "V",
       "AMBULANZA|SOCRHO_064.C": "G",
