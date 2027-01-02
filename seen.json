@@ -21653,7 +21653,7 @@
   },
   "275001809": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "807871c679f3d94ec1259ba997af66c4",
     "stato_mezzi": {
       "AMBULANZA|CRIPES_127.C": "G",
       "AUTOMEDICA|MI_013": "V"
@@ -21699,7 +21699,7 @@
     "stato": null,
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
-      "AMBULANZA|VOSGOR_153.C": "V"
+      "AMBULANZA|VOSGOR_153.C": "G"
     }
   },
   "277001789": {
