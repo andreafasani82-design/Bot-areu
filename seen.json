@@ -21659,5 +21659,12 @@
       "AUTOMEDICA|MI_013": "G"
     },
     "rosso_iniziale_notificato": true
+  },
+  "277001594": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|BIASGI_232": "G"
+    }
   }
 }
