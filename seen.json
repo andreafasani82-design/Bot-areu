@@ -21614,7 +21614,7 @@
   },
   "275001717": {
     "stato": null,
-    "esito_hash": "f9ce7fa17d453a45187cbbcc39d50cab",
+    "esito_hash": "d6126b2b83e1c662fa717f7dbab71503",
     "stato_mezzi": {
       "AUTOMEDICA|MI_002": "V",
       "AMBULANZA|SOCRHO_064.C": "G",
@@ -21693,6 +21693,13 @@
     "esito_hash": "e7cd759228922e31cbadcb57ed91c9f5",
     "stato_mezzi": {
       "AMBULANZA|BIC_MI_004.C": "G"
+    }
+  },
+  "277001758": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|VOSGOR_153.C": "G"
     }
   }
 }
