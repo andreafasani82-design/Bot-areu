@@ -21704,7 +21704,7 @@
   },
   "277001789": {
     "stato": null,
-    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "esito_hash": "9b012f1d6cbe427789c6226a22b7a920",
     "stato_mezzi": {
       "AMBULANZA|CRICAP_049.C": "G",
       "MSI|MI_007": "R"
@@ -21731,6 +21731,13 @@
     "esito_hash": "d35858469622a10a7852e5c715bd564d",
     "stato_mezzi": {
       "AMBULANZA|ATZ_MI_162.C": "G"
+    }
+  },
+  "275002115": {
+    "stato": null,
+    "esito_hash": "d35858469622a10a7852e5c715bd564d",
+    "stato_mezzi": {
+      "AMBULANZA|SSL_MI_062.C": "G"
     }
   }
 }
